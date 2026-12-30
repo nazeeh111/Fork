@@ -1,0 +1,8 @@
+{
+ "format":"fork.digital-study/1",
+ "status":"Post-score design study prompted by 21 failed 1 mV compiles on the unquantized earliest filters. Uses only the pilot and physical constraints. The two active margin classes are retained in all 55 designs.",
+ "question":"Can a different readout or one more clock tick replace a finer ADC? Can a pair of explicit physical responses prove the additional wait necessary even under adaptive access to all earlier codes?",
+ "instrument":"0 to 5000 codes, 1 mV per code, nominal 500 ms ticks, no clipping. Each post-pilot integer reading adds up to half a step on top of the original 5 mV residual. Error combinations independent in a box including ties. The given pilot and reference stay pinned. No test at the endpoint.",
+ "method":"Keep already certified integer readouts. Otherwise try to obtain stronger separating inequalities on the original clock with the extra quantization residual, then later clocks if necessary. A code-level lower proof supplies actual integers valid for two opposed networks at every previous tick. A filter conversion failure or search timeout alone proves no lower bound.",
+ "outputs":"For every pilot and the synthetic case, report the earliest proved integer upper and lower time, unresolved brackets and change from nominal. Do not count multiple versions as new data or claim analog-to-digital converter hardware has been tested."
+}

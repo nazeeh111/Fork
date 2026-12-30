@@ -1,0 +1,12 @@
+{
+  "strategy": "Use the finite-frequency passive interpolation construction, an exact common-response script, and a precision-state dynamic program. Check every batch at the requested radius independently.",
+  "claim": "For the supplied conditional contact task the exact prices are 1, 2, 7, 9 and 12 credits with transitions after 1/260, 24/325, 11/100 and 3/20 mOhm. At 1 mOhm a nine-credit design leaves a 54/5 mW crossing.",
+  "certificate": {
+    "prices":[1,2,7,9,12],
+    "last_included":["1/260","24/325","11/100","3/20","infinite"],
+    "test_radius":"1",
+    "lower_pair_mW":["2247/10","471/2"],
+    "upper_width_mW":"78/25"
+  },
+  "research_check":{"local_calculation":"The narrow archive result concerns only the submitted numerical files and the simultaneous-report assumptions. The wider literature question and physical deployment are outside this calculation."}
+}

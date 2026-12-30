@@ -1,0 +1,57 @@
+{
+  "format": "fork.design/1",
+  "id": "buffer-g00-r00",
+  "condition": "BIT-EIS g00-r00",
+  "assumptions": [
+    "Linear, time-invariant small-signal one-port throughout acquisition.",
+    "Simultaneous RMS tones are orthogonal. Only the specified ripple dissipations enter the budget.",
+    "Series sum of the stated positive mode families, with the specified mass caps.",
+    "Reported errors enclose the truth component by component, including any discrepancy."
+  ],
+  "plant": {
+    "kind": "impedance",
+    "tones_hz": {
+      "f0": "10000.0",
+      "f5": "3162.3",
+      "f10": "1000.0",
+      "f12": "630.96",
+      "f15": "316.23",
+      "f18": "158.49",
+      "f20": "100.0",
+      "f22": "63.096",
+      "f25": "31.623",
+      "f30": "10.0",
+      "f35": "3.1623",
+      "f40": "1.0",
+      "f45": "0.31623"
+    },
+    "load_rms_A": {
+      "f20": "0.65",
+      "f10": "0.4"
+    },
+    "blocks": [
+      {
+        "id": "contact",
+        "mode": "R",
+        "cap": 60,
+        "stage": 0
+      },
+      {
+        "id": "fixture",
+        "mode": "L",
+        "cap": "2.5",
+        "stage": 0
+      },
+      {
+        "id": "relaxation",
+        "mode": "RC",
+        "cap": 80,
+        "stage": 1,
+        "pole_hz": [
+          "0.001",
+          100000
+        ]
+      }
+    ]
+  }
+}

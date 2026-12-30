@@ -1,0 +1,18 @@
+{
+ "format":"fork.pulse-transfer/1",
+ "status":"Specified after cold HPPC scoring and before inspecting a Leaf pulse voltage. Current, timing, file metadata and first lines were inspected, including an unrelated initial rest voltage in one file. Public retrospective data. A different cell family and archive, no external blinding.",
+ "source":"batterysim/nissan-leaf-data MIT. All three Low-Current-HPPC CSVs. One 2013 Nissan Leaf cell, temperature labels from filenames. Development is the prior Panasonic experiment, no Leaf tuning.",
+ "data_index_sha256":"3472c8b310ae5924ac4c662c565df14c8713dd9e0043097f55847abfdc9a2de6",
+ "temperatures_C":[10,25,40],
+ "pulse":"Every step 6 discharge onset, ten per file. Use preceding REST voltage and first 0.5 s sample as pilot. No estimation of state of charge. Lookup subsequent elapsed step times by their native half-second indices. Reserve 8 s voltage. Record missingness and exclude no pulse.",
+ "task":"Same endpoint, 3.2 V floor, 5 mV drop errors, 100 mV guard, one follow-up sample at 1, 2, 4 or 6 s, price in half seconds since pilot. No direct measurement of target. No safety claim. Include 3.0 to 4.2 V in 0.1 V increments as a separate sensitivity across possible thresholds, using exactly the same 30 pulses.",
+ "primary_limit_mv":3200,
+ "sensitivity_mv":[3000,3100,3200,3300,3400,3500,3600,3700,3800,3900,4000,4100,4200],
+ "error_mv":5,
+ "guard_mv":100,
+ "policy":"Fork guard from previous study separates a strong pass and strong fail. Fork detect instead separates any pass from a strong fail. Fork decide requires both detection and sufficient evidence for a strong pass. Each returns the cheapest proved step, skipping if no such measurement exists or no action is needed. Triage uses decide then detect then strong pass, falling back to latest when no positive proved purchase is possible. An unguarded terminal initial decision stops all controls.",
+ "methods":["Pilot only","1 s","2 s","4 s","6 s","Uniform","Matched","Learned","Guard","Detect","Decide","Triage"],
+ "matching":"Matched is the expected performance of randomly permuting Triage assignments, including skips, among all initially undecided pulses at that file temperature and threshold. Uniform averages the four fixed policies. Learned reuses frozen Panasonic warm neighbors, evaluating warm utility under the requested threshold only. No future pulse outcomes for the transfer battery enter the choices.",
+ "score":"One public ledger for all candidates. Freeze all choices before follow-ups and all projections before revealing target measurements. Evaluate zero-margin threshold correctness, false releases, false rejections, misses, cost, interval containment, widths and absolute predictive errors. Report the threshold sweep per actual pulse. Never count multiple thresholds as independent experiments. Report 3.2 V separately even when there is no failure.",
+ "exploratory_reuse":"Rescore signed objectives without new measurements on the initial cold study using frozen counterfactual forecasts. Those policy changes were informed by the original misses. No change to the original score or method names."
+}

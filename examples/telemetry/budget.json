@@ -1,0 +1,52 @@
+{
+  "format": "fork.budget/1",
+  "unit": "telemetry credits",
+  "limit": 8,
+  "actions": [
+    {
+      "id": "complete",
+      "cost": 8,
+      "error": {
+        "rise320": 0
+      },
+      "permitted": true,
+      "reason": "Digital idealization only"
+    },
+    {
+      "id": "summary",
+      "cost": 3,
+      "error": {
+        "delta": 0
+      },
+      "permitted": true,
+      "reason": "Digital idealization only"
+    },
+    {
+      "id": "early",
+      "cost": 2,
+      "error": {
+        "rise160": 0
+      },
+      "permitted": true,
+      "reason": "Digital idealization only"
+    },
+    {
+      "id": "noisy",
+      "cost": 1,
+      "error": {
+        "rise320": "0.1"
+      },
+      "permitted": true,
+      "reason": "Digital idealization only"
+    },
+    {
+      "id": "trend",
+      "cost": 1,
+      "error": {
+        "rise80": 0
+      },
+      "permitted": true,
+      "reason": "Digital idealization only"
+    }
+  ]
+}

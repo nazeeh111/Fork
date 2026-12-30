@@ -1,0 +1,166 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 490 196" width="980" height="392">
+<title>Recorded later voltage against pilot voltage, 112 cold pulses</title>
+<rect width="490" height="196" fill="white"/>
+<text x="0.000" y="13.000" font-family="DejaVu Sans Mono, monospace" font-size="8" fill="#006B62" font-weight="700" text-anchor="start">FIG. 07</text>
+<text x="53.000" y="13.000" font-family="DejaVu Sans, sans-serif" font-size="10" fill="#142C3C" font-weight="700" text-anchor="start">Every missed violation had an early reading near the floor</text>
+<rect x="183.000" y="33.000" width="24.000" height="126.000" fill="#F9E6DD"/>
+<path d="M45.000 33.000 L45.000 159.000" fill="none" stroke="#D0DDE2" stroke-width="0.5"/>
+<path d="M35.000 154.935 L345.000 154.935" fill="none" stroke="#D0DDE2" stroke-width="0.5"/>
+<text x="45.000" y="171.000" font-family="DejaVu Sans, sans-serif" font-size="7.7" fill="#496171" font-weight="400" text-anchor="middle">2.5</text>
+<text x="28.000" y="157.835" font-family="DejaVu Sans, sans-serif" font-size="7.7" fill="#496171" font-weight="400" text-anchor="end">2.5</text>
+<path d="M105.000 33.000 L105.000 159.000" fill="none" stroke="#D0DDE2" stroke-width="0.5"/>
+<path d="M35.000 130.548 L345.000 130.548" fill="none" stroke="#D0DDE2" stroke-width="0.5"/>
+<text x="105.000" y="171.000" font-family="DejaVu Sans, sans-serif" font-size="7.7" fill="#496171" font-weight="400" text-anchor="middle">2.8</text>
+<text x="28.000" y="133.448" font-family="DejaVu Sans, sans-serif" font-size="7.7" fill="#496171" font-weight="400" text-anchor="end">2.8</text>
+<path d="M185.000 33.000 L185.000 159.000" fill="none" stroke="#D0DDE2" stroke-width="0.5"/>
+<path d="M35.000 98.032 L345.000 98.032" fill="none" stroke="#D0DDE2" stroke-width="0.5"/>
+<text x="185.000" y="171.000" font-family="DejaVu Sans, sans-serif" font-size="7.7" fill="#496171" font-weight="400" text-anchor="middle">3.2</text>
+<text x="28.000" y="100.932" font-family="DejaVu Sans, sans-serif" font-size="7.7" fill="#496171" font-weight="400" text-anchor="end">3.2</text>
+<path d="M265.000 33.000 L265.000 159.000" fill="none" stroke="#D0DDE2" stroke-width="0.5"/>
+<path d="M35.000 65.516 L345.000 65.516" fill="none" stroke="#D0DDE2" stroke-width="0.5"/>
+<text x="265.000" y="171.000" font-family="DejaVu Sans, sans-serif" font-size="7.7" fill="#496171" font-weight="400" text-anchor="middle">3.6</text>
+<text x="28.000" y="68.416" font-family="DejaVu Sans, sans-serif" font-size="7.7" fill="#496171" font-weight="400" text-anchor="end">3.6</text>
+<path d="M345.000 33.000 L345.000 159.000" fill="none" stroke="#D0DDE2" stroke-width="0.5"/>
+<path d="M35.000 33.000 L345.000 33.000" fill="none" stroke="#D0DDE2" stroke-width="0.5"/>
+<text x="345.000" y="171.000" font-family="DejaVu Sans, sans-serif" font-size="7.7" fill="#496171" font-weight="400" text-anchor="middle">4.0</text>
+<text x="28.000" y="35.900" font-family="DejaVu Sans, sans-serif" font-size="7.7" fill="#496171" font-weight="400" text-anchor="end">4.0</text>
+<path d="M35.000 98.032 L345.000 98.032" fill="none" stroke="#B4381C" stroke-width="0.85" stroke-dasharray="3 2"/>
+<text x="35.000" y="26.000" font-family="DejaVu Sans, sans-serif" font-size="7.7" fill="#496171" font-weight="400" text-anchor="start">8 s endpoint   /   V</text>
+<text x="190.000" y="187.000" font-family="DejaVu Sans, sans-serif" font-size="8" fill="#496171" font-weight="400" text-anchor="middle">0.5 s pilot voltage   /   V</text>
+<circle cx="73.204" cy="154.926" fill="#006B62" r="2.1"/>
+<circle cx="87.872" cy="150.533" fill="#006B62" r="2.1"/>
+<circle cx="91.860" cy="147.656" fill="#006B62" r="2.1"/>
+<circle cx="91.990" cy="147.081" fill="#006B62" r="2.1"/>
+<circle cx="96.364" cy="146.192" fill="#006B62" r="2.1"/>
+<circle cx="109.746" cy="138.922" fill="#006B62" r="2.1"/>
+<circle cx="111.034" cy="139.236" fill="#006B62" r="2.1"/>
+<circle cx="114.636" cy="135.105" fill="#006B62" r="2.1"/>
+<circle cx="115.280" cy="141.851" fill="#006B62" r="2.1"/>
+<circle cx="115.666" cy="137.981" fill="#006B62" r="2.1"/>
+<circle cx="121.326" cy="134.791" fill="#006B62" r="2.1"/>
+<circle cx="122.098" cy="133.902" fill="#006B62" r="2.1"/>
+<circle cx="125.316" cy="133.378" fill="#006B62" r="2.1"/>
+<circle cx="126.988" cy="147.709" fill="#006B62" r="2.1"/>
+<circle cx="128.146" cy="130.397" fill="#006B62" r="2.1"/>
+<circle cx="128.662" cy="131.652" fill="#006B62" r="2.1"/>
+<circle cx="129.434" cy="131.287" fill="#006B62" r="2.1"/>
+<circle cx="132.650" cy="127.207" fill="#006B62" r="2.1"/>
+<circle cx="133.294" cy="130.816" fill="#006B62" r="2.1"/>
+<circle cx="135.866" cy="129.247" fill="#006B62" r="2.1"/>
+<circle cx="136.252" cy="128.410" fill="#006B62" r="2.1"/>
+<circle cx="140.114" cy="123.808" fill="#006B62" r="2.1"/>
+<circle cx="142.430" cy="128.306" fill="#006B62" r="2.1"/>
+<circle cx="145.904" cy="125.220" fill="#006B62" r="2.1"/>
+<circle cx="147.834" cy="125.011" fill="#006B62" r="2.1"/>
+<circle cx="150.922" cy="119.415" fill="#006B62" r="2.1"/>
+<circle cx="152.852" cy="154.246" fill="#006B62" r="2.1"/>
+<circle cx="155.040" cy="127.050" fill="#006B62" r="2.1"/>
+<circle cx="155.296" cy="122.186" fill="#006B62" r="2.1"/>
+<circle cx="155.682" cy="123.232" fill="#006B62" r="2.1"/>
+<circle cx="157.612" cy="115.649" fill="#006B62" r="2.1"/>
+<circle cx="159.156" cy="127.521" fill="#006B62" r="2.1"/>
+<circle cx="160.700" cy="114.655" fill="#006B62" r="2.1"/>
+<circle cx="166.106" cy="114.237" fill="#006B62" r="2.1"/>
+<circle cx="168.292" cy="133.483" fill="#006B62" r="2.1"/>
+<circle cx="169.194" cy="111.465" fill="#006B62" r="2.1"/>
+<circle cx="169.708" cy="122.186" fill="#006B62" r="2.1"/>
+<circle cx="171.896" cy="112.825" fill="#006B62" r="2.1"/>
+<circle cx="175.240" cy="120.774" fill="#006B62" r="2.1"/>
+<circle cx="175.756" cy="108.223" fill="#006B62" r="2.1"/>
+<circle cx="182.060" cy="103.882" fill="#006B62" r="2.1"/>
+<circle cx="182.832" cy="105.817" fill="#006B62" r="2.1"/>
+<circle cx="213.972" cy="89.970" fill="#006B62" r="2.1"/>
+<circle cx="215.516" cy="92.166" fill="#006B62" r="2.1"/>
+<circle cx="216.030" cy="89.918" fill="#006B62" r="2.1"/>
+<circle cx="220.406" cy="86.100" fill="#006B62" r="2.1"/>
+<circle cx="223.622" cy="85.368" fill="#006B62" r="2.1"/>
+<circle cx="224.780" cy="83.798" fill="#006B62" r="2.1"/>
+<circle cx="226.710" cy="85.106" fill="#006B62" r="2.1"/>
+<circle cx="227.482" cy="86.623" fill="#006B62" r="2.1"/>
+<circle cx="234.430" cy="82.386" fill="#006B62" r="2.1"/>
+<circle cx="234.946" cy="80.138" fill="#006B62" r="2.1"/>
+<circle cx="238.806" cy="78.516" fill="#006B62" r="2.1"/>
+<circle cx="240.992" cy="76.581" fill="#006B62" r="2.1"/>
+<circle cx="244.468" cy="78.045" fill="#006B62" r="2.1"/>
+<circle cx="245.496" cy="79.353" fill="#006B62" r="2.1"/>
+<circle cx="248.842" cy="76.581" fill="#006B62" r="2.1"/>
+<circle cx="252.702" cy="73.182" fill="#006B62" r="2.1"/>
+<circle cx="254.504" cy="70.985" fill="#006B62" r="2.1"/>
+<circle cx="256.562" cy="71.404" fill="#006B62" r="2.1"/>
+<circle cx="257.206" cy="73.339" fill="#006B62" r="2.1"/>
+<circle cx="259.008" cy="72.606" fill="#006B62" r="2.1"/>
+<circle cx="260.552" cy="73.757" fill="#006B62" r="2.1"/>
+<circle cx="260.808" cy="71.561" fill="#006B62" r="2.1"/>
+<circle cx="260.938" cy="71.194" fill="#006B62" r="2.1"/>
+<circle cx="271.232" cy="68.370" fill="#006B62" r="2.1"/>
+<circle cx="272.260" cy="65.755" fill="#006B62" r="2.1"/>
+<circle cx="272.260" cy="64.029" fill="#006B62" r="2.1"/>
+<circle cx="272.776" cy="68.265" fill="#006B62" r="2.1"/>
+<circle cx="274.706" cy="64.291" fill="#006B62" r="2.1"/>
+<circle cx="275.864" cy="70.463" fill="#006B62" r="2.1"/>
+<circle cx="278.180" cy="69.260" fill="#006B62" r="2.1"/>
+<circle cx="283.712" cy="68.998" fill="#006B62" r="2.1"/>
+<circle cx="287.702" cy="59.584" fill="#006B62" r="2.1"/>
+<circle cx="290.018" cy="58.643" fill="#006B62" r="2.1"/>
+<circle cx="291.690" cy="56.551" fill="#006B62" r="2.1"/>
+<circle cx="301.984" cy="53.675" fill="#006B62" r="2.1"/>
+<circle cx="309.060" cy="49.699" fill="#006B62" r="2.1"/>
+<circle cx="326.432" cy="42.691" fill="#006B62" r="2.1"/>
+<circle cx="198.016" cy="97.135" fill="#496171" r="2.45"/>
+<circle cx="202.004" cy="94.729" fill="#496171" r="2.45"/>
+<circle cx="205.222" cy="96.403" fill="#496171" r="2.45"/>
+<circle cx="205.994" cy="95.514" fill="#496171" r="2.45"/>
+<circle cx="208.824" cy="92.376" fill="#496171" r="2.45"/>
+<circle cx="209.340" cy="94.677" fill="#496171" r="2.45"/>
+<circle cx="213.070" cy="95.671" fill="#496171" r="2.45"/>
+<circle cx="215.644" cy="93.788" fill="#496171" r="2.45"/>
+<circle cx="215.644" cy="92.480" fill="#496171" r="2.45"/>
+<circle cx="228.768" cy="90.179" fill="#496171" r="2.45"/>
+<circle cx="232.372" cy="90.597" fill="#496171" r="2.45"/>
+<circle cx="240.606" cy="93.526" fill="#496171" r="2.45"/>
+<circle cx="300.440" cy="70.672" fill="#496171" r="2.45"/>
+<circle cx="303.014" cy="54.145" fill="#496171" r="2.45"/>
+<circle cx="303.400" cy="53.047" fill="#496171" r="2.45"/>
+<circle cx="306.874" cy="53.099" fill="#496171" r="2.45"/>
+<circle cx="310.606" cy="52.523" fill="#496171" r="2.45"/>
+<circle cx="320.642" cy="53.727" fill="#496171" r="2.45"/>
+<circle cx="329.778" cy="41.593" fill="#496171" r="2.45"/>
+<circle cx="334.410" cy="41.802" fill="#496171" r="2.45"/>
+<circle cx="183.090" cy="124.174" fill="#FFFFFF" r="3.35"/>
+<circle cx="183.090" cy="124.174" fill="#B4381C" r="2.62"/>
+<circle cx="183.348" cy="122.657" fill="#FFFFFF" r="3.35"/>
+<circle cx="183.348" cy="122.657" fill="#B4381C" r="2.62"/>
+<circle cx="184.634" cy="106.235" fill="#FFFFFF" r="3.35"/>
+<circle cx="184.634" cy="106.235" fill="#B4381C" r="2.62"/>
+<circle cx="186.178" cy="103.725" fill="#FFFFFF" r="3.35"/>
+<circle cx="186.178" cy="103.725" fill="#B4381C" r="2.62"/>
+<circle cx="188.622" cy="103.463" fill="#FFFFFF" r="3.35"/>
+<circle cx="188.622" cy="103.463" fill="#B4381C" r="2.62"/>
+<circle cx="192.098" cy="104.509" fill="#FFFFFF" r="3.35"/>
+<circle cx="192.098" cy="104.509" fill="#B4381C" r="2.62"/>
+<circle cx="192.870" cy="101.267" fill="#FFFFFF" r="3.35"/>
+<circle cx="192.870" cy="101.267" fill="#B4381C" r="2.62"/>
+<circle cx="192.870" cy="99.593" fill="#FFFFFF" r="3.35"/>
+<circle cx="192.870" cy="99.593" fill="#B4381C" r="2.62"/>
+<circle cx="193.126" cy="100.691" fill="#FFFFFF" r="3.35"/>
+<circle cx="193.126" cy="100.691" fill="#B4381C" r="2.62"/>
+<circle cx="193.642" cy="101.371" fill="#FFFFFF" r="3.35"/>
+<circle cx="193.642" cy="101.371" fill="#B4381C" r="2.62"/>
+<circle cx="195.056" cy="106.339" fill="#FFFFFF" r="3.35"/>
+<circle cx="195.056" cy="106.339" fill="#B4381C" r="2.62"/>
+<circle cx="198.660" cy="102.627" fill="#FFFFFF" r="3.35"/>
+<circle cx="198.660" cy="102.627" fill="#B4381C" r="2.62"/>
+<circle cx="202.004" cy="99.174" fill="#FFFFFF" r="3.35"/>
+<circle cx="202.004" cy="99.174" fill="#B4381C" r="2.62"/>
+<circle cx="365.000" cy="51.000" fill="#006B62" r="2.6"/>
+<text x="374.000" y="54.000" font-family="DejaVu Sans, sans-serif" font-size="8.35" fill="#006B62" font-weight="700" text-anchor="start">79 correct</text>
+<circle cx="365.000" cy="69.000" fill="#496171" r="2.6"/>
+<text x="374.000" y="72.000" font-family="DejaVu Sans, sans-serif" font-size="8.35" fill="#496171" font-weight="700" text-anchor="start">20 open, above</text>
+<circle cx="365.000" cy="87.000" fill="#B4381C" r="2.6"/>
+<text x="374.000" y="90.000" font-family="DejaVu Sans, sans-serif" font-size="8.35" fill="#B4381C" font-weight="700" text-anchor="start">13 open, below</text>
+<path d="M361.000 101.000 L488.000 101.000" fill="none" stroke="#D0DDE2" stroke-width="0.7"/>
+<text x="361.000" y="117.000" font-family="DejaVu Sans, sans-serif" font-size="8.3" fill="#142C3C" font-weight="700" text-anchor="start">3.2 V decision floor</text>
+<text x="361.000" y="132.000" font-family="DejaVu Sans, sans-serif" font-size="8" fill="#496171" font-weight="400" text-anchor="start">25 short pulses have</text>
+<text x="361.000" y="144.000" font-family="DejaVu Sans, sans-serif" font-size="8" fill="#496171" font-weight="400" text-anchor="start">no later voltage.</text>
+<text x="361.000" y="160.000" font-family="DejaVu Sans, sans-serif" font-size="8" fill="#496171" font-weight="400" text-anchor="start">One test article.</text>
+</svg>

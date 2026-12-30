@@ -1,0 +1,64 @@
+{
+  "format": "fork.design/1",
+  "id": "servo-rail",
+  "condition": "prototype-A fixture 1",
+  "assumptions": [
+    "Linear, time-invariant small-signal one-port throughout acquisition.",
+    "Simultaneous RMS tones are orthogonal. Only the specified ripple dissipations enter the budget.",
+    "Series sum of the stated positive mode families, with the specified mass caps.",
+    "Reported errors enclose the truth component by component, including any discrepancy."
+  ],
+  "plant": {
+    "kind": "impedance",
+    "tones_hz": {
+      "low": 200,
+      "start": 1000,
+      "a": 8000,
+      "mid": 16000,
+      "b": 80000,
+      "end": 150000,
+      "high": 400000,
+      "spare": 35000
+    },
+    "load_rms_A": {
+      "a": 3,
+      "b": 2
+    },
+    "series_mohm": "1.2",
+    "blocks": [
+      {
+        "id": "contact",
+        "mode": "R",
+        "cap": 22,
+        "stage": 0
+      },
+      {
+        "id": "trace",
+        "mode": "L",
+        "cap": "0.5",
+        "stage": 0
+      },
+      {
+        "id": "bulk",
+        "mode": "RC",
+        "pole_hz": [
+          100,
+          60000
+        ],
+        "cap": 12,
+        "stage": 1
+      },
+      {
+        "id": "antiresonance",
+        "mode": "RLC",
+        "Q": 22,
+        "pole_hz": [
+          4000,
+          200000
+        ],
+        "cap": 24,
+        "stage": 2
+      }
+    ]
+  }
+}

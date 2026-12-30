@@ -1,0 +1,12 @@
+{
+  "format": "fork.shunts/1",
+  "tone": "b",
+  "limit_mVrms": 40,
+  "cost_unit": "illustrative placement credits",
+  "options": [
+    {"form": "open", "id": "unmodified", "cost": 0},
+    {"form": "series-RC", "id": "ceramic", "cost": 1, "esr_mohm": ["0.3","0.5"], "xc_mohm": [17,19]},
+    {"form": "series-RC", "id": "polymer", "cost": 2, "esr_mohm": ["1.8","2.2"], "xc_mohm": ["9.5","10.5"]},
+    {"form": "series-RC", "id": "damped-bank", "cost": 3, "esr_mohm": ["3.6","4.4"], "xc_mohm": ["4.5","5.5"]}
+  ]
+}

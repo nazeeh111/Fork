@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 490 218" width="980" height="436">
+<title>Two voltage samples support passive ports whose proposed peaks are near 5.48 and 70.35 millivolts.</title>
+<rect width="490" height="218" fill="white"/>
+<text x="0.000" y="13.000" font-family="DejaVu Sans Mono, monospace" font-size="8" fill="#006B62" font-weight="700" text-anchor="start">FIG. B</text>
+<text x="53.000" y="13.000" font-family="DejaVu Sans, sans-serif" font-size="10" fill="#142C3C" font-weight="700" text-anchor="start">The same evidence permits two different peak drops</text>
+<path d="M32.000 163.600 L431.000 163.600" fill="none" stroke="#D0DDE2" stroke-width="0.6"/>
+<text x="26.000" y="166.600" font-family="DejaVu Sans Mono, monospace" font-size="7.3" fill="#496171" font-weight="400" text-anchor="end">-20</text>
+<path d="M32.000 137.000 L431.000 137.000" fill="none" stroke="#D0DDE2" stroke-width="0.6"/>
+<text x="26.000" y="140.000" font-family="DejaVu Sans Mono, monospace" font-size="7.3" fill="#496171" font-weight="400" text-anchor="end">0</text>
+<path d="M32.000 110.400 L431.000 110.400" fill="none" stroke="#D0DDE2" stroke-width="0.6"/>
+<text x="26.000" y="113.400" font-family="DejaVu Sans Mono, monospace" font-size="7.3" fill="#496171" font-weight="400" text-anchor="end">20</text>
+<path d="M32.000 83.800 L431.000 83.800" fill="none" stroke="#D0DDE2" stroke-width="0.6"/>
+<text x="26.000" y="86.800" font-family="DejaVu Sans Mono, monospace" font-size="7.3" fill="#496171" font-weight="400" text-anchor="end">40</text>
+<path d="M32.000 57.200 L431.000 57.200" fill="none" stroke="#D0DDE2" stroke-width="0.6"/>
+<text x="26.000" y="60.200" font-family="DejaVu Sans Mono, monospace" font-size="7.3" fill="#496171" font-weight="400" text-anchor="end">60</text>
+<text x="0.000" y="33.000" font-family="DejaVu Sans Mono, monospace" font-size="7.7" fill="#496171" font-weight="400" text-anchor="start">mV</text>
+<text x="38.000" y="180.000" font-family="DejaVu Sans Mono, monospace" font-size="7.5" fill="#496171" font-weight="400" text-anchor="middle">1</text>
+<text x="72.500" y="180.000" font-family="DejaVu Sans Mono, monospace" font-size="7.5" fill="#496171" font-weight="400" text-anchor="middle">2</text>
+<text x="107.000" y="180.000" font-family="DejaVu Sans Mono, monospace" font-size="7.5" fill="#496171" font-weight="400" text-anchor="middle">3</text>
+<text x="141.500" y="180.000" font-family="DejaVu Sans Mono, monospace" font-size="7.5" fill="#496171" font-weight="400" text-anchor="middle">4</text>
+<text x="176.000" y="180.000" font-family="DejaVu Sans Mono, monospace" font-size="7.5" fill="#496171" font-weight="400" text-anchor="middle">5</text>
+<text x="210.500" y="180.000" font-family="DejaVu Sans Mono, monospace" font-size="7.5" fill="#496171" font-weight="400" text-anchor="middle">6</text>
+<text x="245.000" y="180.000" font-family="DejaVu Sans Mono, monospace" font-size="7.5" fill="#496171" font-weight="400" text-anchor="middle">7</text>
+<text x="279.500" y="180.000" font-family="DejaVu Sans Mono, monospace" font-size="7.5" fill="#496171" font-weight="400" text-anchor="middle">8</text>
+<text x="314.000" y="180.000" font-family="DejaVu Sans Mono, monospace" font-size="7.5" fill="#496171" font-weight="400" text-anchor="middle">9</text>
+<text x="348.500" y="180.000" font-family="DejaVu Sans Mono, monospace" font-size="7.5" fill="#496171" font-weight="400" text-anchor="middle">10</text>
+<text x="383.000" y="180.000" font-family="DejaVu Sans Mono, monospace" font-size="7.5" fill="#496171" font-weight="400" text-anchor="middle">11</text>
+<text x="417.500" y="180.000" font-family="DejaVu Sans Mono, monospace" font-size="7.5" fill="#496171" font-weight="400" text-anchor="middle">12</text>
+<path d="M32.000 110.400 L431.000 110.400" fill="none" stroke="#8C5714" stroke-width="1" stroke-dasharray="3 2"/>
+<text x="439.000" y="113.400" font-family="DejaVu Sans, sans-serif" font-size="8" fill="#8C5714" font-weight="700" text-anchor="start">limit</text>
+<path d="M38.000 134.367 L72.500 130.569" fill="none" stroke="#006B62" stroke-width="1.55"/>
+<path d="M72.500 130.569 L107.000 129.711" fill="none" stroke="#006B62" stroke-width="1.55"/>
+<path d="M107.000 129.711 L141.500 137.830" fill="none" stroke="#006B62" stroke-width="1.55"/>
+<path d="M141.500 137.830 L176.000 148.185" fill="none" stroke="#006B62" stroke-width="1.55"/>
+<path d="M176.000 148.185 L210.500 129.711" fill="none" stroke="#006B62" stroke-width="1.55"/>
+<path d="M210.500 129.711 L245.000 129.711" fill="none" stroke="#006B62" stroke-width="1.55"/>
+<path d="M245.000 129.711 L279.500 150.781" fill="none" stroke="#006B62" stroke-width="1.55"/>
+<path d="M279.500 150.781 L314.000 129.711" fill="none" stroke="#006B62" stroke-width="1.55"/>
+<path d="M314.000 129.711 L348.500 129.711" fill="none" stroke="#006B62" stroke-width="1.55"/>
+<path d="M348.500 129.711 L383.000 159.311" fill="none" stroke="#006B62" stroke-width="1.55"/>
+<path d="M383.000 159.311 L417.500 134.528" fill="none" stroke="#006B62" stroke-width="1.55"/>
+<circle cx="38.000" cy="134.367" fill="#006B62" r="2.5"/>
+<circle cx="72.500" cy="130.569" fill="#006B62" r="2.5"/>
+<circle cx="107.000" cy="129.711" fill="#006B62" r="2.5"/>
+<circle cx="141.500" cy="137.830" fill="#006B62" r="2.5"/>
+<circle cx="176.000" cy="148.185" fill="#006B62" r="2.5"/>
+<circle cx="210.500" cy="129.711" fill="#006B62" r="2.5"/>
+<circle cx="245.000" cy="129.711" fill="#006B62" r="2.5"/>
+<circle cx="279.500" cy="150.781" fill="#006B62" r="2.5"/>
+<circle cx="314.000" cy="129.711" fill="#006B62" r="2.5"/>
+<circle cx="348.500" cy="129.711" fill="#006B62" r="2.5"/>
+<circle cx="383.000" cy="159.311" fill="#006B62" r="2.5"/>
+<circle cx="417.500" cy="134.528" fill="#006B62" r="2.5"/>
+<text x="439.000" y="132.711" font-family="DejaVu Sans Mono, monospace" font-size="8.5" fill="#006B62" font-weight="700" text-anchor="start">5.48</text>
+<path d="M38.000 134.313 L72.500 130.397" fill="none" stroke="#B4381C" stroke-width="1.55"/>
+<path d="M72.500 130.397 L107.000 125.064" fill="none" stroke="#B4381C" stroke-width="1.55"/>
+<path d="M107.000 125.064 L141.500 122.207" fill="none" stroke="#B4381C" stroke-width="1.55"/>
+<path d="M141.500 122.207 L176.000 119.744" fill="none" stroke="#B4381C" stroke-width="1.55"/>
+<path d="M176.000 119.744 L210.500 96.887" fill="none" stroke="#B4381C" stroke-width="1.55"/>
+<path d="M210.500 96.887 L245.000 105.274" fill="none" stroke="#B4381C" stroke-width="1.55"/>
+<path d="M245.000 105.274 L279.500 104.206" fill="none" stroke="#B4381C" stroke-width="1.55"/>
+<path d="M279.500 104.206 L314.000 65.147" fill="none" stroke="#B4381C" stroke-width="1.55"/>
+<path d="M314.000 65.147 L348.500 92.625" fill="none" stroke="#B4381C" stroke-width="1.55"/>
+<path d="M348.500 92.625 L383.000 88.603" fill="none" stroke="#B4381C" stroke-width="1.55"/>
+<path d="M383.000 88.603 L417.500 43.440" fill="none" stroke="#B4381C" stroke-width="1.55"/>
+<circle cx="38.000" cy="134.313" fill="#B4381C" r="2.5"/>
+<circle cx="72.500" cy="130.397" fill="#B4381C" r="2.5"/>
+<circle cx="107.000" cy="125.064" fill="#B4381C" r="2.5"/>
+<circle cx="141.500" cy="122.207" fill="#B4381C" r="2.5"/>
+<circle cx="176.000" cy="119.744" fill="#B4381C" r="2.5"/>
+<circle cx="210.500" cy="96.887" fill="#B4381C" r="2.5"/>
+<circle cx="245.000" cy="105.274" fill="#B4381C" r="2.5"/>
+<circle cx="279.500" cy="104.206" fill="#B4381C" r="2.5"/>
+<circle cx="314.000" cy="65.147" fill="#B4381C" r="2.5"/>
+<circle cx="348.500" cy="92.625" fill="#B4381C" r="2.5"/>
+<circle cx="383.000" cy="88.603" fill="#B4381C" r="2.5"/>
+<circle cx="417.500" cy="43.440" fill="#B4381C" r="2.5"/>
+<text x="439.000" y="46.440" font-family="DejaVu Sans Mono, monospace" font-size="8.5" fill="#B4381C" font-weight="700" text-anchor="start">70.35</text>
+<path d="M30.000 196.000 L42.000 196.000" fill="none" stroke="#006B62" stroke-width="2"/>
+<text x="47.000" y="199.000" font-family="DejaVu Sans, sans-serif" font-size="8" fill="#006B62" font-weight="700" text-anchor="start">Low-peak model</text>
+<path d="M172.000 196.000 L184.000 196.000" fill="none" stroke="#B4381C" stroke-width="2"/>
+<text x="189.000" y="199.000" font-family="DejaVu Sans, sans-serif" font-size="8" fill="#B4381C" font-weight="700" text-anchor="start">High-peak model</text>
+<text x="486.000" y="199.000" font-family="DejaVu Sans Mono, monospace" font-size="8" fill="#496171" font-weight="400" text-anchor="end">100 ns slots</text>
+<text x="0.000" y="215.000" font-family="DejaVu Sans, sans-serif" font-size="8" fill="#496171" font-weight="400" text-anchor="start">Each point is a slot mean on the proposed load. Lines connect samples for readability.</text>
+</svg>

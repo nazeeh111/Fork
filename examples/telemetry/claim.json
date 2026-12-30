@@ -1,0 +1,11 @@
+{
+  "format": "fork.claim/1",
+  "kind": "linear",
+  "offset": 25,
+  "limit": 36,
+  "unit": "degC",
+  "resolution": "1.1",
+  "weights": {
+    "rise320": 1
+  }
+}

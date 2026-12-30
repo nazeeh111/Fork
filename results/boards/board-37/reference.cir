@@ -1,0 +1,46 @@
+Fork one-port counterexample. Synthetic network. One amp is AC normalization only.
+Itest 0 port dc 0 ac 1
+R1 port p1 1.0434096241636007e-02
+L2 p1 p2 8.8541999372100948e-09
+R3 p2 p3 8.5499106668840506e-03
+C4 p2 p3 5.4361897734934448e-03
+L5 p2 p3 8.2105528648119277e-10
+R6 p3 0 6.7177869525517544e-03
+C7 p3 0 6.4610532310707319e-02
+L8 p3 0 6.0243529846302512e-09
+.control
+set noaskquit
+set numdgt=16
+ac lin 1 8.0160000000000000e+03 8.0160000000000000e+03
+wrdata measurements.tsv v(port)
+set appendwrite
+ac lin 1 7.4900000000000000e+04 7.4900000000000000e+04
+wrdata measurements.tsv v(port)
+set appendwrite
+ac lin 1 1.5000000000000000e+05 1.5000000000000000e+05
+wrdata measurements.tsv v(port)
+set appendwrite
+ac lin 1 8.1763199999999997e+03 8.1763199999999997e+03
+wrdata measurements.tsv v(port)
+set appendwrite
+ac lin 1 7.6398000000000000e+04 7.6398000000000000e+04
+wrdata measurements.tsv v(port)
+set appendwrite
+ac lin 1 4.0000000000000000e+05 4.0000000000000000e+05
+wrdata measurements.tsv v(port)
+set appendwrite
+ac lin 1 2.0000000000000000e+02 2.0000000000000000e+02
+wrdata measurements.tsv v(port)
+set appendwrite
+ac lin 1 1.6000000000000000e+04 1.6000000000000000e+04
+wrdata measurements.tsv v(port)
+set appendwrite
+ac lin 1 3.5000000000000000e+04 3.5000000000000000e+04
+wrdata measurements.tsv v(port)
+set appendwrite
+ac lin 1 1.0000000000000000e+03 1.0000000000000000e+03
+wrdata measurements.tsv v(port)
+set appendwrite
+quit
+.endc
+.end

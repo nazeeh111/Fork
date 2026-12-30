@@ -1,0 +1,12 @@
+{
+  "format": "fork.transfer-plan/1",
+  "type": "Exploratory analysis after scoring the primary comparison. Not a second blind evaluation.",
+  "question": "Does adding an unknown distribution of lossy lead modes repair the observed response mismatch? What does it cost in predictive width and decisions on the original task?",
+  "inputs": "Same three pilot frequencies, plus exactly the same paid record (if any) as the frozen Fork policy, and the same error radii. Freeze all historic actions including abstentions. Do not select a new probe here.",
+  "transfer": "A separate group of 24 18650 LFP runs labeled by state of charge with uncertain identity. No action beyond the three pilot observations. No claim that these are new physical devices. The different coin cells have different frequency grids and are excluded.",
+  "extra": {"id":"lossy-lead","mode":"RL","pole_hz":["0.1",100000],"cap":12,"stage":2},
+  "calibration": "Compare raw containment of the measured proxy and overlap with its error interval (radius 0.1864 mW), decision counts, conditional widths and miss lengths across thresholds. No distributional coverage guarantee.",
+  "threshold_sensitivity": "For each interval [L,U] and observed proxy y, wrong-release thresholds have length max(0,y-U), thresholds of wrong rejection have length max(0,L-y). Report longest miss and mean total miss over finite intervals. These lengths are not independent replicates. Preserve intervals and missingness.",
+  "comparators": ["original", "plus-RL"],
+  "caveat": "This hypothesis was informed by poor primary calibration and exploratory complete-sweep tests. Alternate terminal representations do not establish the cause of any mismatch."
+}

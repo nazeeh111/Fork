@@ -1,0 +1,16 @@
+Fork normalized RC voltage drop. Simulation only. One ampere step.
+Istep 0 port PULSE(0 1 0 8.0000000000000005e-09 8.0000000000000005e-09 1.6000000000000000e+01 3.2000000000000000e+01)
+R1 port p1 7.5379722664203064e-02
+C1 port p1 1.6975209644070826e+00
+R2 p1 p2 2.5806690665890059e-01
+C2 p1 p2 5.5682002571729061e-01
+C3 p2 0 2.4128844603142994e+01
+.options reltol=1e-8 abstol=1e-12 vntol=1e-11
+.control
+set noaskquit
+set numdgt=16
+tran 8.0000000000000004e-04 8.0000000000000000e+00 0 8.0000000000000004e-04 uic
+wrdata response.tsv v(port)
+quit
+.endc
+.end

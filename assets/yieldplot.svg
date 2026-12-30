@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 490 195" width="980" height="390">
+<title>Transport waits less on Samsung, while the early fixed rule dominates it on sodium.</title>
+<rect width="490" height="195" fill="white"/>
+<text x="0.000" y="13.000" font-family="DejaVu Sans Mono, monospace" font-size="8" fill="#006B62" font-weight="700" text-anchor="start">FIG. E</text>
+<text x="53.000" y="13.000" font-family="DejaVu Sans, sans-serif" font-size="10" fill="#142C3C" font-weight="700" text-anchor="start">A good acquisition policy can change across devices</text>
+<text x="0.000" y="37.000" font-family="DejaVu Sans, sans-serif" font-size="9.5" fill="#142C3C" font-weight="700" text-anchor="start">Samsung 30Q</text>
+<text x="234.000" y="37.000" font-family="DejaVu Sans Mono, monospace" font-size="7.7" fill="#496171" font-weight="400" text-anchor="end">correct / wait</text>
+<text x="0.000" y="58.000" font-family="DejaVu Sans, sans-serif" font-size="7.8" fill="#142C3C" font-weight="700" text-anchor="start">Transport</text>
+<rect x="64.000" y="51.700" width="99.000" height="6.300" fill="#E8EFF2"/>
+<rect x="64.000" y="51.700" width="20.448" height="6.300" fill="#006B62"/>
+<text x="234.000" y="58.000" font-family="DejaVu Sans Mono, monospace" font-size="8.2" fill="#203947" font-weight="400" text-anchor="end">507 / 423</text>
+<text x="0.000" y="83.000" font-family="DejaVu Sans, sans-serif" font-size="7.8" fill="#142C3C" font-weight="400" text-anchor="start">Learned</text>
+<rect x="64.000" y="76.700" width="99.000" height="6.300" fill="#E8EFF2"/>
+<rect x="64.000" y="76.700" width="37.173" height="6.300" fill="#26598A"/>
+<text x="234.000" y="83.000" font-family="DejaVu Sans Mono, monospace" font-size="8.2" fill="#203947" font-weight="400" text-anchor="end">512 / 769</text>
+<text x="0.000" y="108.000" font-family="DejaVu Sans, sans-serif" font-size="7.8" fill="#142C3C" font-weight="400" text-anchor="start">Index 3</text>
+<rect x="64.000" y="101.700" width="99.000" height="6.300" fill="#E8EFF2"/>
+<rect x="64.000" y="101.700" width="24.750" height="6.300" fill="#26598A"/>
+<text x="234.000" y="108.000" font-family="DejaVu Sans Mono, monospace" font-size="8.2" fill="#203947" font-weight="400" text-anchor="end">490 / 512</text>
+<text x="0.000" y="133.000" font-family="DejaVu Sans, sans-serif" font-size="7.8" fill="#142C3C" font-weight="400" text-anchor="start">Index 9</text>
+<rect x="64.000" y="126.700" width="99.000" height="6.300" fill="#E8EFF2"/>
+<rect x="64.000" y="126.700" width="99.000" height="6.300" fill="#26598A"/>
+<text x="234.000" y="133.000" font-family="DejaVu Sans Mono, monospace" font-size="8.2" fill="#203947" font-weight="400" text-anchor="end">520 / 2,048</text>
+<text x="0.000" y="154.000" font-family="DejaVu Sans, sans-serif" font-size="7.5" fill="#496171" font-weight="400" text-anchor="start">538 endpoints   ·   bars scale to 2,048 wait units</text>
+<text x="252.000" y="37.000" font-family="DejaVu Sans, sans-serif" font-size="9.5" fill="#142C3C" font-weight="700" text-anchor="start">Sodium ion</text>
+<text x="486.000" y="37.000" font-family="DejaVu Sans Mono, monospace" font-size="7.7" fill="#496171" font-weight="400" text-anchor="end">correct / wait</text>
+<text x="252.000" y="58.000" font-family="DejaVu Sans, sans-serif" font-size="7.8" fill="#142C3C" font-weight="700" text-anchor="start">Transport</text>
+<rect x="316.000" y="51.700" width="99.000" height="6.300" fill="#E8EFF2"/>
+<rect x="316.000" y="51.700" width="35.357" height="6.300" fill="#006B62"/>
+<text x="486.000" y="58.000" font-family="DejaVu Sans Mono, monospace" font-size="8.2" fill="#203947" font-weight="400" text-anchor="end">77 / 140</text>
+<text x="252.000" y="83.000" font-family="DejaVu Sans, sans-serif" font-size="7.8" fill="#142C3C" font-weight="400" text-anchor="start">Forest</text>
+<rect x="316.000" y="76.700" width="99.000" height="6.300" fill="#E8EFF2"/>
+<rect x="316.000" y="76.700" width="76.270" height="6.300" fill="#26598A"/>
+<text x="486.000" y="83.000" font-family="DejaVu Sans Mono, monospace" font-size="8.2" fill="#203947" font-weight="400" text-anchor="end">80 / 302</text>
+<text x="252.000" y="108.000" font-family="DejaVu Sans, sans-serif" font-size="7.8" fill="#142C3C" font-weight="400" text-anchor="start">Index 3</text>
+<rect x="316.000" y="101.700" width="99.000" height="6.300" fill="#E8EFF2"/>
+<rect x="316.000" y="101.700" width="24.750" height="6.300" fill="#26598A"/>
+<text x="486.000" y="108.000" font-family="DejaVu Sans Mono, monospace" font-size="8.2" fill="#203947" font-weight="400" text-anchor="end">77 / 98</text>
+<text x="252.000" y="133.000" font-family="DejaVu Sans, sans-serif" font-size="7.8" fill="#142C3C" font-weight="400" text-anchor="start">D-opt</text>
+<rect x="316.000" y="126.700" width="99.000" height="6.300" fill="#E8EFF2"/>
+<rect x="316.000" y="126.700" width="99.000" height="6.300" fill="#26598A"/>
+<text x="486.000" y="133.000" font-family="DejaVu Sans Mono, monospace" font-size="8.2" fill="#203947" font-weight="400" text-anchor="end">80 / 392</text>
+<text x="252.000" y="154.000" font-family="DejaVu Sans, sans-serif" font-size="7.5" fill="#496171" font-weight="400" text-anchor="start">80 endpoints   ·   bars scale to 392 wait units</text>
+<path d="M0.000 165.000 L490.000 165.000" fill="none" stroke="#D0DDE2" stroke-width="1"/>
+<text x="0.000" y="179.000" font-family="DejaVu Sans, sans-serif" font-size="8" fill="#496171" font-weight="400" text-anchor="start">Retrospective decisions. Time here means a recorded index, not elapsed seconds.</text>
+<text x="0.000" y="191.000" font-family="DejaVu Sans, sans-serif" font-size="7.4" fill="#496171" font-weight="400" text-anchor="start">Samsung values adapted from ARTS-Lab, CC BY-SA 4.0. Sodium source by MaxMax-embedded.</text>
+</svg>

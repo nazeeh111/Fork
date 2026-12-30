@@ -1,0 +1,17 @@
+"""Public API. Checking an artifact does not require a numerical optimizer."""
+
+__version__ = "0.2.0"
+
+
+def verify(design, claim, evidence, budget, **options):
+    """Compute and independently replay a conditional decision on four JSON objects."""
+    from .engine import verify as run
+
+    return run(design, claim, evidence, budget, **options)
+
+
+def check(bundle, **inputs):
+    """Validate a proof against optional pinned inputs, using only standard Python."""
+    from .check import check as replay
+
+    return replay(bundle, **inputs)

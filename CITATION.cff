@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Cite the version and commit of Fork used for verification. Cite the original measurement sources separately."
+title: "Fork"
+type: software
+version: "0.3.0"
+authors:
+  - name: "Fork contributors"
+license: MIT
+repository-code: "https://github.com/nazeeh111/Fork"
+abstract: "A local verification engine for electrical design claims, counterexample circuits, calibration range and workload scheduling."
+keywords:
+  - experimental design
+  - optimal recovery
+  - passivity
+  - power integrity
+  - verification

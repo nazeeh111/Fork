@@ -1,0 +1,587 @@
+"""Verify an engineering claim under explicit assumptions and a local probe budget."""
+
+from __future__ import annotations
+
+import argparse
+import csv
+import json
+import sys
+
+from . import __version__
+from .check import NAMES, check, display
+from .io import encode, loads, plain, read, write
+from .operations import dispatch, request, revision, update
+
+ERRORS = (
+    csv.Error,
+    ValueError,
+    KeyError,
+    IndexError,
+    TypeError,
+    OSError,
+    ArithmeticError,
+    RecursionError,
+    RuntimeError,
+    ImportError,
+)
+
+
+def unit_for(n, unit):
+    return "credit" if n == 1 and unit == "credits" else unit
+
+
+def summarize(receipt):
+    decision = receipt["result"]
+    c = decision["claim"]
+    p = decision["plan"]
+    limit = (
+        display(c["limit"]) if display(c["limit"]) == display(c["limit"], up=True) else c["limit"]
+    )
+    result = [
+        f"{decision['status'].upper()}  {decision['design']}  ·  {decision['source']}",
+        f"  Limit {c['relation']} {limit} {c['unit']}   |   outer bounds {c['outer'][0] or '?'} to {c['outer'][1] or '?'}",
+        f"  {decision['meaning']}",
+        "  Evidence  "
+        + "  →  ".join(str(d["stage"]) + " " + d["status"] for d in decision["mechanisms"]),
+    ]
+    for name, world in decision["witnesses"].items():
+        result.append(
+            f"  {name:<6} {world['value'][0]} {c['unit']}   {len(world['network'])} active modes"
+        )
+    result.append(f"  Plan   {p['status']}  ·  {p['reason']}")
+    if p["request"]:
+        req = p["request"]
+        result.append(
+            f"  Next   {req['action']}  ·  cost {req['cost']} {unit_for(req['cost'], p['cost_unit'])}   ·  {req['information_bits']} {'bit' if req['information_bits'] == '1' else 'bits'} on the opposing pair"
+        )
+        result.append(
+            f"  Batch  {', '.join(p['batch'])}   ·  crossing width <= {p['upper_crossing_width'] or 'none'} {c['unit']}"
+        )
+    if p["status"] != "not_requested":
+        result.append(
+            f"  Cost   fixed lower {p['fixed_lower']}   adaptive lower {p['adaptive_lower']}   remaining {p['remaining']} {p['cost_unit']}"
+        )
+    data = receipt["inputs"]
+    if data["design"]["plant"]["kind"] == "impedance" and data["claim"]["kind"] == "loss":
+        result.append(
+            "  Use fork boundary on this receipt to test what depends on the component assumptions."
+        )
+    result += ["  " + decision["scope"], "  " + receipt["certificate_sha256"]]
+    return "\n".join(result)
+
+
+def parser():
+    a = argparse.ArgumentParser(prog="fork", description=__doc__)
+    a.add_argument("--version", action="version", version=__version__)
+    sub = a.add_subparsers(dest="cmd", required=True)
+    p = sub.add_parser(
+        "verify", help="Search mechanism envelopes, attack the claim and price new evidence"
+    )
+    p.add_argument("design")
+    for name in NAMES[1:]:
+        p.add_argument("--" + name, required=True)
+    p.add_argument("--grid", type=int, default=24)
+    p.add_argument("--steps", type=int, default=9)
+    p.add_argument("--rounds", type=int, default=40)
+    p.add_argument("--diagnostics", action="store_true")
+    p.add_argument(
+        "--support",
+        choices=["geometric", "workload", "uniform"],
+        default="geometric",
+        help="Where to start the RLC search. Workload includes operating tones.",
+    )
+    p.add_argument("--seed", type=int, default=0, help="Random seed for uniform poles")
+    for cmd, help_text in [
+        ("check", "Check a certificate without SciPy"),
+        ("request", "Issue the next proposed experiment"),
+        ("update", "Consume a receipt-bound observation and recheck"),
+        ("revise", "Bound the largest RMS scaling supported by this evidence"),
+        ("circuits", "Export compatible passive SPICE networks"),
+    ]:
+        item = sub.add_parser(cmd, help=help_text)
+        item.add_argument("receipt")
+        if cmd == "check":
+            for name in NAMES:
+                item.add_argument("--" + name)
+        if cmd == "update":
+            item.add_argument("observation")
+        if cmd == "revise":
+            item.add_argument("--design-out")
+        if cmd == "circuits":
+            item.add_argument("directory")
+            item.add_argument("--simulate", action="store_true")
+    for command in ("boundary", "boundary-check"):
+        item = sub.add_parser(
+            command, help="Drop topology and mode bounds or check a saved passive stress test"
+        )
+        item.add_argument("receipt")
+        if command == "boundary":
+            item.add_argument("--out")
+            item.add_argument("--no-networks", action="store_true")
+        else:
+            item.add_argument("artifact")
+        item.add_argument("--circuits")
+        item.add_argument("--simulate", action="store_true")
+        item.add_argument("--gate", action="store_true")
+        item.add_argument("--json", action="store_true")
+    for command in (
+        "stress",
+        "stress-check",
+        "harden",
+        "harden-check",
+        "margin",
+        "margin-check",
+        "step-check",
+        "execute",
+    ):
+        item = sub.add_parser(
+            command,
+            help={
+                "stress": "Bound the smallest missing passive series mechanism",
+                "stress-check": "Replay a series counterexample or lower bound",
+                "harden": "Reprice RMS current under a missing-impedance budget",
+                "harden-check": "Check a revised load and its series allowance",
+                "margin": "Bound the extra measurement error needed for a fit or decision",
+                "margin-check": "Recompute a discrepancy bound",
+                "step-check": "Verify a full request and response transition",
+                "execute": "Consume one exact approval, using an offline source",
+            }[command],
+        )
+        if command == "margin":
+            item.add_argument("design")
+            for name in NAMES[1:]:
+                item.add_argument("--" + name, required=True)
+        elif command == "margin-check":
+            item.add_argument("artifact")
+            for name in NAMES:
+                item.add_argument("--" + name)
+        else:
+            item.add_argument("receipt")
+        if command in ("margin", "stress"):
+            item.add_argument(
+                "--kind",
+                choices=["fit", "pass", "breach"],
+                default="fit" if command == "margin" else "breach",
+            )
+        if command in ("stress", "stress-check"):
+            if command == "stress":
+                item.add_argument("--materialize", action="store_true")
+                item.add_argument(
+                    "--sparse",
+                    action="store_true",
+                    help="Try few extra resonators within one percent of the example radius",
+                )
+            item.add_argument("--circuits")
+            item.add_argument("--simulate", action="store_true")
+        if command in ("harden", "harden-check"):
+            item.add_argument(
+                "--radius", required=True, help="Absolute component radius in milliohms"
+            )
+        if command == "harden":
+            item.add_argument("--design-out")
+        if command in ("stress-check", "harden-check"):
+            item.add_argument("artifact")
+        if command == "step-check":
+            item.add_argument("observation")
+            item.add_argument("child")
+        if command == "execute":
+            item.add_argument("--fixture", required=True)
+            item.add_argument("--approval", required=True)
+        if not command.endswith("-check"):
+            item.add_argument("--out", required=command == "execute")
+        item.add_argument("--json", action="store_true")
+    for command in ("shunt", "shunt-check"):
+        item = sub.add_parser(
+            command, help="Qualify a ripple filter under component tolerances and topology removal"
+        )
+        item.add_argument("receipt")
+        item.add_argument("catalog")
+        if command == "shunt":
+            item.add_argument("--out")
+        else:
+            item.add_argument("artifact")
+        item.add_argument("--circuits")
+        item.add_argument("--simulate", action="store_true")
+        item.add_argument("--json", action="store_true")
+        item.add_argument(
+            "--gate",
+            choices=["passive", "bounded"],
+            help="Require a certified option for this uncertainty class",
+        )
+    for command in ("identify", "identify-check", "hidden", "hidden-check"):
+        item = sub.add_parser(
+            command,
+            help="Price an exact decision"
+            if command.startswith("identify")
+            else "Attack a hidden inductor voltage with identical terminal observations",
+        )
+        item.add_argument("receipt")
+        if command.endswith("-check"):
+            item.add_argument("artifact")
+        else:
+            item.add_argument("--out")
+        if command == "hidden":
+            item.add_argument("--tone", required=True)
+            item.add_argument("--limit", required=True, help="RMS millivolts")
+            item.add_argument("--margin", default="1", help="Extra RMS millivolts")
+        if command.startswith("hidden"):
+            item.add_argument("--circuits")
+            item.add_argument("--simulate", action="store_true")
+        item.add_argument("--json", action="store_true")
+    for command in ("expand", "expand-check"):
+        item = sub.add_parser(
+            command, help="Add an unknown passive series port with a declared component bound"
+        )
+        item.add_argument("receipt")
+        item.add_argument(
+            "--radius",
+            required=True,
+            help="Magnitude bound in mOhm per real or imaginary component",
+        )
+        if command == "expand":
+            item.add_argument("--out")
+        else:
+            item.add_argument("child")
+        item.add_argument("--circuits")
+        item.add_argument("--simulate", action="store_true")
+        item.add_argument("--gate", action="store_true")
+        item.add_argument("--json", action="store_true")
+    for command in ("request", "update", "step-check", "execute"):
+        sub.choices[command].add_argument(
+            "--passive",
+            action="store_true",
+            help="Use the unrestricted-passive request instead of the bounded-model request",
+        )
+    for command in ("verify", "check", "update"):
+        sub.choices[command].add_argument(
+            "--passive-gate",
+            action="store_true",
+            help="Require both bounded and passivity-only loss verification",
+        )
+    capture = sub.add_parser(
+        "capture", help="Extract exact design frequencies from S1P or impedance CSV"
+    )
+    capture.add_argument("design")
+    capture.add_argument("sweep")
+    capture.add_argument("--spec", required=True)
+    capture.add_argument("--out", required=True)
+    for command in ("frontier", "frontier-check"):
+        item = sub.add_parser(
+            command, help="Price the full range of missing-impedance allowances on a contact"
+        )
+        item.add_argument("receipt")
+        if command == "frontier":
+            item.add_argument("--out")
+        else:
+            item.add_argument("artifact")
+        item.add_argument("--radius", help="mOhm per measured real or imaginary coordinate")
+        item.add_argument("--circuits")
+        item.add_argument("--simulate", action="store_true")
+        item.add_argument("--json", action="store_true")
+    sub.add_parser("agent", help="Read local JSON lines and return one result per request")
+    for cmd, item in sub.choices.items():
+        if cmd in ("check", "verify", "update"):
+            item.add_argument(
+                "--gate", action="store_true", help="Exit 1 unless universally verified"
+            )
+        if cmd in ("verify", "update", "check"):
+            item.add_argument("--json", action="store_true")
+        if cmd in ("verify", "request", "update", "revise"):
+            item.add_argument("--out")
+    return a
+
+
+def run(a):
+    if a.cmd in ("expand", "expand-check"):
+        from .expand import expand, export, replay
+
+        if a.simulate and not a.circuits:
+            raise ValueError("Use --circuits DIRECTORY")
+        parent = read(a.receipt)
+        artifact = expand(parent, a.radius) if a.cmd == "expand" else read(a.child)
+        outcome = replay(parent, a.radius, artifact)
+        if getattr(a, "out", None):
+            write(a.out, artifact)
+        if a.circuits:
+            export(parent, a.radius, artifact, a.circuits, a.simulate)
+        print(json.dumps(artifact, sort_keys=True) if a.json else summarize(artifact))
+        return int(a.gate and outcome["status"] != "verified")
+    if a.cmd in ("frontier", "frontier-check"):
+        from .frontier import check_frontier, export, frontier
+
+        if a.simulate and not a.circuits:
+            raise ValueError("Choose --circuits DIRECTORY")
+        parent = read(a.receipt)
+        doc = frontier(parent, radius=a.radius) if a.cmd == "frontier" else read(a.artifact)
+        check_frontier(parent, doc, radius=a.radius)
+        if getattr(a, "out", None):
+            write(a.out, doc)
+        if a.circuits:
+            export(parent, doc, a.circuits, simulate=a.simulate)
+        if a.json:
+            print(json.dumps(doc, sort_keys=True))
+        else:
+            print("PASSIVE SERIES ALLOWANCE   /   minimum worst-case experiment cost")
+            for step in doc["stages"]:
+                start = "[" if step["after"] is None else "("
+                close = ")" if step["through"] == "infinite" else "]"
+                span = f"{start}{step['after'] or '0'}, {step['through']}{close}"
+                fee = step["minimum"] if step["minimum"] is not None else "unresolved"
+                print(
+                    f"  {span:<24} mOhm   {fee} {unit_for(fee, doc['cost_unit'])}    {', '.join(step.get('batch', []))}"
+                )
+            short = doc["query"]
+            if short:
+                print(
+                    "  At",
+                    short["radius_mohm"],
+                    "mOhm  ",
+                    short["selection"]["status"],
+                    short["selection"]["minimum"],
+                    doc["cost_unit"],
+                )
+                if opp := short.get("cheaper_counterexample"):
+                    print(
+                        "  Cheaper alternative fails at",
+                        display(opp["low"]["task_mW"]),
+                        "and",
+                        display(opp["high"]["task_mW"], up=True),
+                        "mW",
+                    )
+            print(doc["objective"])
+        return 0
+    if a.cmd == "capture":
+        from pathlib import Path
+
+        from .ingest import ingest
+
+        raw = Path(a.sweep)
+        if raw.stat().st_size > 8000000:
+            raise ValueError("Sweep size limit")
+        out = ingest(read(a.design), read(a.spec), raw.read_bytes())
+        write(a.out, out)
+        print(f"Captured {len(out['observations'])} components from {out['source']} evidence")
+        return 0
+    if a.cmd in ("identify", "identify-check", "hidden", "hidden-check"):
+        from pathlib import Path
+
+        parent = read(a.receipt)
+        if a.cmd.startswith("identify"):
+            from .identify import check_identification, identify
+
+            artifact = identify(parent) if a.cmd == "identify" else read(a.artifact)
+            result = check_identification(parent, artifact)
+            answer = {k: v for k, v in result.items() if k not in ("direct_pair", "upper", "lower")}
+            if "upper" in result:
+                answer.update(
+                    possible_batch=result["upper"].get("batch"),
+                    lower_cost=result["lower"]["cost"],
+                    upper_cost=result["upper"]["cost"],
+                )
+        else:
+            from .foster import check_hidden, hidden, simulate
+
+            if a.simulate and not a.circuits:
+                raise ValueError("Choose --circuits DIRECTORY")
+            artifact = (
+                hidden(parent, a.tone, a.limit, margin=a.margin)
+                if a.cmd == "hidden"
+                else read(a.artifact)
+            )
+            answer = check_hidden(parent, artifact)
+            if a.circuits:
+                for name, network in artifact["networks"].items():
+                    simulate(network, save=Path(a.circuits) / name, replay=a.simulate)
+        if getattr(a, "out", None):
+            write(a.out, artifact)
+        print(json.dumps(artifact if a.json else answer, sort_keys=True))
+        return 0
+    if a.cmd in ("shunt", "shunt-check"):
+        from .shunt import check_qualification, export, qualify
+
+        if a.simulate and not a.circuits:
+            raise ValueError("Choose --circuits DIRECTORY")
+        parent = read(a.receipt)
+        catalog = read(a.catalog)
+        d = qualify(parent, catalog) if a.cmd == "shunt" else read(a.artifact)
+        answer = check_qualification(parent, catalog, d)
+        if getattr(a, "out", None):
+            write(a.out, d)
+        if a.circuits:
+            export(parent, catalog, d, a.circuits, a.simulate)
+        if a.json:
+            print(json.dumps(d, sort_keys=True))
+        else:
+            print(f"RIPPLE   {answer['tone_hz']} Hz   ≤ {answer['limit_mVrms']} mV RMS")
+            for case in answer["cases"]:
+                print(
+                    f"  {case['id']:<24} {case['cost']:5d}    bounded {case['bounded']['status']:<15}    passive {case['passive']['status']:<15}  ceiling {case['passive']['supremum_mVrms_upper']} mV"
+                )
+            for key in ("bounded", "passive"):
+                selected = answer[key + "_selection"]
+                if selected:
+                    print(
+                        f"  {key:<10} {selected['id']}    {selected['cost']} {catalog['cost_unit']}   minimum proved {selected['minimum_proved']}"
+                    )
+            print(answer["scope"])
+        return int(bool(a.gate and not answer[a.gate + "_selection"]))
+    if a.cmd == "agent":
+        for line in sys.stdin:
+            try:
+                result = encode(dict(ok=True, result=dispatch(loads(line))))
+            except ERRORS as e:
+                result = encode(dict(ok=False, error=str(e)))
+            sys.stdout.buffer.write(result)
+            sys.stdout.buffer.flush()
+        return 0
+    if a.cmd in (
+        "stress",
+        "stress-check",
+        "harden",
+        "harden-check",
+        "margin",
+        "margin-check",
+        "step-check",
+        "execute",
+    ):
+        if a.cmd.startswith("margin"):
+            from .margin import check_margin, margin
+
+            pins = {k: read(getattr(a, k)) for k in NAMES if getattr(a, k)}
+            artifact = margin(**pins, kind=a.kind) if a.cmd == "margin" else read(a.artifact)
+            answer = check_margin(artifact, **pins)
+        else:
+            parent = read(a.receipt)
+            if a.cmd.startswith("stress"):
+                from .stress import check_stress, export, stress
+
+                if a.simulate and not a.circuits:
+                    raise ValueError("Choose --circuits DIRECTORY")
+                artifact = (
+                    stress(
+                        parent,
+                        kind=a.kind,
+                        materialize=bool(a.materialize or a.circuits),
+                        sparse=a.sparse,
+                    )
+                    if a.cmd == "stress"
+                    else read(a.artifact)
+                )
+                answer = check_stress(parent, artifact)
+                if a.circuits:
+                    export(parent, artifact, a.circuits, a.simulate)
+            elif a.cmd.startswith("harden"):
+                from .repair import check_harden, harden
+
+                artifact = harden(parent, a.radius) if a.cmd == "harden" else read(a.artifact)
+                answer = check_harden(parent, artifact, radius=a.radius)
+                if getattr(a, "design_out", None):
+                    if not artifact["design"]:
+                        raise ValueError("No positive RMS load could be certified")
+                    write(a.design_out, artifact["design"])
+            elif a.cmd == "execute":
+                from .runner import execute
+
+                artifact = answer = execute(
+                    parent, read(a.fixture), read(a.approval), output=a.out, passive=a.passive
+                )
+            else:
+                from .operations import check_step
+
+                artifact = answer = check_step(
+                    parent, read(a.observation), read(a.child), passive=a.passive
+                )
+        if getattr(a, "out", None) and a.cmd != "execute":
+            write(a.out, artifact)
+        print(json.dumps(plain(artifact if a.json else answer), sort_keys=True))
+        return 0
+    if a.cmd == "verify":
+        from .engine import verify
+
+        inputs = {k: read(getattr(a, k)) for k in NAMES}
+        stats = {}
+        doc = verify(
+            **inputs,
+            steps=a.steps,
+            grid=a.grid,
+            rounds=a.rounds,
+            diagnostics=stats,
+            support=a.support,
+            random_state=a.seed,
+        )
+        check(doc, **inputs)
+        if a.diagnostics:
+            print(json.dumps(stats), file=sys.stderr)
+    else:
+        doc = read(a.receipt)
+        if a.cmd == "check":
+            check(doc, **{k: read(getattr(a, k)) for k in NAMES if getattr(a, k)})
+        elif a.cmd in ("boundary", "boundary-check"):
+            from .openport import challenge, export, verify_challenge
+
+            if a.simulate and not a.circuits:
+                raise ValueError("Choose --circuits DIRECTORY to save the replay")
+            test = (
+                challenge(doc, materialize=not a.no_networks)
+                if a.cmd == "boundary"
+                else read(a.artifact)
+            )
+            state = verify_challenge(doc, test)
+            if a.circuits:
+                export(doc, test, a.circuits, a.simulate)
+            if getattr(a, "out", None):
+                write(a.out, test)
+            if a.json:
+                print(json.dumps(test, sort_keys=True))
+            else:
+                short = {k: v for k, v in state.items() if k != "worst_case_reports"}
+                print(json.dumps(short, sort_keys=True))
+                for name, v in test["circuits"].items():
+                    print(
+                        f"  {name}   {v['value']} mW   ·  {v['sections']} tanks   ·  max Q {v['max_q']}"
+                    )
+                print(test["scope"])
+            return int(a.gate and state["status"] != "verified")
+        elif a.cmd == "request":
+            doc = request(doc, passive=a.passive)
+        elif a.cmd == "update":
+            doc = update(doc, read(a.observation), passive=a.passive)
+        elif a.cmd == "revise":
+            doc = revision(doc)
+            if a.design_out:
+                write(a.design_out, doc["design"])
+        elif a.cmd == "circuits":
+            from .spice import export
+
+            doc = export(doc, a.directory, simulate=a.simulate)
+    if getattr(a, "out", None):
+        write(a.out, doc)
+    if a.cmd in ("verify", "update", "check"):
+        if a.json:
+            print(
+                json.dumps(
+                    doc if a.cmd != "check" else doc["result"], sort_keys=True, ensure_ascii=False
+                )
+            )
+        else:
+            print(summarize(doc))
+        if a.passive_gate:
+            from .openport import challenge
+
+            gate = challenge(doc, materialize=False)["result"]
+            print("Passivity-only decision", gate["status"], file=sys.stderr)
+            if gate["status"] != "verified" or doc["result"]["status"] != "verified":
+                return 1
+        if a.gate and doc["result"]["status"] != "verified":
+            return 1
+    else:
+        print(json.dumps(plain(doc), sort_keys=True, ensure_ascii=False))
+    return 0
+
+
+def main():
+    try:
+        return run(parser().parse_args())
+    except ERRORS as e:
+        print(f"fork: {type(e).__name__}: {e}", file=sys.stderr)
+        return 2

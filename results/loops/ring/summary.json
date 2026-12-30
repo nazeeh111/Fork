@@ -1,0 +1,1 @@
+{"source":"ngspice","start":"441f5c3cb39decdb4430731c1ff152c8e77bf74233572967bbda05068162011d","steps":[{"cost":5,"outcome":"falsified","outer":["239.46266382",null],"receipt":"9b37cf58d8c2de2bbc5fe42519584e6c7a8b100ab7c66b7f3ad6cbcea42f8e23","request":"sweep-b","spent":5}]}

@@ -1,0 +1,39 @@
+{
+  "format": "fork.evidence/1",
+  "source": "archive",
+  "reference": "MIT BIT-EIS, reduced port data only. Assumed error bound in milliohms.",
+  "condition": "BIT-EIS g00-r00",
+  "observations": [
+    {
+      "channel": "f0.re",
+      "value": "19.223203299781628000",
+      "error": "0.32"
+    },
+    {
+      "channel": "f0.im",
+      "value": "8.05287985169996000",
+      "error": "0.32"
+    },
+    {
+      "channel": "f30.re",
+      "value": "23.60700464536235000",
+      "error": "0.32"
+    },
+    {
+      "channel": "f30.im",
+      "value": "-1.1901919712901117000",
+      "error": "0.32"
+    },
+    {
+      "channel": "f40.re",
+      "value": "25.077618422316775000",
+      "error": "0.32"
+    },
+    {
+      "channel": "f40.im",
+      "value": "-2.2702075894272143000",
+      "error": "0.32"
+    }
+  ],
+  "trials": []
+}

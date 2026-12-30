@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 490 179" width="980" height="358">
+<title>Optimal worst-case test cost versus bounded additional passive impedance</title>
+<rect width="490" height="179" fill="white"/>
+<text x="0.000" y="13.000" font-family="DejaVu Sans Mono, monospace" font-size="8" fill="#006B62" font-weight="700" text-anchor="start">FIG. 03</text>
+<text x="53.000" y="13.000" font-family="DejaVu Sans, sans-serif" font-size="10" fill="#142C3C" font-weight="700" text-anchor="start">A small change in allowed impedance can switch the test</text>
+<path d="M36.000 137.000 L466.000 137.000" fill="none" stroke="#D0DDE2" stroke-width="0.6"/>
+<text x="27.000" y="140.000" font-family="DejaVu Sans, sans-serif" font-size="8" fill="#496171" font-weight="400" text-anchor="end">0</text>
+<path d="M36.000 112.100 L466.000 112.100" fill="none" stroke="#D0DDE2" stroke-width="0.6"/>
+<text x="27.000" y="115.100" font-family="DejaVu Sans, sans-serif" font-size="8" fill="#496171" font-weight="400" text-anchor="end">3</text>
+<path d="M36.000 87.200 L466.000 87.200" fill="none" stroke="#D0DDE2" stroke-width="0.6"/>
+<text x="27.000" y="90.200" font-family="DejaVu Sans, sans-serif" font-size="8" fill="#496171" font-weight="400" text-anchor="end">6</text>
+<path d="M36.000 62.300 L466.000 62.300" fill="none" stroke="#D0DDE2" stroke-width="0.6"/>
+<text x="27.000" y="65.300" font-family="DejaVu Sans, sans-serif" font-size="8" fill="#496171" font-weight="400" text-anchor="end">9</text>
+<path d="M36.000 37.400 L466.000 37.400" fill="none" stroke="#D0DDE2" stroke-width="0.6"/>
+<text x="27.000" y="40.400" font-family="DejaVu Sans, sans-serif" font-size="8" fill="#496171" font-weight="400" text-anchor="end">12</text>
+<text x="36.000" y="151.000" font-family="DejaVu Sans, sans-serif" font-size="8" fill="#496171" font-weight="400" text-anchor="middle">0.00</text>
+<text x="138.381" y="151.000" font-family="DejaVu Sans, sans-serif" font-size="8" fill="#496171" font-weight="400" text-anchor="middle">0.05</text>
+<text x="240.762" y="151.000" font-family="DejaVu Sans, sans-serif" font-size="8" fill="#496171" font-weight="400" text-anchor="middle">0.10</text>
+<text x="343.143" y="151.000" font-family="DejaVu Sans, sans-serif" font-size="8" fill="#496171" font-weight="400" text-anchor="middle">0.15</text>
+<text x="445.524" y="151.000" font-family="DejaVu Sans, sans-serif" font-size="8" fill="#496171" font-weight="400" text-anchor="middle">0.20</text>
+<path d="M38.000 128.700 L43.875 128.700" fill="none" stroke="#006B62" stroke-width="2.4"/>
+<circle cx="43.875" cy="128.700" fill="#006B62" r="2.2"/>
+<path d="M39.000 125.700 L64.000 88.000" fill="none" stroke="#142C3C" stroke-width="0.6"/>
+<text x="67.000" y="87.000" font-family="DejaVu Sans, sans-serif" font-size="8" fill="#142C3C" font-weight="400" text-anchor="start">1 credit</text>
+<path d="M43.875 120.400 L43.875 128.700" fill="none" stroke="#006B62" stroke-width="0.7" stroke-dasharray="3 2"/>
+<circle cx="43.875" cy="120.400" fill="#006B62" r="2.5"/>
+<circle cx="43.875" cy="120.400" fill="#FFFFFF" r="1.4"/>
+<path d="M45.875 120.400 L187.209 120.400" fill="none" stroke="#006B62" stroke-width="2.4"/>
+<circle cx="187.209" cy="120.400" fill="#006B62" r="2.2"/>
+<text x="115.542" y="114.400" font-family="DejaVu Sans, sans-serif" font-size="8.3" fill="#006B62" font-weight="700" text-anchor="middle">2 credits</text>
+<path d="M187.209 78.900 L187.209 120.400" fill="none" stroke="#006B62" stroke-width="0.7" stroke-dasharray="3 2"/>
+<circle cx="187.209" cy="78.900" fill="#006B62" r="2.5"/>
+<circle cx="187.209" cy="78.900" fill="#FFFFFF" r="1.4"/>
+<path d="M189.209 78.900 L261.238 78.900" fill="none" stroke="#006B62" stroke-width="2.4"/>
+<circle cx="261.238" cy="78.900" fill="#006B62" r="2.2"/>
+<text x="224.223" y="72.900" font-family="DejaVu Sans, sans-serif" font-size="8.3" fill="#006B62" font-weight="700" text-anchor="middle">7 credits</text>
+<path d="M261.238 62.300 L261.238 78.900" fill="none" stroke="#006B62" stroke-width="0.7" stroke-dasharray="3 2"/>
+<circle cx="261.238" cy="62.300" fill="#006B62" r="2.5"/>
+<circle cx="261.238" cy="62.300" fill="#FFFFFF" r="1.4"/>
+<path d="M263.238 62.300 L343.143 62.300" fill="none" stroke="#006B62" stroke-width="2.4"/>
+<circle cx="343.143" cy="62.300" fill="#006B62" r="2.2"/>
+<text x="302.190" y="56.300" font-family="DejaVu Sans, sans-serif" font-size="8.3" fill="#006B62" font-weight="700" text-anchor="middle">9 credits</text>
+<path d="M343.143 37.400 L343.143 62.300" fill="none" stroke="#006B62" stroke-width="0.7" stroke-dasharray="3 2"/>
+<circle cx="343.143" cy="37.400" fill="#006B62" r="2.5"/>
+<circle cx="343.143" cy="37.400" fill="#FFFFFF" r="1.4"/>
+<path d="M345.143 37.400 L466.000 37.400" fill="none" stroke="#006B62" stroke-width="2.4"/>
+<text x="404.571" y="31.400" font-family="DejaVu Sans, sans-serif" font-size="8.3" fill="#006B62" font-weight="700" text-anchor="middle">12 credits</text>
+<circle cx="36.000" cy="128.700" fill="#006B62" r="2.3"/>
+<text x="36.000" y="169.000" font-family="DejaVu Sans, sans-serif" font-size="8" fill="#142C3C" font-weight="700" text-anchor="start">Additional component allowance in mΩ</text>
+<text x="468.000" y="169.000" font-family="DejaVu Sans, sans-serif" font-size="7.8" fill="#496171" font-weight="400" text-anchor="end">● endpoint included     ○ endpoint excluded</text>
+</svg>

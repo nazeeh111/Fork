@@ -1,0 +1,10 @@
+# Review of the input-work studies
+
+A fresh provisional same-family reader gave a **WARN** after inspecting 38 pinned files. The review recalculated 24 plans, 68 finite cuts, the earlier price bracket, all 400 directed signature pairs and 80 archived transient comparisons. It supported the 392-slot and 244-slot results subject to their named assumptions. The reviewer did not run a simulator, proof assistant or hardware.
+
+- The first pilot is an intentionally constructed center report. Its error allowance is compatible with both cable simulations. A 16-fold precision ratio requires different total squared current. In the first fixed-error control the two optimal plans happened to have different lengths. The [additional comparison](../results/work/parity.json) matches both length and total squared current and still gives equal 4.784 pJ radii.
+- The original controls lacked an unresolved result. The [new listed case](../examples/work/unresolved/certificate.json) records one. The finite searcher's inability to construct a plan or a matching attack does not imply physical indistinguishability.
+- Three experiment paths did not check every field in the stored simulations. A [common validator](../tools/work_records.py) now checks count, deck hash, calculated work, numerical work and recorded error. [Tests](../tests/test_work_controls.py) remove fields, corrupt errors and change exit status. A fresh [execution record](../results/work/execution.json) stores the simulator version, process exits, input hashes, transient digests, sample counts and newly calculated values for all 80 decks.
+- The analytical cases are synthetic, and the numerical values come from simulations. The rational Lean results support only the indicated lemmas. Real-variable arguments, circuit interpretation and calibrated instrumentation remain separate obligations.
+
+These follow-ups preserve the original [review scope](../EXPERIMENT_AUDIT.json). They supply local verification without implying an outside replication.

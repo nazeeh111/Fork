@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 490 211" width="980" height="422">
+<title>A supply tested below 15.03 mA can leave at least 500 pC of work unfinished at the ninth slot.</title>
+<rect width="490" height="211" fill="white"/>
+<text x="0.000" y="13.000" font-family="DejaVu Sans Mono, monospace" font-size="8" fill="#006B62" font-weight="700" text-anchor="start">FIG. C</text>
+<text x="53.000" y="13.000" font-family="DejaVu Sans, sans-serif" font-size="10" fill="#142C3C" font-weight="700" text-anchor="start">The cost proof is a missed deadline</text>
+<path d="M31.000 164.000 L343.000 164.000" fill="none" stroke="#D0DDE2" stroke-width="0.6"/>
+<text x="25.000" y="167.000" font-family="DejaVu Sans Mono, monospace" font-size="7.4" fill="#496171" font-weight="400" text-anchor="end">0</text>
+<path d="M31.000 134.000 L343.000 134.000" fill="none" stroke="#D0DDE2" stroke-width="0.6"/>
+<text x="25.000" y="137.000" font-family="DejaVu Sans Mono, monospace" font-size="7.4" fill="#496171" font-weight="400" text-anchor="end">2.5</text>
+<path d="M31.000 104.000 L343.000 104.000" fill="none" stroke="#D0DDE2" stroke-width="0.6"/>
+<text x="25.000" y="107.000" font-family="DejaVu Sans Mono, monospace" font-size="7.4" fill="#496171" font-weight="400" text-anchor="end">5</text>
+<path d="M31.000 74.000 L343.000 74.000" fill="none" stroke="#D0DDE2" stroke-width="0.6"/>
+<text x="25.000" y="77.000" font-family="DejaVu Sans Mono, monospace" font-size="7.4" fill="#496171" font-weight="400" text-anchor="end">7.5</text>
+<path d="M31.000 44.000 L343.000 44.000" fill="none" stroke="#D0DDE2" stroke-width="0.6"/>
+<text x="25.000" y="47.000" font-family="DejaVu Sans Mono, monospace" font-size="7.4" fill="#496171" font-weight="400" text-anchor="end">10</text>
+<text x="1.000" y="30.000" font-family="DejaVu Sans Mono, monospace" font-size="7.8" fill="#496171" font-weight="400" text-anchor="start">nC</text>
+<text x="65.200" y="177.000" font-family="DejaVu Sans Mono, monospace" font-size="7.3" fill="#496171" font-weight="400" text-anchor="middle">1</text>
+<text x="99.400" y="177.000" font-family="DejaVu Sans Mono, monospace" font-size="7.3" fill="#496171" font-weight="400" text-anchor="middle">2</text>
+<text x="133.600" y="177.000" font-family="DejaVu Sans Mono, monospace" font-size="7.3" fill="#496171" font-weight="400" text-anchor="middle">3</text>
+<text x="167.800" y="177.000" font-family="DejaVu Sans Mono, monospace" font-size="7.3" fill="#496171" font-weight="400" text-anchor="middle">4</text>
+<text x="202.000" y="177.000" font-family="DejaVu Sans Mono, monospace" font-size="7.3" fill="#496171" font-weight="400" text-anchor="middle">5</text>
+<text x="236.200" y="177.000" font-family="DejaVu Sans Mono, monospace" font-size="7.3" fill="#496171" font-weight="400" text-anchor="middle">6</text>
+<text x="270.400" y="177.000" font-family="DejaVu Sans Mono, monospace" font-size="7.3" fill="#496171" font-weight="400" text-anchor="middle">7</text>
+<text x="304.600" y="177.000" font-family="DejaVu Sans Mono, monospace" font-size="7.3" fill="#496171" font-weight="400" text-anchor="middle">8</text>
+<text x="338.800" y="177.000" font-family="DejaVu Sans Mono, monospace" font-size="7.3" fill="#496171" font-weight="400" text-anchor="middle">9</text>
+<path d="M31.000 164.000 L65.200 160.400" fill="none" stroke="#B4381C" stroke-width="1.6"/>
+<path d="M65.200 160.400 L99.400 155.600" fill="none" stroke="#B4381C" stroke-width="1.6"/>
+<path d="M99.400 155.600 L133.600 149.600" fill="none" stroke="#B4381C" stroke-width="1.6"/>
+<path d="M133.600 149.600 L167.800 137.600" fill="none" stroke="#B4381C" stroke-width="1.6"/>
+<path d="M167.800 137.600 L202.000 120.800" fill="none" stroke="#B4381C" stroke-width="1.6"/>
+<path d="M202.000 120.800 L236.200 104.000" fill="none" stroke="#B4381C" stroke-width="1.6"/>
+<path d="M236.200 104.000 L270.400 87.200" fill="none" stroke="#B4381C" stroke-width="1.6"/>
+<path d="M270.400 87.200 L304.600 70.400" fill="none" stroke="#B4381C" stroke-width="1.6"/>
+<path d="M304.600 70.400 L338.800 53.600" fill="none" stroke="#B4381C" stroke-width="1.6"/>
+<circle cx="31.000" cy="164.000" fill="#B4381C" r="2.4"/>
+<circle cx="65.200" cy="160.400" fill="#B4381C" r="2.4"/>
+<circle cx="99.400" cy="155.600" fill="#B4381C" r="2.4"/>
+<circle cx="133.600" cy="149.600" fill="#B4381C" r="2.4"/>
+<circle cx="167.800" cy="137.600" fill="#B4381C" r="2.4"/>
+<circle cx="202.000" cy="120.800" fill="#B4381C" r="2.4"/>
+<circle cx="236.200" cy="104.000" fill="#B4381C" r="2.4"/>
+<circle cx="270.400" cy="87.200" fill="#B4381C" r="2.4"/>
+<circle cx="304.600" cy="70.400" fill="#B4381C" r="2.4"/>
+<circle cx="338.800" cy="53.600" fill="#B4381C" r="2.4"/>
+<path d="M31.000 164.000 L65.200 160.400" fill="none" stroke="#006B62" stroke-width="1.6"/>
+<path d="M65.200 160.400 L99.400 155.600" fill="none" stroke="#006B62" stroke-width="1.6"/>
+<path d="M99.400 155.600 L133.600 149.600" fill="none" stroke="#006B62" stroke-width="1.6"/>
+<path d="M133.600 149.600 L167.800 137.600" fill="none" stroke="#006B62" stroke-width="1.6"/>
+<path d="M167.800 137.600 L202.000 119.600" fill="none" stroke="#006B62" stroke-width="1.6"/>
+<path d="M202.000 119.600 L236.200 101.600" fill="none" stroke="#006B62" stroke-width="1.6"/>
+<path d="M236.200 101.600 L270.400 83.600" fill="none" stroke="#006B62" stroke-width="1.6"/>
+<path d="M270.400 83.600 L304.600 65.600" fill="none" stroke="#006B62" stroke-width="1.6"/>
+<path d="M304.600 65.600 L338.800 47.600" fill="none" stroke="#006B62" stroke-width="1.6"/>
+<circle cx="31.000" cy="164.000" fill="#006B62" r="2.4"/>
+<circle cx="65.200" cy="160.400" fill="#006B62" r="2.4"/>
+<circle cx="99.400" cy="155.600" fill="#006B62" r="2.4"/>
+<circle cx="133.600" cy="149.600" fill="#006B62" r="2.4"/>
+<circle cx="167.800" cy="137.600" fill="#006B62" r="2.4"/>
+<circle cx="202.000" cy="119.600" fill="#006B62" r="2.4"/>
+<circle cx="236.200" cy="101.600" fill="#006B62" r="2.4"/>
+<circle cx="270.400" cy="83.600" fill="#006B62" r="2.4"/>
+<circle cx="304.600" cy="65.600" fill="#006B62" r="2.4"/>
+<circle cx="338.800" cy="47.600" fill="#006B62" r="2.4"/>
+<path d="M338.800 47.600 L363.000 44.000" fill="none" stroke="#006B62" stroke-width="0.9"/>
+<text x="367.000" y="45.000" font-family="DejaVu Sans, sans-serif" font-size="9" fill="#006B62" font-weight="700" text-anchor="start">9.7 nC due</text>
+<path d="M338.800 53.600 L363.000 68.000" fill="none" stroke="#B4381C" stroke-width="0.9"/>
+<text x="367.000" y="71.000" font-family="DejaVu Sans, sans-serif" font-size="9" fill="#B4381C" font-weight="700" text-anchor="start">9.2 nC at most</text>
+<rect x="361.000" y="93.000" width="127.000" height="64.000" fill="#DCEEE9"/>
+<text x="370.000" y="108.000" font-family="DejaVu Sans Mono, monospace" font-size="7.6" fill="#006B62" font-weight="700" text-anchor="start">LEAST COMMAND</text>
+<text x="370.000" y="130.000" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#142C3C" font-weight="700" text-anchor="start">15.1 mA</text>
+<text x="370.000" y="147.000" font-family="DejaVu Sans, sans-serif" font-size="7.9" fill="#203947" font-weight="400" text-anchor="start">0.1 mA command grid</text>
+<path d="M12.000 195.000 L24.000 195.000" fill="none" stroke="#B4381C" stroke-width="2"/>
+<text x="29.000" y="198.000" font-family="DejaVu Sans, sans-serif" font-size="8" fill="#B4381C" font-weight="700" text-anchor="start">Cumulative charge under a smaller range</text>
+<path d="M278.000 195.000 L290.000 195.000" fill="none" stroke="#006B62" stroke-width="2"/>
+<text x="295.000" y="198.000" font-family="DejaVu Sans, sans-serif" font-size="8" fill="#006B62" font-weight="700" text-anchor="start">Proposed contingent schedule</text>
+</svg>

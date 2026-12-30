@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 490 137" width="980" height="274">
+<title>The order of the model controls the largest extra loss that can be recovered.</title>
+<rect width="490" height="137" fill="white"/>
+<text x="0.000" y="13.000" font-family="DejaVu Sans Mono, monospace" font-size="8" fill="#006B62" font-weight="700" text-anchor="start">FIG. 04</text>
+<text x="53.000" y="13.000" font-family="DejaVu Sans, sans-serif" font-size="10" fill="#142C3C" font-weight="700" text-anchor="start">Extra loss in a family of octave tests, Q = 40</text>
+<rect x="55.000" y="100.689" width="12.000" height="4.311" fill="#26598A"/>
+<rect x="69.000" y="96.402" width="12.000" height="8.598" fill="#B4381C"/>
+<text x="75.000" y="91.402" font-family="DejaVu Sans, sans-serif" font-size="7.5" fill="#B4381C" font-weight="700" text-anchor="middle">2.00</text>
+<text x="67.000" y="117.000" font-family="DejaVu Sans, sans-serif" font-size="8.1" fill="#142C3C" font-weight="400" text-anchor="middle">2</text>
+<rect x="146.000" y="100.636" width="12.000" height="4.364" fill="#26598A"/>
+<rect x="160.000" y="87.814" width="12.000" height="17.186" fill="#B4381C"/>
+<text x="166.000" y="82.814" font-family="DejaVu Sans, sans-serif" font-size="7.5" fill="#B4381C" font-weight="700" text-anchor="middle">4.00</text>
+<text x="158.000" y="117.000" font-family="DejaVu Sans, sans-serif" font-size="8.1" fill="#142C3C" font-weight="400" text-anchor="middle">4</text>
+<rect x="237.000" y="100.399" width="12.000" height="4.601" fill="#26598A"/>
+<rect x="251.000" y="70.667" width="12.000" height="34.333" fill="#B4381C"/>
+<text x="257.000" y="65.667" font-family="DejaVu Sans, sans-serif" font-size="7.5" fill="#B4381C" font-weight="700" text-anchor="middle">7.98</text>
+<text x="249.000" y="117.000" font-family="DejaVu Sans, sans-serif" font-size="8.1" fill="#142C3C" font-weight="400" text-anchor="middle">8</text>
+<rect x="328.000" y="99.991" width="12.000" height="5.009" fill="#26598A"/>
+<rect x="342.000" y="53.557" width="12.000" height="51.443" fill="#B4381C"/>
+<text x="348.000" y="48.557" font-family="DejaVu Sans, sans-serif" font-size="7.5" fill="#B4381C" font-weight="700" text-anchor="middle">11.96</text>
+<text x="340.000" y="117.000" font-family="DejaVu Sans, sans-serif" font-size="8.1" fill="#142C3C" font-weight="400" text-anchor="middle">12</text>
+<rect x="419.000" y="99.412" width="12.000" height="5.588" fill="#26598A"/>
+<rect x="433.000" y="36.485" width="12.000" height="68.515" fill="#B4381C"/>
+<text x="439.000" y="31.485" font-family="DejaVu Sans, sans-serif" font-size="7.5" fill="#B4381C" font-weight="700" text-anchor="middle">15.93</text>
+<text x="431.000" y="117.000" font-family="DejaVu Sans, sans-serif" font-size="8.1" fill="#142C3C" font-weight="400" text-anchor="middle">16</text>
+<path d="M30.000 105.000 L472.000 105.000" fill="none" stroke="#496171" stroke-width="0.65"/>
+<text x="23.000" y="108.000" font-family="DejaVu Sans, sans-serif" font-size="7.5" fill="#496171" font-weight="400" text-anchor="end">0</text>
+<text x="23.000" y="73.600" font-family="DejaVu Sans, sans-serif" font-size="7.5" fill="#496171" font-weight="400" text-anchor="end">8</text>
+<text x="23.000" y="39.200" font-family="DejaVu Sans, sans-serif" font-size="7.5" fill="#496171" font-weight="400" text-anchor="end">16</text>
+<text x="4.000" y="132.000" font-family="DejaVu Sans, sans-serif" font-size="7.4" fill="#496171" font-weight="400" text-anchor="start">Tones</text>
+<rect x="80.000" y="125.000" width="8.000" height="6.000" fill="#26598A"/>
+<text x="92.000" y="131.000" font-family="DejaVu Sans, sans-serif" font-size="7.8" fill="#142C3C" font-weight="400" text-anchor="start">One tank, upper bound</text>
+<rect x="251.000" y="125.000" width="8.000" height="6.000" fill="#B4381C"/>
+<text x="263.000" y="131.000" font-family="DejaVu Sans, sans-serif" font-size="7.8" fill="#142C3C" font-weight="400" text-anchor="start">One per tone, lower bound</text>
+<text x="5.000" y="25.000" font-family="DejaVu Sans, sans-serif" font-size="7.4" fill="#496171" font-weight="400" text-anchor="start">mW</text>
+</svg>

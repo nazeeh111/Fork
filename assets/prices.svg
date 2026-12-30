@@ -1,0 +1,166 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 490 225" width="980" height="450">
+<title>Grid prices for sixteen workloads on four simulated power paths. Ringing results are a later extension.</title>
+<rect width="490" height="225" fill="white"/>
+<text x="0.000" y="13.000" font-family="DejaVu Sans Mono, monospace" font-size="8" fill="#006B62" font-weight="700" text-anchor="start">FIG. D</text>
+<text x="53.000" y="13.000" font-family="DejaVu Sans, sans-serif" font-size="10" fill="#142C3C" font-weight="700" text-anchor="start">Minimum command in mA for each external load shape</text>
+<text x="118.000" y="36.000" font-family="DejaVu Sans, sans-serif" font-size="8.2" fill="#142C3C" font-weight="700" text-anchor="middle">ESP32-H2</text>
+<text x="80.200" y="49.000" font-family="DejaVu Sans Mono, monospace" font-size="7.2" fill="#496171" font-weight="400" text-anchor="middle">1</text>
+<text x="105.500" y="49.000" font-family="DejaVu Sans Mono, monospace" font-size="7.2" fill="#496171" font-weight="400" text-anchor="middle">2</text>
+<text x="130.800" y="49.000" font-family="DejaVu Sans Mono, monospace" font-size="7.2" fill="#496171" font-weight="400" text-anchor="middle">3</text>
+<text x="156.100" y="49.000" font-family="DejaVu Sans Mono, monospace" font-size="7.2" fill="#496171" font-weight="400" text-anchor="middle">4</text>
+<text x="223.500" y="36.000" font-family="DejaVu Sans, sans-serif" font-size="8.2" fill="#142C3C" font-weight="700" text-anchor="middle">nRF52840</text>
+<text x="185.700" y="49.000" font-family="DejaVu Sans Mono, monospace" font-size="7.2" fill="#496171" font-weight="400" text-anchor="middle">1</text>
+<text x="211.000" y="49.000" font-family="DejaVu Sans Mono, monospace" font-size="7.2" fill="#496171" font-weight="400" text-anchor="middle">2</text>
+<text x="236.300" y="49.000" font-family="DejaVu Sans Mono, monospace" font-size="7.2" fill="#496171" font-weight="400" text-anchor="middle">3</text>
+<text x="261.600" y="49.000" font-family="DejaVu Sans Mono, monospace" font-size="7.2" fill="#496171" font-weight="400" text-anchor="middle">4</text>
+<text x="329.000" y="36.000" font-family="DejaVu Sans, sans-serif" font-size="8.2" fill="#142C3C" font-weight="700" text-anchor="middle">5340 • 120 B</text>
+<text x="291.200" y="49.000" font-family="DejaVu Sans Mono, monospace" font-size="7.2" fill="#496171" font-weight="400" text-anchor="middle">1</text>
+<text x="316.500" y="49.000" font-family="DejaVu Sans Mono, monospace" font-size="7.2" fill="#496171" font-weight="400" text-anchor="middle">2</text>
+<text x="341.800" y="49.000" font-family="DejaVu Sans Mono, monospace" font-size="7.2" fill="#496171" font-weight="400" text-anchor="middle">3</text>
+<text x="367.100" y="49.000" font-family="DejaVu Sans Mono, monospace" font-size="7.2" fill="#496171" font-weight="400" text-anchor="middle">4</text>
+<text x="434.500" y="36.000" font-family="DejaVu Sans, sans-serif" font-size="8.2" fill="#142C3C" font-weight="700" text-anchor="middle">5340 • 40 B</text>
+<text x="396.700" y="49.000" font-family="DejaVu Sans Mono, monospace" font-size="7.2" fill="#496171" font-weight="400" text-anchor="middle">1</text>
+<text x="422.000" y="49.000" font-family="DejaVu Sans Mono, monospace" font-size="7.2" fill="#496171" font-weight="400" text-anchor="middle">2</text>
+<text x="447.300" y="49.000" font-family="DejaVu Sans Mono, monospace" font-size="7.2" fill="#496171" font-weight="400" text-anchor="middle">3</text>
+<text x="472.600" y="49.000" font-family="DejaVu Sans Mono, monospace" font-size="7.2" fill="#496171" font-weight="400" text-anchor="middle">4</text>
+<text x="0.000" y="71.000" font-family="DejaVu Sans, sans-serif" font-size="8.6" fill="#142C3C" font-weight="700" text-anchor="start">Rail A</text>
+<rect x="68.000" y="56.000" width="24.200" height="23.000" fill="#E8EFF2"/>
+<text x="80.100" y="70.300" font-family="DejaVu Sans Mono, monospace" font-size="7.6" fill="#496171" font-weight="400" text-anchor="middle">&gt;35</text>
+<rect x="93.300" y="56.000" width="24.200" height="23.000" fill="#006B62"/>
+<text x="105.400" y="70.300" font-family="DejaVu Sans Mono, monospace" font-size="7.6" fill="#FFFFFF" font-weight="400" text-anchor="middle">30.1</text>
+<rect x="118.600" y="56.000" width="24.200" height="23.000" fill="#006B62"/>
+<text x="130.700" y="70.300" font-family="DejaVu Sans Mono, monospace" font-size="7.6" fill="#FFFFFF" font-weight="400" text-anchor="middle">32.1</text>
+<rect x="143.900" y="56.000" width="24.200" height="23.000" fill="#E8EFF2"/>
+<text x="156.000" y="70.300" font-family="DejaVu Sans Mono, monospace" font-size="7.6" fill="#496171" font-weight="400" text-anchor="middle">&gt;35</text>
+<rect x="173.500" y="56.000" width="24.200" height="23.000" fill="#DCEEE9"/>
+<text x="185.600" y="70.300" font-family="DejaVu Sans Mono, monospace" font-size="7.6" fill="#142C3C" font-weight="400" text-anchor="middle">26.1</text>
+<rect x="198.800" y="56.000" width="24.200" height="23.000" fill="#DCEEE9"/>
+<text x="210.900" y="70.300" font-family="DejaVu Sans Mono, monospace" font-size="7.6" fill="#142C3C" font-weight="400" text-anchor="middle">28.1</text>
+<rect x="224.100" y="56.000" width="24.200" height="23.000" fill="#006B62"/>
+<text x="236.200" y="70.300" font-family="DejaVu Sans Mono, monospace" font-size="7.6" fill="#FFFFFF" font-weight="400" text-anchor="middle">32.1</text>
+<rect x="249.400" y="56.000" width="24.200" height="23.000" fill="#006B62"/>
+<text x="261.500" y="70.300" font-family="DejaVu Sans Mono, monospace" font-size="7.6" fill="#FFFFFF" font-weight="400" text-anchor="middle">33.1</text>
+<rect x="279.000" y="56.000" width="24.200" height="23.000" fill="#DCEEE9"/>
+<text x="291.100" y="70.300" font-family="DejaVu Sans Mono, monospace" font-size="7.6" fill="#142C3C" font-weight="400" text-anchor="middle">29.1</text>
+<rect x="304.300" y="56.000" width="24.200" height="23.000" fill="#DCEEE9"/>
+<text x="316.400" y="70.300" font-family="DejaVu Sans Mono, monospace" font-size="7.6" fill="#142C3C" font-weight="400" text-anchor="middle">25.1</text>
+<rect x="329.600" y="56.000" width="24.200" height="23.000" fill="#DCEEE9"/>
+<text x="341.700" y="70.300" font-family="DejaVu Sans Mono, monospace" font-size="7.6" fill="#142C3C" font-weight="400" text-anchor="middle">26.1</text>
+<rect x="354.900" y="56.000" width="24.200" height="23.000" fill="#006B62"/>
+<text x="367.000" y="70.300" font-family="DejaVu Sans Mono, monospace" font-size="7.6" fill="#FFFFFF" font-weight="400" text-anchor="middle">32.1</text>
+<rect x="384.500" y="56.000" width="24.200" height="23.000" fill="#006B62"/>
+<text x="396.600" y="70.300" font-family="DejaVu Sans Mono, monospace" font-size="7.6" fill="#FFFFFF" font-weight="400" text-anchor="middle">33.1</text>
+<rect x="409.800" y="56.000" width="24.200" height="23.000" fill="#DCEEE9"/>
+<text x="421.900" y="70.300" font-family="DejaVu Sans Mono, monospace" font-size="7.6" fill="#142C3C" font-weight="400" text-anchor="middle">24.1</text>
+<rect x="435.100" y="56.000" width="24.200" height="23.000" fill="#DCEEE9"/>
+<text x="447.200" y="70.300" font-family="DejaVu Sans Mono, monospace" font-size="7.6" fill="#142C3C" font-weight="400" text-anchor="middle">27.1</text>
+<rect x="460.400" y="56.000" width="24.200" height="23.000" fill="#006B62"/>
+<text x="472.500" y="70.300" font-family="DejaVu Sans Mono, monospace" font-size="7.6" fill="#FFFFFF" font-weight="400" text-anchor="middle">31.1</text>
+<text x="0.000" y="97.000" font-family="DejaVu Sans, sans-serif" font-size="8.6" fill="#142C3C" font-weight="700" text-anchor="start">Rail B</text>
+<rect x="68.000" y="82.000" width="24.200" height="23.000" fill="#F9E6DD"/>
+<text x="80.100" y="96.300" font-family="DejaVu Sans Mono, monospace" font-size="7.6" fill="#B4381C" font-weight="400" text-anchor="middle">no</text>
+<rect x="93.300" y="82.000" width="24.200" height="23.000" fill="#006B62"/>
+<text x="105.400" y="96.300" font-family="DejaVu Sans Mono, monospace" font-size="7.6" fill="#FFFFFF" font-weight="400" text-anchor="middle">30.1</text>
+<rect x="118.600" y="82.000" width="24.200" height="23.000" fill="#006B62"/>
+<text x="130.700" y="96.300" font-family="DejaVu Sans Mono, monospace" font-size="7.6" fill="#FFFFFF" font-weight="400" text-anchor="middle">32.1</text>
+<rect x="143.900" y="82.000" width="24.200" height="23.000" fill="#F9E6DD"/>
+<text x="156.000" y="96.300" font-family="DejaVu Sans Mono, monospace" font-size="7.6" fill="#B4381C" font-weight="400" text-anchor="middle">no</text>
+<rect x="173.500" y="82.000" width="24.200" height="23.000" fill="#DCEEE9"/>
+<text x="185.600" y="96.300" font-family="DejaVu Sans Mono, monospace" font-size="7.6" fill="#142C3C" font-weight="400" text-anchor="middle">26.1</text>
+<rect x="198.800" y="82.000" width="24.200" height="23.000" fill="#DCEEE9"/>
+<text x="210.900" y="96.300" font-family="DejaVu Sans Mono, monospace" font-size="7.6" fill="#142C3C" font-weight="400" text-anchor="middle">28.1</text>
+<rect x="224.100" y="82.000" width="24.200" height="23.000" fill="#006B62"/>
+<text x="236.200" y="96.300" font-family="DejaVu Sans Mono, monospace" font-size="7.6" fill="#FFFFFF" font-weight="400" text-anchor="middle">32.1</text>
+<rect x="249.400" y="82.000" width="24.200" height="23.000" fill="#006B62"/>
+<text x="261.500" y="96.300" font-family="DejaVu Sans Mono, monospace" font-size="7.6" fill="#FFFFFF" font-weight="400" text-anchor="middle">33.1</text>
+<rect x="279.000" y="82.000" width="24.200" height="23.000" fill="#DCEEE9"/>
+<text x="291.100" y="96.300" font-family="DejaVu Sans Mono, monospace" font-size="7.6" fill="#142C3C" font-weight="400" text-anchor="middle">29.1</text>
+<rect x="304.300" y="82.000" width="24.200" height="23.000" fill="#DCEEE9"/>
+<text x="316.400" y="96.300" font-family="DejaVu Sans Mono, monospace" font-size="7.6" fill="#142C3C" font-weight="400" text-anchor="middle">25.1</text>
+<rect x="329.600" y="82.000" width="24.200" height="23.000" fill="#DCEEE9"/>
+<text x="341.700" y="96.300" font-family="DejaVu Sans Mono, monospace" font-size="7.6" fill="#142C3C" font-weight="400" text-anchor="middle">26.1</text>
+<rect x="354.900" y="82.000" width="24.200" height="23.000" fill="#006B62"/>
+<text x="367.000" y="96.300" font-family="DejaVu Sans Mono, monospace" font-size="7.6" fill="#FFFFFF" font-weight="400" text-anchor="middle">32.1</text>
+<rect x="384.500" y="82.000" width="24.200" height="23.000" fill="#006B62"/>
+<text x="396.600" y="96.300" font-family="DejaVu Sans Mono, monospace" font-size="7.6" fill="#FFFFFF" font-weight="400" text-anchor="middle">34.1</text>
+<rect x="409.800" y="82.000" width="24.200" height="23.000" fill="#DCEEE9"/>
+<text x="421.900" y="96.300" font-family="DejaVu Sans Mono, monospace" font-size="7.6" fill="#142C3C" font-weight="400" text-anchor="middle">24.1</text>
+<rect x="435.100" y="82.000" width="24.200" height="23.000" fill="#DCEEE9"/>
+<text x="447.200" y="96.300" font-family="DejaVu Sans Mono, monospace" font-size="7.6" fill="#142C3C" font-weight="400" text-anchor="middle">27.1</text>
+<rect x="460.400" y="82.000" width="24.200" height="23.000" fill="#006B62"/>
+<text x="472.500" y="96.300" font-family="DejaVu Sans Mono, monospace" font-size="7.6" fill="#FFFFFF" font-weight="400" text-anchor="middle">31.1</text>
+<text x="0.000" y="123.000" font-family="DejaVu Sans, sans-serif" font-size="8.6" fill="#142C3C" font-weight="700" text-anchor="start">Rail C</text>
+<rect x="68.000" y="108.000" width="24.200" height="23.000" fill="#F9E6DD"/>
+<text x="80.100" y="122.300" font-family="DejaVu Sans Mono, monospace" font-size="7.6" fill="#B4381C" font-weight="400" text-anchor="middle">no</text>
+<rect x="93.300" y="108.000" width="24.200" height="23.000" fill="#F9E6DD"/>
+<text x="105.400" y="122.300" font-family="DejaVu Sans Mono, monospace" font-size="7.6" fill="#B4381C" font-weight="400" text-anchor="middle">no</text>
+<rect x="118.600" y="108.000" width="24.200" height="23.000" fill="#F9E6DD"/>
+<text x="130.700" y="122.300" font-family="DejaVu Sans Mono, monospace" font-size="7.6" fill="#B4381C" font-weight="400" text-anchor="middle">no</text>
+<rect x="143.900" y="108.000" width="24.200" height="23.000" fill="#F9E6DD"/>
+<text x="156.000" y="122.300" font-family="DejaVu Sans Mono, monospace" font-size="7.6" fill="#B4381C" font-weight="400" text-anchor="middle">no</text>
+<rect x="173.500" y="108.000" width="24.200" height="23.000" fill="#DCEEE9"/>
+<text x="185.600" y="122.300" font-family="DejaVu Sans Mono, monospace" font-size="7.6" fill="#142C3C" font-weight="400" text-anchor="middle">28.1</text>
+<rect x="198.800" y="108.000" width="24.200" height="23.000" fill="#F9E6DD"/>
+<text x="210.900" y="122.300" font-family="DejaVu Sans Mono, monospace" font-size="7.6" fill="#B4381C" font-weight="400" text-anchor="middle">no</text>
+<rect x="224.100" y="108.000" width="24.200" height="23.000" fill="#F9E6DD"/>
+<text x="236.200" y="122.300" font-family="DejaVu Sans Mono, monospace" font-size="7.6" fill="#B4381C" font-weight="400" text-anchor="middle">no</text>
+<rect x="249.400" y="108.000" width="24.200" height="23.000" fill="#F9E6DD"/>
+<text x="261.500" y="122.300" font-family="DejaVu Sans Mono, monospace" font-size="7.6" fill="#B4381C" font-weight="400" text-anchor="middle">no</text>
+<rect x="279.000" y="108.000" width="24.200" height="23.000" fill="#F9E6DD"/>
+<text x="291.100" y="122.300" font-family="DejaVu Sans Mono, monospace" font-size="7.6" fill="#B4381C" font-weight="400" text-anchor="middle">no</text>
+<rect x="304.300" y="108.000" width="24.200" height="23.000" fill="#DCEEE9"/>
+<text x="316.400" y="122.300" font-family="DejaVu Sans Mono, monospace" font-size="7.6" fill="#142C3C" font-weight="400" text-anchor="middle">26.1</text>
+<rect x="329.600" y="108.000" width="24.200" height="23.000" fill="#E8EFF2"/>
+<text x="341.700" y="122.300" font-family="DejaVu Sans Mono, monospace" font-size="7.6" fill="#496171" font-weight="400" text-anchor="middle">&gt;35</text>
+<rect x="354.900" y="108.000" width="24.200" height="23.000" fill="#F9E6DD"/>
+<text x="367.000" y="122.300" font-family="DejaVu Sans Mono, monospace" font-size="7.6" fill="#B4381C" font-weight="400" text-anchor="middle">no</text>
+<rect x="384.500" y="108.000" width="24.200" height="23.000" fill="#F9E6DD"/>
+<text x="396.600" y="122.300" font-family="DejaVu Sans Mono, monospace" font-size="7.6" fill="#B4381C" font-weight="400" text-anchor="middle">no</text>
+<rect x="409.800" y="108.000" width="24.200" height="23.000" fill="#DCEEE9"/>
+<text x="421.900" y="122.300" font-family="DejaVu Sans Mono, monospace" font-size="7.6" fill="#142C3C" font-weight="400" text-anchor="middle">24.1</text>
+<rect x="435.100" y="108.000" width="24.200" height="23.000" fill="#F9E6DD"/>
+<text x="447.200" y="122.300" font-family="DejaVu Sans Mono, monospace" font-size="7.6" fill="#B4381C" font-weight="400" text-anchor="middle">no</text>
+<rect x="460.400" y="108.000" width="24.200" height="23.000" fill="#F9E6DD"/>
+<text x="472.500" y="122.300" font-family="DejaVu Sans Mono, monospace" font-size="7.6" fill="#B4381C" font-weight="400" text-anchor="middle">no</text>
+<text x="0.000" y="155.000" font-family="DejaVu Sans, sans-serif" font-size="8.6" fill="#142C3C" font-weight="700" text-anchor="start">Rail D *</text>
+<rect x="68.000" y="140.000" width="24.200" height="23.000" fill="#E8EFF2"/>
+<text x="80.100" y="154.300" font-family="DejaVu Sans Mono, monospace" font-size="7.6" fill="#496171" font-weight="400" text-anchor="middle">&gt;35</text>
+<rect x="93.300" y="140.000" width="24.200" height="23.000" fill="#006B62"/>
+<text x="105.400" y="154.300" font-family="DejaVu Sans Mono, monospace" font-size="7.6" fill="#FFFFFF" font-weight="400" text-anchor="middle">30.1</text>
+<rect x="118.600" y="140.000" width="24.200" height="23.000" fill="#006B62"/>
+<text x="130.700" y="154.300" font-family="DejaVu Sans Mono, monospace" font-size="7.6" fill="#FFFFFF" font-weight="400" text-anchor="middle">32.1</text>
+<rect x="143.900" y="140.000" width="24.200" height="23.000" fill="#E8EFF2"/>
+<text x="156.000" y="154.300" font-family="DejaVu Sans Mono, monospace" font-size="7.6" fill="#496171" font-weight="400" text-anchor="middle">&gt;35</text>
+<rect x="173.500" y="140.000" width="24.200" height="23.000" fill="#DCEEE9"/>
+<text x="185.600" y="154.300" font-family="DejaVu Sans Mono, monospace" font-size="7.6" fill="#142C3C" font-weight="400" text-anchor="middle">26.1</text>
+<rect x="198.800" y="140.000" width="24.200" height="23.000" fill="#DCEEE9"/>
+<text x="210.900" y="154.300" font-family="DejaVu Sans Mono, monospace" font-size="7.6" fill="#142C3C" font-weight="400" text-anchor="middle">28.1</text>
+<rect x="224.100" y="140.000" width="24.200" height="23.000" fill="#006B62"/>
+<text x="236.200" y="154.300" font-family="DejaVu Sans Mono, monospace" font-size="7.6" fill="#FFFFFF" font-weight="400" text-anchor="middle">32.1</text>
+<rect x="249.400" y="140.000" width="24.200" height="23.000" fill="#006B62"/>
+<text x="261.500" y="154.300" font-family="DejaVu Sans Mono, monospace" font-size="7.6" fill="#FFFFFF" font-weight="400" text-anchor="middle">33.1</text>
+<rect x="279.000" y="140.000" width="24.200" height="23.000" fill="#DCEEE9"/>
+<text x="291.100" y="154.300" font-family="DejaVu Sans Mono, monospace" font-size="7.6" fill="#142C3C" font-weight="400" text-anchor="middle">29.1</text>
+<rect x="304.300" y="140.000" width="24.200" height="23.000" fill="#DCEEE9"/>
+<text x="316.400" y="154.300" font-family="DejaVu Sans Mono, monospace" font-size="7.6" fill="#142C3C" font-weight="400" text-anchor="middle">25.1</text>
+<rect x="329.600" y="140.000" width="24.200" height="23.000" fill="#DCEEE9"/>
+<text x="341.700" y="154.300" font-family="DejaVu Sans Mono, monospace" font-size="7.6" fill="#142C3C" font-weight="400" text-anchor="middle">26.1</text>
+<rect x="354.900" y="140.000" width="24.200" height="23.000" fill="#006B62"/>
+<text x="367.000" y="154.300" font-family="DejaVu Sans Mono, monospace" font-size="7.6" fill="#FFFFFF" font-weight="400" text-anchor="middle">33.1</text>
+<rect x="384.500" y="140.000" width="24.200" height="23.000" fill="#006B62"/>
+<text x="396.600" y="154.300" font-family="DejaVu Sans Mono, monospace" font-size="7.6" fill="#FFFFFF" font-weight="400" text-anchor="middle">34.1</text>
+<rect x="409.800" y="140.000" width="24.200" height="23.000" fill="#DCEEE9"/>
+<text x="421.900" y="154.300" font-family="DejaVu Sans Mono, monospace" font-size="7.6" fill="#142C3C" font-weight="400" text-anchor="middle">24.1</text>
+<rect x="435.100" y="140.000" width="24.200" height="23.000" fill="#DCEEE9"/>
+<text x="447.200" y="154.300" font-family="DejaVu Sans Mono, monospace" font-size="7.6" fill="#142C3C" font-weight="400" text-anchor="middle">27.1</text>
+<rect x="460.400" y="140.000" width="24.200" height="23.000" fill="#006B62"/>
+<text x="472.500" y="154.300" font-family="DejaVu Sans Mono, monospace" font-size="7.6" fill="#FFFFFF" font-weight="400" text-anchor="middle">31.1</text>
+<path d="M0.000 135.000 L488.000 135.000" fill="none" stroke="#D0DDE2" stroke-width="1"/>
+<text x="0.000" y="186.000" font-family="DejaVu Sans Mono, monospace" font-size="8.6" fill="#B4381C" font-weight="700" text-anchor="start">no</text>
+<text x="20.000" y="186.000" font-family="DejaVu Sans, sans-serif" font-size="8" fill="#496171" font-weight="400" text-anchor="start">No finite solution</text>
+<text x="128.000" y="186.000" font-family="DejaVu Sans Mono, monospace" font-size="8.3" fill="#142C3C" font-weight="700" text-anchor="start">&gt;35</text>
+<text x="153.000" y="186.000" font-family="DejaVu Sans, sans-serif" font-size="8" fill="#496171" font-weight="400" text-anchor="start">Outside fixture range</text>
+<text x="297.000" y="186.000" font-family="DejaVu Sans, sans-serif" font-size="8" fill="#26598A" font-weight="700" text-anchor="start">*  Ringing rail, post hoc extension</text>
+<text x="0.000" y="207.000" font-family="DejaVu Sans, sans-serif" font-size="8" fill="#496171" font-weight="400" text-anchor="start">Columns within a device are the four recording quarters. Each proposal peaks at 50 mA.</text>
+<text x="0.000" y="220.000" font-family="DejaVu Sans, sans-serif" font-size="7.6" fill="#496171" font-weight="400" text-anchor="start">Adapted from OpenThread Sleepy End Device current data by xaver-zak, CC BY-SA 4.0.</text>
+</svg>

@@ -1,0 +1,15 @@
+Fork one-port counterexample. Synthetic network. One amp is AC normalization only.
+Itest 0 port dc 0 ac 1
+Vshort port 0 0
+.control
+set noaskquit
+set numdgt=16
+ac lin 1 1.0000000000000000e+04 1.0000000000000000e+04
+wrdata measurements.tsv v(port)
+set appendwrite
+ac lin 1 1.0000000000000000e+03 1.0000000000000000e+03
+wrdata measurements.tsv v(port)
+set appendwrite
+quit
+.endc
+.end

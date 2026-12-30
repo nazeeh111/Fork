@@ -1,0 +1,43 @@
+{
+  "format": "fork.budget/1",
+  "unit": "seconds after pilot",
+  "limit": 200,
+  "actions": [
+    {
+      "id": "hold-80",
+      "cost": 40,
+      "permitted": true,
+      "error": {
+        "rise80": "0.15"
+      },
+      "reason": "Simulated time-truncated step"
+    },
+    {
+      "id": "hold-160",
+      "cost": 120,
+      "permitted": true,
+      "error": {
+        "rise160": "0.15"
+      },
+      "reason": "Simulated time-truncated step"
+    },
+    {
+      "id": "hold-240",
+      "cost": 200,
+      "permitted": true,
+      "error": {
+        "rise240": "0.15"
+      },
+      "reason": "Simulated time-truncated step"
+    },
+    {
+      "id": "hold-320",
+      "cost": 280,
+      "permitted": false,
+      "error": {
+        "rise320": "0.15"
+      },
+      "reason": "Reserved system target"
+    }
+  ]
+}

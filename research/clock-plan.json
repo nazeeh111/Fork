@@ -1,0 +1,9 @@
+{
+ "format":"fork.clock-study/1",
+ "status":"Post-score follow-up. The 8 second end voltages and single-reading analysis have been examined. This is not a second blind study.",
+ "source":"Use the same 55 primary pilots as the telemetry bounds plus the construction. Only after computing the filters, extract the selected original readings on the archive clock. Include unavailable queries and censored endpoints. Use no interpolation.",
+ "question":"What is the earliest half-second tick on which any causal observer can separate the guarded classes? At that deadline how many fixed intermediate samples are necessary? Does the resulting linear filter contradict any available measurement outside the guard bands?",
+ "clock":"An alternative instrument. One row at each integer multiple of the nominal 500 ms step after the pilot through index 15, stopping before the 8 second target. Small timestamp and acquisition discrepancies remain in the 5 mV drop residual. Waiting since the pilot and number of samples recorded separately. Unlimited monitoring on the clock for the latency bound. Minimize fixed sample count second.",
+ "test":"Apply each proved linear separator to its indicated half-second rows. Score exclusions against endpoints beyond the two guard margins. Keep the gap between margins unresolved. Separately use ordinary interval certificates for the full 3.2 V decision. Disclose different sample counts and positions. No hardware timing or statistical guarantee.",
+ "limitations":"This is a conditional mathematical audit with retrospective observations. The counterfactual sensor has more permissions than the one-reading menu. Do not merge their scores."
+}

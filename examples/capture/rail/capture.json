@@ -1,0 +1,1 @@
+{"condition":"prototype-A fixture 1","encoding":"s1p","format":"fork.capture/1","reference":"Calculated 50 ohm S11 from synthetic rail","reflection_disc":"0.00000039","sha256":"d83dd718d2bb539ff8c009493e80be670a18ce9e4ffba4dfc7c01a8d58f5783a","source":"synthetic","systematic_mohm":"0.39","tones":["low","start","high"]}

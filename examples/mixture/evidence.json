@@ -1,0 +1,8 @@
+{
+  "format": "fork.evidence/1",
+  "source": "synthetic",
+  "reference": "Rational adversarial example",
+  "condition": "two-tone demonstration",
+  "observations": [],
+  "trials": []
+}

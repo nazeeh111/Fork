@@ -1,0 +1,1127 @@
+[
+  {
+    "value": "\"minimum_command_ma\":\"151/10\"",
+    "source": "results/accelerator/decision.json",
+    "path": [
+      "result",
+      "minimum_command_ma"
+    ],
+    "expected": "151/10"
+  },
+  {
+    "value": "\"charge_pc\":\"9900\"",
+    "source": "results/accelerator/decision.json",
+    "path": [
+      "result",
+      "charge_pc"
+    ],
+    "expected": "9900"
+  },
+  {
+    "value": "\"linear_only_delay_slots\":3",
+    "source": "results/accelerator/decision.json",
+    "path": [
+      "result",
+      "linear_only_delay_slots"
+    ],
+    "expected": 3
+  },
+  {
+    "value": "\"linear_only_peak_mv\":\"515808343/50000000\"",
+    "source": "results/accelerator/decision.json",
+    "path": [
+      "result",
+      "linear_only_peak_mv"
+    ],
+    "expected": "515808343/50000000"
+  },
+  {
+    "value": "\"original\":\"falsified\"",
+    "source": "results/accelerator/decision.json",
+    "path": [
+      "result",
+      "original"
+    ],
+    "expected": "falsified"
+  },
+  {
+    "value": "\"slot\":9",
+    "source": "results/accelerator/decision.json",
+    "path": [
+      "proof",
+      "price",
+      "result",
+      "obstruction",
+      "slot"
+    ],
+    "expected": 9
+  },
+  {
+    "value": "\"at_most_pc\":\"9200\"",
+    "source": "results/accelerator/decision.json",
+    "path": [
+      "proof",
+      "price",
+      "result",
+      "obstruction",
+      "at_most_pc"
+    ],
+    "expected": "9200"
+  },
+  {
+    "value": "\"required_pc\":\"9700\"",
+    "source": "results/accelerator/decision.json",
+    "path": [
+      "proof",
+      "price",
+      "result",
+      "obstruction",
+      "required_pc"
+    ],
+    "expected": "9700"
+  },
+  {
+    "value": "\"continuous_command_ma\":\"1503/100\"",
+    "source": "results/accelerator/decision.json",
+    "path": [
+      "proof",
+      "price",
+      "result",
+      "continuous_command_ma"
+    ],
+    "expected": "1503/100"
+  },
+  {
+    "value": "\"effective_ma\":\"15\"",
+    "source": "results/accelerator/decision.json",
+    "path": [
+      "proof",
+      "price",
+      "result",
+      "effective_ma"
+    ],
+    "expected": "15"
+  },
+  {
+    "value": "\"measured_mv\":\"906/125\"",
+    "source": "results/accelerator/comparison.json",
+    "path": [
+      "cases",
+      "linear",
+      "measured_mv"
+    ],
+    "expected": "906/125"
+  },
+  {
+    "value": "\"status\":\"verified\"",
+    "source": "results/accelerator/comparison.json",
+    "path": [
+      "cases",
+      "linear",
+      "status"
+    ],
+    "expected": "verified"
+  },
+  {
+    "value": "\"measured_mv\":\"10563/1000\"",
+    "source": "results/accelerator/comparison.json",
+    "path": [
+      "cases",
+      "knee",
+      "measured_mv"
+    ],
+    "expected": "10563/1000"
+  },
+  {
+    "value": "\"status\":\"counterexample\"",
+    "source": "results/accelerator/comparison.json",
+    "path": [
+      "cases",
+      "knee",
+      "status"
+    ],
+    "expected": "counterexample"
+  },
+  {
+    "value": "\"alternative_delay\":4",
+    "source": "results/accelerator/comparison.json",
+    "path": [
+      "cases",
+      "knee",
+      "alternative_delay"
+    ],
+    "expected": 4
+  },
+  {
+    "value": "\"request\":31",
+    "source": "results/current/issued.json",
+    "path": [
+      "status",
+      "request"
+    ],
+    "expected": 31
+  },
+  {
+    "value": "\"impossible\":14",
+    "source": "results/current/issued.json",
+    "path": [
+      "status",
+      "impossible"
+    ],
+    "expected": 14
+  },
+  {
+    "value": "\"insufficient_range\":3",
+    "source": "results/current/issued.json",
+    "path": [
+      "status",
+      "insufficient_range"
+    ],
+    "expected": 3
+  },
+  {
+    "value": "\"unresolved\":16",
+    "source": "results/current/issued.json",
+    "path": [
+      "status",
+      "unresolved"
+    ],
+    "expected": 16
+  },
+  {
+    "value": "\"n\":64",
+    "source": "results/current/score.json",
+    "path": [
+      "totals",
+      "all",
+      "n"
+    ],
+    "expected": 64
+  },
+  {
+    "value": "\"original_covered\":64",
+    "source": "results/current/score.json",
+    "path": [
+      "totals",
+      "all",
+      "original_covered"
+    ],
+    "expected": 64
+  },
+  {
+    "value": "\"original_released\":16",
+    "source": "results/current/score.json",
+    "path": [
+      "totals",
+      "all",
+      "original_released"
+    ],
+    "expected": 16
+  },
+  {
+    "value": "\"original_falsified\":48",
+    "source": "results/current/score.json",
+    "path": [
+      "totals",
+      "all",
+      "original_falsified"
+    ],
+    "expected": 48
+  },
+  {
+    "value": "\"original_wrong\":0",
+    "source": "results/current/score.json",
+    "path": [
+      "totals",
+      "all",
+      "original_wrong"
+    ],
+    "expected": 0
+  },
+  {
+    "value": "\"silent_false_pass\":16",
+    "source": "results/current/score.json",
+    "path": [
+      "totals",
+      "all",
+      "silent_false_pass"
+    ],
+    "expected": 16
+  },
+  {
+    "value": "\"ordered\":31",
+    "source": "results/current/score.json",
+    "path": [
+      "totals",
+      "all",
+      "ordered"
+    ],
+    "expected": 31
+  },
+  {
+    "value": "\"linear_cleared\":31",
+    "source": "results/current/score.json",
+    "path": [
+      "totals",
+      "all",
+      "linear_cleared"
+    ],
+    "expected": 31
+  },
+  {
+    "value": "\"nonlinear_violations\":29",
+    "source": "results/current/score.json",
+    "path": [
+      "totals",
+      "all",
+      "nonlinear_violations"
+    ],
+    "expected": 29
+  },
+  {
+    "value": "\"nonlinear_cleared\":1",
+    "source": "results/current/score.json",
+    "path": [
+      "totals",
+      "all",
+      "nonlinear_cleared"
+    ],
+    "expected": 1
+  },
+  {
+    "value": "\"nonlinear_false_pass\":0",
+    "source": "results/current/score.json",
+    "path": [
+      "totals",
+      "all",
+      "nonlinear_false_pass"
+    ],
+    "expected": 0
+  },
+  {
+    "value": "\"nonlinear_refused_good\":1",
+    "source": "results/current/score.json",
+    "path": [
+      "totals",
+      "all",
+      "nonlinear_refused_good"
+    ],
+    "expected": 1
+  },
+  {
+    "value": "\"nonlinear_requires_delay_change\":1",
+    "source": "results/current/score.json",
+    "path": [
+      "totals",
+      "all",
+      "nonlinear_requires_delay_change"
+    ],
+    "expected": 1
+  },
+  {
+    "value": "\"nonlinear_impossible\":28",
+    "source": "results/current/score.json",
+    "path": [
+      "totals",
+      "all",
+      "nonlinear_impossible"
+    ],
+    "expected": 28
+  },
+  {
+    "value": "\"orders\":31",
+    "source": "results/current/controls.json",
+    "path": [
+      "performance",
+      "all",
+      "Fork",
+      "orders"
+    ],
+    "expected": 31
+  },
+  {
+    "value": "\"capable\":31",
+    "source": "results/current/controls.json",
+    "path": [
+      "performance",
+      "all",
+      "Fork",
+      "capable"
+    ],
+    "expected": 31
+  },
+  {
+    "value": "\"charged_slots\":93",
+    "source": "results/current/controls.json",
+    "path": [
+      "performance",
+      "all",
+      "Fork",
+      "charged_slots"
+    ],
+    "expected": 93
+  },
+  {
+    "value": "\"orders\":48",
+    "source": "results/current/controls.json",
+    "path": [
+      "performance",
+      "all",
+      "Largest",
+      "orders"
+    ],
+    "expected": 48
+  },
+  {
+    "value": "\"capable\":31",
+    "source": "results/current/controls.json",
+    "path": [
+      "performance",
+      "all",
+      "Largest",
+      "capable"
+    ],
+    "expected": 31
+  },
+  {
+    "value": "\"charged_slots\":144",
+    "source": "results/current/controls.json",
+    "path": [
+      "performance",
+      "all",
+      "Largest",
+      "charged_slots"
+    ],
+    "expected": 144
+  },
+  {
+    "value": "\"orders\":42",
+    "source": "results/current/controls.json",
+    "path": [
+      "performance",
+      "all",
+      "Capacity",
+      "orders"
+    ],
+    "expected": 42
+  },
+  {
+    "value": "\"capable\":28",
+    "source": "results/current/controls.json",
+    "path": [
+      "performance",
+      "all",
+      "Capacity",
+      "capable"
+    ],
+    "expected": 28
+  },
+  {
+    "value": "\"disallowed\":6",
+    "source": "results/current/controls.json",
+    "path": [
+      "performance",
+      "all",
+      "Capacity",
+      "disallowed"
+    ],
+    "expected": 6
+  },
+  {
+    "value": "\"request\":14",
+    "source": "results/ringing/summary.json",
+    "path": [
+      "ringing",
+      "request"
+    ],
+    "expected": 14
+  },
+  {
+    "value": "\"insufficient_range\":2",
+    "source": "results/ringing/summary.json",
+    "path": [
+      "ringing",
+      "insufficient_range"
+    ],
+    "expected": 2
+  },
+  {
+    "value": "\"linear_verified\":14",
+    "source": "results/ringing/summary.json",
+    "path": [
+      "ringing",
+      "linear_verified"
+    ],
+    "expected": 14
+  },
+  {
+    "value": "\"knee_verified\":0",
+    "source": "results/ringing/summary.json",
+    "path": [
+      "ringing",
+      "knee_verified"
+    ],
+    "expected": 0
+  },
+  {
+    "value": "\"linear_false_pass\":0",
+    "source": "results/ringing/summary.json",
+    "path": [
+      "ringing",
+      "linear_false_pass"
+    ],
+    "expected": 0
+  },
+  {
+    "value": "\"knee_false_pass\":0",
+    "source": "results/ringing/summary.json",
+    "path": [
+      "ringing",
+      "knee_false_pass"
+    ],
+    "expected": 0
+  },
+  {
+    "value": "\"starts\":\"540\"",
+    "source": "results/arts/summary.json",
+    "path": [
+      "results",
+      "floor3650-e5",
+      "aggregate",
+      "Transport",
+      "raw",
+      "starts"
+    ],
+    "expected": "540"
+  },
+  {
+    "value": "\"observed\":\"538\"",
+    "source": "results/arts/summary.json",
+    "path": [
+      "results",
+      "floor3650-e5",
+      "aggregate",
+      "Transport",
+      "raw",
+      "observed"
+    ],
+    "expected": "538"
+  },
+  {
+    "value": "\"violations\":\"295\"",
+    "source": "results/arts/summary.json",
+    "path": [
+      "results",
+      "floor3650-e5",
+      "aggregate",
+      "Transport",
+      "raw",
+      "violations"
+    ],
+    "expected": "295"
+  },
+  {
+    "value": "\"correct\":\"507\"",
+    "source": "results/arts/summary.json",
+    "path": [
+      "results",
+      "floor3650-e5",
+      "aggregate",
+      "Transport",
+      "raw",
+      "correct"
+    ],
+    "expected": "507"
+  },
+  {
+    "value": "\"missed\":\"10\"",
+    "source": "results/arts/summary.json",
+    "path": [
+      "results",
+      "floor3650-e5",
+      "aggregate",
+      "Transport",
+      "raw",
+      "missed"
+    ],
+    "expected": "10"
+  },
+  {
+    "value": "\"unresolved\":\"31\"",
+    "source": "results/arts/summary.json",
+    "path": [
+      "results",
+      "floor3650-e5",
+      "aggregate",
+      "Transport",
+      "raw",
+      "unresolved"
+    ],
+    "expected": "31"
+  },
+  {
+    "value": "\"reads\":\"244\"",
+    "source": "results/arts/summary.json",
+    "path": [
+      "results",
+      "floor3650-e5",
+      "aggregate",
+      "Transport",
+      "raw",
+      "reads"
+    ],
+    "expected": "244"
+  },
+  {
+    "value": "\"wait\":\"423\"",
+    "source": "results/arts/summary.json",
+    "path": [
+      "results",
+      "floor3650-e5",
+      "aggregate",
+      "Transport",
+      "raw",
+      "wait"
+    ],
+    "expected": "423"
+  },
+  {
+    "value": "\"contradicted_later\":\"1\"",
+    "source": "results/arts/summary.json",
+    "path": [
+      "results",
+      "floor3650-e5",
+      "aggregate",
+      "Transport",
+      "raw",
+      "contradicted_later"
+    ],
+    "expected": "1"
+  },
+  {
+    "value": "\"streams\":38715",
+    "source": "results/arts/native.json",
+    "path": [
+      "totals",
+      "streams"
+    ],
+    "expected": 38715
+  },
+  {
+    "value": "\"updates\":164156",
+    "source": "results/arts/native.json",
+    "path": [
+      "totals",
+      "updates"
+    ],
+    "expected": 164156
+  },
+  {
+    "value": "\"observed\":\"80\"",
+    "source": "results/sodium/summary.json",
+    "path": [
+      "results",
+      "2500000-5000",
+      "aggregate",
+      "Transport",
+      "raw",
+      "observed"
+    ],
+    "expected": "80"
+  },
+  {
+    "value": "\"violations\":\"12\"",
+    "source": "results/sodium/summary.json",
+    "path": [
+      "results",
+      "2500000-5000",
+      "aggregate",
+      "Transport",
+      "raw",
+      "violations"
+    ],
+    "expected": "12"
+  },
+  {
+    "value": "\"correct\":\"77\"",
+    "source": "results/sodium/summary.json",
+    "path": [
+      "results",
+      "2500000-5000",
+      "aggregate",
+      "Transport",
+      "raw",
+      "correct"
+    ],
+    "expected": "77"
+  },
+  {
+    "value": "\"missed\":\"2\"",
+    "source": "results/sodium/summary.json",
+    "path": [
+      "results",
+      "2500000-5000",
+      "aggregate",
+      "Transport",
+      "raw",
+      "missed"
+    ],
+    "expected": "2"
+  },
+  {
+    "value": "\"wait\":\"140\"",
+    "source": "results/sodium/summary.json",
+    "path": [
+      "results",
+      "2500000-5000",
+      "aggregate",
+      "Transport",
+      "raw",
+      "wait"
+    ],
+    "expected": "140"
+  },
+  {
+    "value": "\"correct\":\"77\"",
+    "source": "results/sodium/summary.json",
+    "path": [
+      "results",
+      "2500000-5000",
+      "aggregate",
+      "Index 3",
+      "raw",
+      "correct"
+    ],
+    "expected": "77"
+  },
+  {
+    "value": "\"wait\":\"98\"",
+    "source": "results/sodium/summary.json",
+    "path": [
+      "results",
+      "2500000-5000",
+      "aggregate",
+      "Index 3",
+      "raw",
+      "wait"
+    ],
+    "expected": "98"
+  },
+  {
+    "value": "\"reads\":49",
+    "source": "results/sodium/summary.json",
+    "path": [
+      "results",
+      "2500000-5000",
+      "points",
+      "Single fit",
+      "reads"
+    ],
+    "expected": 49
+  },
+  {
+    "value": "\"correct\":80",
+    "source": "results/sodium/summary.json",
+    "path": [
+      "results",
+      "2500000-5000",
+      "points",
+      "Single fit",
+      "correct"
+    ],
+    "expected": 80
+  },
+  {
+    "value": "\"pilot_only\":31",
+    "source": "results/transfer-controls.json",
+    "path": [
+      "sodium",
+      "2500000-5000",
+      "point",
+      "pilot_only"
+    ],
+    "expected": 31
+  },
+  {
+    "value": "\"loss\":\"7/160\"",
+    "source": "results/transfer-controls.json",
+    "path": [
+      "sodium",
+      "2500000-5000",
+      "point",
+      "loss"
+    ],
+    "expected": "7/160"
+  },
+  {
+    "value": "\"background_541\":517",
+    "source": "results/transfer-controls.json",
+    "path": [
+      "arts",
+      "background_541"
+    ],
+    "expected": 517
+  },
+  {
+    "value": "\"rows_counted\":5389",
+    "source": "results/transfer-controls.json",
+    "path": [
+      "arts",
+      "rows_counted"
+    ],
+    "expected": 5389
+  },
+  {
+    "value": "\"minimum_slots\":392",
+    "source": "results/work/summary.json",
+    "path": [
+      "scenarios",
+      "stationary",
+      "minimum_slots"
+    ],
+    "expected": 392
+  },
+  {
+    "value": "\"globally_minimum_radius\":true",
+    "source": "results/work/summary.json",
+    "path": [
+      "scenarios",
+      "stationary",
+      "globally_minimum_radius"
+    ],
+    "expected": true
+  },
+  {
+    "value": "\"floor_pj\":\"299/1000\"",
+    "source": "results/work/summary.json",
+    "path": [
+      "scenarios",
+      "stationary",
+      "floor_pj"
+    ],
+    "expected": "299/1000"
+  },
+  {
+    "value": "\"sensitivity_pj_per_ohm\":\"9\"",
+    "source": "results/work/summary.json",
+    "path": [
+      "scenarios",
+      "stationary",
+      "estimator",
+      "sensitivity_pj_per_ohm"
+    ],
+    "expected": "9"
+  },
+  {
+    "value": "\"minimum_slots\":\"infinite\"",
+    "source": "results/work/summary.json",
+    "path": [
+      "scenarios",
+      "critical",
+      "minimum_slots"
+    ],
+    "expected": "infinite"
+  },
+  {
+    "value": "\"floor_pj\":\"598/125\"",
+    "source": "results/work/summary.json",
+    "path": [
+      "scenarios",
+      "same-budget",
+      "floor_pj"
+    ],
+    "expected": "598/125"
+  },
+  {
+    "value": "\"base_witness_pj\":\"28859/125\"",
+    "source": "results/work/controls.json",
+    "path": [
+      "sector",
+      "finite",
+      "base_witness_pj"
+    ],
+    "expected": "28859/125"
+  },
+  {
+    "value": "\"expanded_witness_pj\":\"248497/1000\"",
+    "source": "results/work/controls.json",
+    "path": [
+      "sector",
+      "finite",
+      "expanded_witness_pj"
+    ],
+    "expected": "248497/1000"
+  },
+  {
+    "value": "\"basis_points\":9932",
+    "source": "results/work/controls.json",
+    "path": [
+      "sector",
+      "finite",
+      "basis_points"
+    ],
+    "expected": 9932
+  },
+  {
+    "value": "\"work_per_ohm_pj\":\"141/80\"",
+    "source": "results/work/controls.json",
+    "path": [
+      "sector",
+      "finite",
+      "work_per_ohm_pj"
+    ],
+    "expected": "141/80"
+  },
+  {
+    "value": "\"maximum_certified_slope_ohm\":\"28256/3525\"",
+    "source": "results/work/controls.json",
+    "path": [
+      "sector",
+      "finite",
+      "maximum_certified_slope_ohm"
+    ],
+    "expected": "28256/3525"
+  },
+  {
+    "value": "\"radius_pj\":\"598/125\"",
+    "source": "results/work/parity.json",
+    "path": [
+      "schedules",
+      "coded",
+      "radius_pj"
+    ],
+    "expected": "598/125"
+  },
+  {
+    "value": "\"duration_slots\":392",
+    "source": "results/work/parity.json",
+    "path": [
+      "schedules",
+      "coded",
+      "duration_slots"
+    ],
+    "expected": 392
+  },
+  {
+    "value": "\"radius_pj\":\"598/125\"",
+    "source": "results/work/parity.json",
+    "path": [
+      "schedules",
+      "signed_replay",
+      "radius_pj"
+    ],
+    "expected": "598/125"
+  },
+  {
+    "value": "\"duration_slots\":392",
+    "source": "results/work/parity.json",
+    "path": [
+      "schedules",
+      "signed_replay",
+      "duration_slots"
+    ],
+    "expected": 392
+  },
+  {
+    "value": "\"exact\":26",
+    "source": "results/work/prices.json",
+    "path": [
+      "prices",
+      0,
+      "exact"
+    ],
+    "expected": 26
+  },
+  {
+    "value": "\"exact\":84",
+    "source": "results/work/prices.json",
+    "path": [
+      "prices",
+      1,
+      "exact"
+    ],
+    "expected": 84
+  },
+  {
+    "value": "\"exact\":148",
+    "source": "results/work/prices.json",
+    "path": [
+      "prices",
+      2,
+      "exact"
+    ],
+    "expected": 148
+  },
+  {
+    "value": "\"exact\":244",
+    "source": "results/work/prices.json",
+    "path": [
+      "prices",
+      3,
+      "exact"
+    ],
+    "expected": 244
+  },
+  {
+    "value": "\"exact\":276",
+    "source": "results/work/prices.json",
+    "path": [
+      "prices",
+      4,
+      "exact"
+    ],
+    "expected": 276
+  },
+  {
+    "value": "\"exact\":340",
+    "source": "results/work/prices.json",
+    "path": [
+      "prices",
+      5,
+      "exact"
+    ],
+    "expected": 340
+  },
+  {
+    "value": "\"exact\":532",
+    "source": "results/work/prices.json",
+    "path": [
+      "prices",
+      6,
+      "exact"
+    ],
+    "expected": 532
+  },
+  {
+    "value": "\"exact\":\"infinite\"",
+    "source": "results/work/prices.json",
+    "path": [
+      "prices",
+      7,
+      "exact"
+    ],
+    "expected": "infinite"
+  },
+  {
+    "value": "\"radius_pj\":\"155085849782/51943504625\"",
+    "source": "results/work/prices.json",
+    "path": [
+      "prices",
+      3,
+      "radius_pj"
+    ],
+    "expected": "155085849782/51943504625"
+  },
+  {
+    "value": "\"minimum\":244",
+    "source": "results/work/seven.json",
+    "path": [
+      "minimum"
+    ],
+    "expected": 244
+  },
+  {
+    "value": "\"simulations\":30",
+    "source": "results/work/seven.json",
+    "path": [
+      "simulations"
+    ],
+    "expected": 30
+  },
+  {
+    "value": "\"released\":31",
+    "source": "results/current/shared.json",
+    "path": [
+      "cases",
+      "linear-offset-50-error-200",
+      "rules",
+      "Largest",
+      "released"
+    ],
+    "expected": 31
+  },
+  {
+    "value": "\"no_guarantee_tenths\":5950",
+    "source": "results/current/shared.json",
+    "path": [
+      "cases",
+      "linear-offset-50-error-200",
+      "rules",
+      "Largest",
+      "no_guarantee_tenths"
+    ],
+    "expected": 5950
+  },
+  {
+    "value": "\"released\":28",
+    "source": "results/current/shared.json",
+    "path": [
+      "cases",
+      "linear-offset-50-error-200",
+      "rules",
+      "Capacity",
+      "released"
+    ],
+    "expected": 28
+  },
+  {
+    "value": "\"no_guarantee_tenths\":3341",
+    "source": "results/current/shared.json",
+    "path": [
+      "cases",
+      "linear-offset-50-error-200",
+      "rules",
+      "Capacity",
+      "no_guarantee_tenths"
+    ],
+    "expected": 3341
+  },
+  {
+    "value": "\"released\":2",
+    "source": "results/current/shared.json",
+    "path": [
+      "cases",
+      "knee-offset-50-error-200",
+      "identical_readout",
+      "Reschedule",
+      "released"
+    ],
+    "expected": 2
+  },
+  {
+    "value": "\"wrong_release\":0",
+    "source": "results/current/shared.json",
+    "path": [
+      "cases",
+      "knee-offset-50-error-200",
+      "identical_readout",
+      "Reschedule",
+      "wrong_release"
+    ],
+    "expected": 0
+  },
+  {
+    "value": "\"released\":1",
+    "source": "results/current/shared.json",
+    "path": [
+      "cases",
+      "knee-offset-50-error-200",
+      "identical_readout",
+      "Keep conditional",
+      "released"
+    ],
+    "expected": 1
+  },
+  {
+    "value": "\"wrong_release\":0",
+    "source": "results/current/shared.json",
+    "path": [
+      "cases",
+      "knee-offset-50-error-200",
+      "identical_readout",
+      "Keep conditional",
+      "wrong_release"
+    ],
+    "expected": 0
+  }
+]

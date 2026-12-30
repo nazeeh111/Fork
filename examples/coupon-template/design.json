@@ -1,0 +1,43 @@
+{
+  "format": "fork.design/1",
+  "id": "coupon-REPLACE",
+  "condition": "REPLACE with asset fixture temperature current and run",
+  "assumptions": [
+    "Proposed passive contact and common inductance class. Require prior characterization or a predeclared expanded model.",
+    "Isolated unpowered coupon at a stable temperature and contact condition.",
+    "The two currents define a hypothetical linear functional only.",
+    "All numerical errors include calibration, drift and repeatability."
+  ],
+  "plant": {
+    "kind": "impedance",
+    "tones_hz": {
+      "low": 200,
+      "start": 1000,
+      "a": 8000,
+      "mid": 16000,
+      "b": 80000,
+      "end": 150000,
+      "high": 400000,
+      "spare": 35000
+    },
+    "load_rms_A": {
+      "a": 3,
+      "b": 2
+    },
+    "series_mohm": "1.2",
+    "blocks": [
+      {
+        "id": "contact",
+        "mode": "R",
+        "cap": 22,
+        "stage": 0
+      },
+      {
+        "id": "trace",
+        "mode": "L",
+        "cap": "0.5",
+        "stage": 0
+      }
+    ]
+  }
+}

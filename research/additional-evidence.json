@@ -1,0 +1,387 @@
+[
+  {
+    "value": "\"starts\":\"137\"",
+    "source": "results/pulse/score.json",
+    "path": [
+      "results",
+      "5",
+      "methods",
+      "Fork",
+      "starts"
+    ],
+    "expected": "137"
+  },
+  {
+    "value": "\"observed\":\"112\"",
+    "source": "results/pulse/score.json",
+    "path": [
+      "results",
+      "5",
+      "methods",
+      "Fork",
+      "observed"
+    ],
+    "expected": "112"
+  },
+  {
+    "value": "\"correct\":\"79\"",
+    "source": "results/pulse/score.json",
+    "path": [
+      "results",
+      "5",
+      "methods",
+      "Fork",
+      "correct"
+    ],
+    "expected": "79"
+  },
+  {
+    "value": "\"actual_violations\":\"55\"",
+    "source": "results/pulse/score.json",
+    "path": [
+      "results",
+      "5",
+      "methods",
+      "Fork",
+      "actual_violations"
+    ],
+    "expected": "55"
+  },
+  {
+    "value": "\"missed_violations\":\"13\"",
+    "source": "results/pulse/score.json",
+    "path": [
+      "results",
+      "5",
+      "methods",
+      "Fork",
+      "missed_violations"
+    ],
+    "expected": "13"
+  },
+  {
+    "value": "\"cost\":\"433\"",
+    "source": "results/pulse/score.json",
+    "path": [
+      "results",
+      "5",
+      "methods",
+      "Fork",
+      "cost"
+    ],
+    "expected": "433"
+  },
+  {
+    "value": "\"correct\":\"82\"",
+    "source": "results/pulse/score.json",
+    "path": [
+      "results",
+      "5",
+      "methods",
+      "Learned",
+      "correct"
+    ],
+    "expected": "82"
+  },
+  {
+    "value": "\"cost\":\"234\"",
+    "source": "results/pulse/score.json",
+    "path": [
+      "results",
+      "5",
+      "methods",
+      "Learned",
+      "cost"
+    ],
+    "expected": "234"
+  },
+  {
+    "value": "\"midpoint_after\":\"16.832403\"",
+    "source": "results/pulse/score.json",
+    "path": [
+      "results",
+      "5",
+      "paired",
+      "mae_mv",
+      "midpoint_after"
+    ],
+    "expected": "16.832403"
+  },
+  {
+    "value": "\"single_mode\":\"10.03143\"",
+    "source": "results/pulse/score.json",
+    "path": [
+      "results",
+      "5",
+      "paired",
+      "mae_mv",
+      "single_mode"
+    ],
+    "expected": "10.03143"
+  },
+  {
+    "value": "\"correct\":\"64\"",
+    "source": "results/reprice/summary.json",
+    "path": [
+      "methods",
+      "Detect",
+      "correct"
+    ],
+    "expected": "64"
+  },
+  {
+    "value": "\"correct\":\"105\"",
+    "source": "results/reprice/summary.json",
+    "path": [
+      "methods",
+      "Triage",
+      "correct"
+    ],
+    "expected": "105"
+  },
+  {
+    "value": "\"missed_violations\":\"3\"",
+    "source": "results/reprice/summary.json",
+    "path": [
+      "methods",
+      "Triage",
+      "missed_violations"
+    ],
+    "expected": "3"
+  },
+  {
+    "value": "\"correct\":\"30\"",
+    "source": "results/leaf/score.json",
+    "path": [
+      "results",
+      "per_floor",
+      "3200",
+      "1 s",
+      "correct"
+    ],
+    "expected": "30"
+  },
+  {
+    "value": "\"actual_violations\":\"0\"",
+    "source": "results/leaf/score.json",
+    "path": [
+      "results",
+      "per_floor",
+      "3200",
+      "1 s",
+      "actual_violations"
+    ],
+    "expected": "0"
+  },
+  {
+    "value": "\"cost\":\"24\"",
+    "source": "results/leaf/score.json",
+    "path": [
+      "results",
+      "per_floor",
+      "3200",
+      "1 s",
+      "cost"
+    ],
+    "expected": "24"
+  },
+  {
+    "value": "\"cost\":\"256\"",
+    "source": "results/leaf/score.json",
+    "path": [
+      "results",
+      "per_floor",
+      "3200",
+      "Triage",
+      "cost"
+    ],
+    "expected": "256"
+  },
+  {
+    "value": "\"brackets\":55",
+    "source": "results/stream/summary.json",
+    "path": [
+      "pilot_summary",
+      "brackets"
+    ],
+    "expected": 55
+  },
+  {
+    "value": "\"median_width_ms\":\"1125/16\"",
+    "source": "results/stream/summary.json",
+    "path": [
+      "pilot_summary",
+      "median_width_ms"
+    ],
+    "expected": "1125/16"
+  },
+  {
+    "value": "\"earlier_stream\":46",
+    "source": "results/stream/summary.json",
+    "path": [
+      "pilot_summary",
+      "earlier_stream"
+    ],
+    "expected": 46
+  },
+  {
+    "value": "\"new_brackets_by_6s\":8",
+    "source": "results/stream/summary.json",
+    "path": [
+      "pilot_summary",
+      "new_brackets_by_6s"
+    ],
+    "expected": 8
+  },
+  {
+    "value": "\"exact_count\":55",
+    "source": "results/clock/score.json",
+    "path": [
+      "prices",
+      "exact_count"
+    ],
+    "expected": 55
+  },
+  {
+    "value": "\"total_samples\":109",
+    "source": "results/clock/score.json",
+    "path": [
+      "prices",
+      "total_samples"
+    ],
+    "expected": 109
+  },
+  {
+    "value": "\"violation\":0",
+    "source": "results/clock/score.json",
+    "path": [
+      "summary",
+      "violation"
+    ],
+    "expected": 0
+  },
+  {
+    "value": "\"correct\":45",
+    "source": "results/clock/score.json",
+    "path": [
+      "summary",
+      "correct"
+    ],
+    "expected": 45
+  },
+  {
+    "value": "\"1000\":34",
+    "source": "results/integer/summary.json",
+    "path": [
+      "quantum_counts",
+      "1000"
+    ],
+    "expected": 34
+  },
+  {
+    "value": "\"exact\":55",
+    "source": "results/code-tree/summary.json",
+    "path": [
+      "summary",
+      "exact"
+    ],
+    "expected": 55
+  },
+  {
+    "value": "\"delay_proved\":11",
+    "source": "results/code-tree/summary.json",
+    "path": [
+      "summary",
+      "delay_proved"
+    ],
+    "expected": 11
+  },
+  {
+    "value": "\"measured_endpoint_mv\":\"3272.16\"",
+    "source": "results/short/reading.json",
+    "path": [
+      "measured_endpoint_mv"
+    ],
+    "expected": "3272.16"
+  },
+  {
+    "value": "\"score\":3281",
+    "source": "results/short/reading.json",
+    "path": [
+      "score"
+    ],
+    "expected": 3281
+  },
+  {
+    "value": "\"unique_minimum\":true",
+    "source": "results/short/certificate.json",
+    "path": [
+      "result",
+      "unique_minimum"
+    ],
+    "expected": true
+  },
+  {
+    "value": "\"vectors\":25010001",
+    "source": "results/native.json",
+    "path": [
+      "events",
+      -1,
+      "vectors"
+    ],
+    "expected": 25010001
+  },
+  {
+    "value": "\"median_paired_time_over_workload\":\"20.63306\"",
+    "source": "results/matched/summary.json",
+    "path": [
+      "results",
+      "geometric",
+      "median_paired_time_over_workload"
+    ],
+    "expected": "20.63306"
+  },
+  {
+    "value": "\"median_paired_time_over_workload\":\"13.38322\"",
+    "source": "results/matched/summary.json",
+    "path": [
+      "results",
+      "uniform",
+      "median_paired_time_over_workload"
+    ],
+    "expected": "13.38322"
+  },
+  {
+    "value": "\"success\":10",
+    "source": "results/detune/summary.json",
+    "path": [
+      "statistics",
+      "shifted",
+      "phase",
+      "success"
+    ],
+    "expected": 10
+  },
+  {
+    "value": "\"success\":5",
+    "source": "results/detune/summary.json",
+    "path": [
+      "statistics",
+      "shifted",
+      "workload",
+      "success"
+    ],
+    "expected": 5
+  },
+  {
+    "value": "\"success\":0",
+    "source": "results/detune/summary.json",
+    "path": [
+      "statistics",
+      "shifted",
+      "geometric",
+      "success"
+    ],
+    "expected": 0
+  }
+]

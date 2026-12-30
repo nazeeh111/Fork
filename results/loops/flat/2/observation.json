@@ -1,0 +1,1 @@
+{"acceptance":null,"action":"sweep-a","condition":"prototype-A fixture 1","format":"fork.observation/1","parent":"9415d3edf6d2499b1ddc73621ee222f73143ac1b686948466da7b75c54ba1586","reference":"ngspice offline approval 76e182af768d27d853f384c4678a484d33cb9011264caeffd53bd5ad055ab97a","source":"synthetic","values":{"a.im":"0.8000000000000002","a.re":"12.0"}}

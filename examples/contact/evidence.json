@@ -1,0 +1,39 @@
+{
+  "format": "fork.evidence/1",
+  "source": "synthetic",
+  "reference": "Calculated contact and series trace. Added unmodeled structure is budgeted separately.",
+  "condition": "Eight-tone contact acceptance at one temperature",
+  "observations": [
+    {
+      "channel": "low.re",
+      "value": "16.5",
+      "error": "0.4"
+    },
+    {
+      "channel": "low.im",
+      "value": "0.02",
+      "error": "0.4"
+    },
+    {
+      "channel": "start.re",
+      "value": "16.5",
+      "error": "0.4"
+    },
+    {
+      "channel": "start.im",
+      "value": "0.1",
+      "error": "0.4"
+    },
+    {
+      "channel": "high.re",
+      "value": "16.5",
+      "error": "0.4"
+    },
+    {
+      "channel": "high.im",
+      "value": 40,
+      "error": "0.4"
+    }
+  ],
+  "trials": []
+}

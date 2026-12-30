@@ -1,0 +1,1 @@
+{"format":"fork.reset-returns/1","parent":"f261fb5a45e7fcb82512fa93099346b63fc0ed4b8f7456c3e7657e4c31e74a75","readings":[{"drop_mv":"2.1742","id":"precision","readback_ma":"203/100","reference":"Synthetic loss response"},{"drop_mv":"3.3484","id":"wide","readback_ma":"153/50","reference":"Synthetic loss response"}]}

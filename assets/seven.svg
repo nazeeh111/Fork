@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 490 194" width="980" height="388">
+<title>Exact test prices at eight distinct requested work margins including the nonbinary seven-block solution.</title>
+<rect width="490" height="194" fill="white"/>
+<text x="0.000" y="13.000" font-family="DejaVu Sans Mono, monospace" font-size="8" fill="#006B62" font-weight="700" text-anchor="start">FIG. G</text>
+<text x="53.000" y="13.000" font-family="DejaVu Sans, sans-serif" font-size="10" fill="#142C3C" font-weight="700" text-anchor="start">The price rises as the two clear classes approach</text>
+<rect x="40.000" y="131.357" width="28.000" height="4.643" fill="#26598A"/>
+<text x="54.000" y="125.357" font-family="DejaVu Sans Mono, monospace" font-size="8" fill="#26598A" font-weight="700" text-anchor="middle">26</text>
+<text x="54.000" y="151.000" font-family="DejaVu Sans Mono, monospace" font-size="8" fill="#142C3C" font-weight="400" text-anchor="middle">17</text>
+<rect x="94.500" y="121.000" width="28.000" height="15.000" fill="#26598A"/>
+<text x="108.500" y="115.000" font-family="DejaVu Sans Mono, monospace" font-size="8" fill="#26598A" font-weight="700" text-anchor="middle">84</text>
+<text x="108.500" y="151.000" font-family="DejaVu Sans Mono, monospace" font-size="8" fill="#142C3C" font-weight="400" text-anchor="middle">9</text>
+<rect x="149.000" y="109.571" width="28.000" height="26.429" fill="#26598A"/>
+<text x="163.000" y="103.571" font-family="DejaVu Sans Mono, monospace" font-size="8" fill="#26598A" font-weight="700" text-anchor="middle">148</text>
+<text x="163.000" y="151.000" font-family="DejaVu Sans Mono, monospace" font-size="8" fill="#142C3C" font-weight="400" text-anchor="middle">5</text>
+<rect x="203.500" y="92.429" width="28.000" height="43.571" fill="#006B62"/>
+<text x="217.500" y="86.429" font-family="DejaVu Sans Mono, monospace" font-size="8" fill="#006B62" font-weight="700" text-anchor="middle">244</text>
+<text x="217.500" y="151.000" font-family="DejaVu Sans Mono, monospace" font-size="8" fill="#142C3C" font-weight="400" text-anchor="middle">3</text>
+<rect x="258.000" y="86.714" width="28.000" height="49.286" fill="#26598A"/>
+<text x="272.000" y="80.714" font-family="DejaVu Sans Mono, monospace" font-size="8" fill="#26598A" font-weight="700" text-anchor="middle">276</text>
+<text x="272.000" y="151.000" font-family="DejaVu Sans Mono, monospace" font-size="8" fill="#142C3C" font-weight="400" text-anchor="middle">2.5</text>
+<rect x="312.500" y="75.286" width="28.000" height="60.714" fill="#26598A"/>
+<text x="326.500" y="69.286" font-family="DejaVu Sans Mono, monospace" font-size="8" fill="#26598A" font-weight="700" text-anchor="middle">340</text>
+<text x="326.500" y="151.000" font-family="DejaVu Sans Mono, monospace" font-size="8" fill="#142C3C" font-weight="400" text-anchor="middle">2</text>
+<rect x="367.000" y="41.000" width="28.000" height="95.000" fill="#26598A"/>
+<text x="381.000" y="35.000" font-family="DejaVu Sans Mono, monospace" font-size="8" fill="#26598A" font-weight="700" text-anchor="middle">532</text>
+<text x="381.000" y="151.000" font-family="DejaVu Sans Mono, monospace" font-size="8" fill="#142C3C" font-weight="400" text-anchor="middle">1.3</text>
+<rect x="418.500" y="43.000" width="34.000" height="93.000" fill="#F9E6DD"/>
+<text x="435.500" y="90.000" font-family="DejaVu Sans, sans-serif" font-size="8" fill="#B4381C" font-weight="700" text-anchor="middle">none</text>
+<text x="435.500" y="151.000" font-family="DejaVu Sans Mono, monospace" font-size="8" fill="#142C3C" font-weight="400" text-anchor="middle">1</text>
+<path d="M31.000 136.000 L467.000 136.000" fill="none" stroke="#142C3C" stroke-width="0.7"/>
+<text x="1.000" y="34.000" font-family="DejaVu Sans, sans-serif" font-size="7.6" fill="#496171" font-weight="400" text-anchor="start">slots</text>
+<text x="1.000" y="151.000" font-family="DejaVu Sans, sans-serif" font-size="8" fill="#496171" font-weight="400" text-anchor="start">pJ</text>
+<text x="0.000" y="177.000" font-family="DejaVu Sans, sans-serif" font-size="8.6" fill="#006B62" font-weight="700" text-anchor="start">A 3 pJ margin needs 244 charged slots, including two resets of ten slots each.</text>
+<text x="0.000" y="191.000" font-family="DejaVu Sans, sans-serif" font-size="7.7" fill="#496171" font-weight="400" text-anchor="start">At 1 pJ, no number of permitted tests can guarantee separation. Margins are discrete study points.</text>
+</svg>

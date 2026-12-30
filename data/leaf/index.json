@@ -1,0 +1,31 @@
+{
+  "commit": "b2222ed14a678424c1ba4cd07b4adea38b9d08b0",
+  "files": {
+    "LICENSE.txt": {
+      "bytes": 1067,
+      "origin": "LICENSE.txt",
+      "sha256": "74e2e93bc9a9b6e788466976cceb244f03987de9852ddf9c09b05409354e01c2",
+      "url": "https://raw.githubusercontent.com/batterysim/nissan-leaf-data/b2222ed14a678424c1ba4cd07b4adea38b9d08b0/LICENSE.txt"
+    },
+    "NissanLeaf-cell-Low-Current-HPPC-10C.csv": {
+      "bytes": 884065,
+      "origin": "data/NissanLeaf-cell-Low-Current-HPPC-10C.csv",
+      "sha256": "6831e64d42865fef1def9e47bfa95bd165b0053be4d9b8a786707421e78b613a",
+      "url": "https://raw.githubusercontent.com/batterysim/nissan-leaf-data/b2222ed14a678424c1ba4cd07b4adea38b9d08b0/data/NissanLeaf-cell-Low-Current-HPPC-10C.csv"
+    },
+    "NissanLeaf-cell-Low-Current-HPPC-25C-2.csv": {
+      "bytes": 877627,
+      "origin": "data/NissanLeaf-cell-Low-Current-HPPC-25C-2.csv",
+      "sha256": "8b4135978f150d465dbd5b83f55f7235b8fbd0c39a91fa9033a65c11622f6bf1",
+      "url": "https://raw.githubusercontent.com/batterysim/nissan-leaf-data/b2222ed14a678424c1ba4cd07b4adea38b9d08b0/data/NissanLeaf-cell-Low-Current-HPPC-25C-2.csv"
+    },
+    "NissanLeaf-cell-Low-Current-HPPC-40C-1.csv": {
+      "bytes": 902911,
+      "origin": "data/NissanLeaf-cell-Low-Current-HPPC-40C-1.csv",
+      "sha256": "33af09d69c1cec4dae7af90836705cd9d74dc40ed4a3e80ee96598ad43c60dfd",
+      "url": "https://raw.githubusercontent.com/batterysim/nissan-leaf-data/b2222ed14a678424c1ba4cd07b4adea38b9d08b0/data/NissanLeaf-cell-Low-Current-HPPC-40C-1.csv"
+    }
+  },
+  "licence": "MIT",
+  "title": "Nissan Leaf Cell Data"
+}

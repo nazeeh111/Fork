@@ -1,0 +1,20 @@
+{
+  "format": "fork.capture/1",
+  "encoding": "csv",
+  "source": "permissioned",
+  "tones": [
+    "low",
+    "start",
+    "high"
+  ],
+  "condition": "REPLACE with asset fixture temperature current and run",
+  "reference": "REPLACE with local protocol and raw file identifier",
+  "sha256": null,
+  "systematic_mohm": null,
+  "approval": {
+    "local_permission": null,
+    "quality_checked": false,
+    "calibration": null,
+    "raw_sha256": null
+  }
+}

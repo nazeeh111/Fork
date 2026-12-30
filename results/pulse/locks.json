@@ -1,0 +1,8 @@
+{
+  "training": "b2c52e60f73677af0a9485e743c9f6e6cec449d93e5979c7ec7b76b4c5544344",
+  "assignments": "71a6d103ed388054cc7b0eb6853838d3a93e9a62c1e78b66464d2122280dec5a",
+  "predictions": "32f1eae866996e1eb79c86dda04a3d8665d26ee46c77aa0d776357bc82ba21bb",
+  "study_sha256": "c6e68342dab377564ce85c6e40d09f83c0fa78678be0933ae1c6b1cb095c70db",
+  "scorer_sha256": "a04487b60e900d6ca011c1917b82c0be38d15e1f44fec7ff62ae69183b079c02",
+  "note": "Retrospective locks over public archive subsets. No external custody."
+}

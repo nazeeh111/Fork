@@ -1,0 +1,37 @@
+{
+  "format": "fork.budget/1",
+  "unit": "credits",
+  "limit": 12,
+  "actions": [
+    {
+      "id": "sweep-mid",
+      "cost": 2,
+      "error": {
+        "mid.re": "0.08",
+        "mid.im": "0.08"
+      },
+      "permitted": false,
+      "reason": "Disabled until the independent operator approves this point and its cost"
+    },
+    {
+      "id": "sweep-end",
+      "cost": 1,
+      "error": {
+        "end.re": "0.15",
+        "end.im": "0.15"
+      },
+      "permitted": false,
+      "reason": "Disabled until the independent operator approves this point and its cost"
+    },
+    {
+      "id": "sweep-spare",
+      "cost": 3,
+      "error": {
+        "spare.re": "0.1",
+        "spare.im": "0.1"
+      },
+      "permitted": false,
+      "reason": "Disabled until the independent operator approves this point and its cost"
+    }
+  ]
+}

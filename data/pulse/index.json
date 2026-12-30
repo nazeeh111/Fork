@@ -1,0 +1,46 @@
+{
+  "author": "Phillip Kollmeyer",
+  "doi": "10.17632/wykht8y7tg.1",
+  "files": {
+    "-10C.mat": {
+      "bytes": 778108,
+      "origin": "-10degC/5 pulse test/06-07-17_12.29 n10degC_5pulse_HPPC_Pan18650PF.mat",
+      "sha256": "06e59a78449df560d61a6f3567fff4761b1cf5c20dd108ccaa66fa5e0f2eb6de",
+      "url": "https://raw.githubusercontent.com/fededc88/Panasonic-18650PF-Data/6d720489c9b5b95624e448d44e8e2c0e48bdacaf/-10degC/5%20pulse%20test/06-07-17_12.29%20n10degC_5pulse_HPPC_Pan18650PF.mat"
+    },
+    "-20C.mat": {
+      "bytes": 508543,
+      "origin": "-20degC/5 pulse disch/06-15-17_11.31 n20degC_5Pulse_HPPC_Pan18650PF.mat",
+      "sha256": "35cdba040b21d033ad30c6c5e4923c2417323a0e5af2b65aa147d7bd24b4d4b2",
+      "url": "https://raw.githubusercontent.com/fededc88/Panasonic-18650PF-Data/6d720489c9b5b95624e448d44e8e2c0e48bdacaf/-20degC/5%20pulse%20disch/06-15-17_11.31%20n20degC_5Pulse_HPPC_Pan18650PF.mat"
+    },
+    "0C.mat": {
+      "bytes": 867237,
+      "origin": "0degC/5 pulse/05-20-17_10.44 0degC_5pulse_HPPC_Pan18650PF.mat",
+      "sha256": "c887b5837935a101802c4f99ff7a6a594d630dcc92ffcdcf0a15319793c9fe39",
+      "url": "https://raw.githubusercontent.com/fededc88/Panasonic-18650PF-Data/6d720489c9b5b95624e448d44e8e2c0e48bdacaf/0degC/5%20pulse/05-20-17_10.44%200degC_5pulse_HPPC_Pan18650PF.mat"
+    },
+    "10C.mat": {
+      "bytes": 932854,
+      "origin": "10degC/5 pulse test/03-27-17_09.06 10degC_5Pulse_HPPC_Pan18650PF.mat",
+      "sha256": "9916ab97e0ea0bac54bed89695e8f638e24302b22633deceee2f77beb5f1e07b",
+      "url": "https://raw.githubusercontent.com/fededc88/Panasonic-18650PF-Data/6d720489c9b5b95624e448d44e8e2c0e48bdacaf/10degC/5%20pulse%20test/03-27-17_09.06%2010degC_5Pulse_HPPC_Pan18650PF.mat"
+    },
+    "25C.mat": {
+      "bytes": 1028421,
+      "origin": "Panasonic 18650PF Data/25degC/5 pulse disch/03-11-17_08.47 25degC_5Pulse_HPPC_Pan18650PF.mat",
+      "sha256": "21f5d94812f5059bc484ce44cccf1485c3b0dc02e36f36d80f9d24173ac1a8e6",
+      "url": "https://raw.githubusercontent.com/fededc88/Panasonic-18650PF-Data/6d720489c9b5b95624e448d44e8e2c0e48bdacaf/Panasonic%2018650PF%20Data/25degC/5%20pulse%20disch/03-11-17_08.47%2025degC_5Pulse_HPPC_Pan18650PF.mat"
+    },
+    "source.txt": {
+      "bytes": 6426,
+      "origin": "Readme file - desc of tests performed.txt",
+      "sha256": "ed236fbbc93b3ac6fba2d0a98c55d5572fbe31b1053dc1ce46c8e268a1c23aab",
+      "url": "https://raw.githubusercontent.com/fededc88/Panasonic-18650PF-Data/6d720489c9b5b95624e448d44e8e2c0e48bdacaf/Readme%20file%20-%20desc%20of%20tests%20performed.txt"
+    }
+  },
+  "licence": "CC BY 4.0",
+  "mirror": "6d720489c9b5b95624e448d44e8e2c0e48bdacaf",
+  "title": "Panasonic 18650PF Li-ion Battery Data",
+  "year": 2018
+}

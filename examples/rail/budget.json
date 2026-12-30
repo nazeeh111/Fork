@@ -1,0 +1,57 @@
+{
+  "format": "fork.budget/1",
+  "unit": "credits",
+  "limit": 12,
+  "actions": [
+    {
+      "id": "sweep-a",
+      "cost": 7,
+      "error": {
+        "a.re": "0.12",
+        "a.im": "0.12"
+      },
+      "permitted": true,
+      "reason": "Approved offline test point"
+    },
+    {
+      "id": "sweep-b",
+      "cost": 5,
+      "error": {
+        "b.re": "0.12",
+        "b.im": "0.12"
+      },
+      "permitted": true,
+      "reason": "Approved offline test point"
+    },
+    {
+      "id": "sweep-mid",
+      "cost": 2,
+      "error": {
+        "mid.re": "0.08",
+        "mid.im": "0.08"
+      },
+      "permitted": true,
+      "reason": "Approved offline test point"
+    },
+    {
+      "id": "sweep-end",
+      "cost": 1,
+      "error": {
+        "end.re": "0.15",
+        "end.im": "0.15"
+      },
+      "permitted": true,
+      "reason": "Approved offline test point"
+    },
+    {
+      "id": "sweep-spare",
+      "cost": 3,
+      "error": {
+        "spare.re": "0.1",
+        "spare.im": "0.1"
+      },
+      "permitted": true,
+      "reason": "Approved offline test point"
+    }
+  ]
+}

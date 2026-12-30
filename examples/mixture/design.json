@@ -1,0 +1,35 @@
+{
+  "format": "fork.design/1",
+  "id": "two-tone",
+  "condition": "two-tone demonstration",
+  "assumptions": [
+    "Linear, time-invariant small-signal one-port throughout acquisition.",
+    "Simultaneous RMS tones are orthogonal. Only the specified ripple dissipations enter the budget.",
+    "Series sum of the stated positive mode families, with the specified mass caps.",
+    "Reported errors enclose the truth component by component, including any discrepancy."
+  ],
+  "plant": {
+    "kind": "impedance",
+    "tones_hz": {
+      "lo": 1000,
+      "hi": 10000
+    },
+    "load_rms_A": {
+      "lo": 1,
+      "hi": 1
+    },
+    "blocks": [
+      {
+        "id": "parasitic",
+        "mode": "RLC",
+        "Q": 5,
+        "pole_hz": [
+          1000,
+          10000
+        ],
+        "cap": "1.2",
+        "stage": 0
+      }
+    ]
+  }
+}

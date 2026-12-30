@@ -1,0 +1,21 @@
+{
+  "format": "fork.trace/1",
+  "id": "two-deadlines",
+  "condition": "One held impulse with an uncertain amplitude followed by an exact open circuit. Slot-average incremental drop from rest.",
+  "source": "synthetic",
+  "reference": "Two-slot complementary instrument construction. No physical readings.",
+  "slot_ns": 100,
+  "load_ma": [5,0],
+  "claim": {"metric":"peak_mv","limit":"3.6","guard":"0.05"},
+  "history": [{
+    "id":"initial","reference":"Constructed meter boxes",
+    "current_ma":["0.99",0],"impulse_error_ma":"0.01",
+    "drop_mv":["0.97","0.48"],"error_mv":"0.01"
+  }],
+  "fixture": {
+    "peak_ma":4,"quantum_ma":"0.01","signed":false,
+    "error_mv":"0.25","delivery_ma":"0.06",
+    "max_slots":1,"reset_slots":2,"budget_slots":6,
+    "permitted":true,"reason":"Approved for a synthetic replay only"
+  }
+}

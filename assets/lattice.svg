@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 490 189" width="980" height="378">
+<title>A lattice separator and three physical counterexamples to smaller integer scores</title>
+<rect width="490" height="189" fill="white"/>
+<text x="0.000" y="13.000" font-family="DejaVu Sans Mono, monospace" font-size="8" fill="#006B62" font-weight="700" text-anchor="start">FIG. 10</text>
+<text x="53.000" y="13.000" font-family="DejaVu Sans, sans-serif" font-size="10" fill="#142C3C" font-weight="700" text-anchor="start">Only integer sensor outputs lie on this grid</text>
+<circle cx="51.000" cy="147.000" fill="#D0DDE2" r="1.45"/>
+<circle cx="51.000" cy="122.000" fill="#D0DDE2" r="1.45"/>
+<circle cx="51.000" cy="97.000" fill="#D0DDE2" r="1.45"/>
+<circle cx="51.000" cy="72.000" fill="#D0DDE2" r="1.45"/>
+<circle cx="51.000" cy="47.000" fill="#D0DDE2" r="1.45"/>
+<text x="51.000" y="160.000" font-family="DejaVu Sans, sans-serif" font-size="7.55" fill="#496171" font-weight="400" text-anchor="middle">3331</text>
+<circle cx="84.000" cy="147.000" fill="#D0DDE2" r="1.45"/>
+<circle cx="84.000" cy="122.000" fill="#D0DDE2" r="1.45"/>
+<circle cx="84.000" cy="97.000" fill="#D0DDE2" r="1.45"/>
+<circle cx="84.000" cy="72.000" fill="#D0DDE2" r="1.45"/>
+<circle cx="84.000" cy="47.000" fill="#D0DDE2" r="1.45"/>
+<text x="84.000" y="160.000" font-family="DejaVu Sans, sans-serif" font-size="7.55" fill="#496171" font-weight="400" text-anchor="middle">3332</text>
+<circle cx="117.000" cy="147.000" fill="#D0DDE2" r="1.45"/>
+<circle cx="117.000" cy="122.000" fill="#D0DDE2" r="1.45"/>
+<circle cx="117.000" cy="97.000" fill="#D0DDE2" r="1.45"/>
+<circle cx="117.000" cy="72.000" fill="#D0DDE2" r="1.45"/>
+<circle cx="117.000" cy="47.000" fill="#D0DDE2" r="1.45"/>
+<text x="117.000" y="160.000" font-family="DejaVu Sans, sans-serif" font-size="7.55" fill="#496171" font-weight="400" text-anchor="middle">3333</text>
+<circle cx="150.000" cy="147.000" fill="#D0DDE2" r="1.45"/>
+<circle cx="150.000" cy="122.000" fill="#D0DDE2" r="1.45"/>
+<circle cx="150.000" cy="97.000" fill="#D0DDE2" r="1.45"/>
+<circle cx="150.000" cy="72.000" fill="#D0DDE2" r="1.45"/>
+<circle cx="150.000" cy="47.000" fill="#D0DDE2" r="1.45"/>
+<text x="150.000" y="160.000" font-family="DejaVu Sans, sans-serif" font-size="7.55" fill="#496171" font-weight="400" text-anchor="middle">3334</text>
+<circle cx="183.000" cy="147.000" fill="#D0DDE2" r="1.45"/>
+<circle cx="183.000" cy="122.000" fill="#D0DDE2" r="1.45"/>
+<circle cx="183.000" cy="97.000" fill="#D0DDE2" r="1.45"/>
+<circle cx="183.000" cy="72.000" fill="#D0DDE2" r="1.45"/>
+<circle cx="183.000" cy="47.000" fill="#D0DDE2" r="1.45"/>
+<text x="183.000" y="160.000" font-family="DejaVu Sans, sans-serif" font-size="7.55" fill="#496171" font-weight="400" text-anchor="middle">3335</text>
+<circle cx="216.000" cy="147.000" fill="#D0DDE2" r="1.45"/>
+<circle cx="216.000" cy="122.000" fill="#D0DDE2" r="1.45"/>
+<circle cx="216.000" cy="97.000" fill="#D0DDE2" r="1.45"/>
+<circle cx="216.000" cy="72.000" fill="#D0DDE2" r="1.45"/>
+<circle cx="216.000" cy="47.000" fill="#D0DDE2" r="1.45"/>
+<text x="216.000" y="160.000" font-family="DejaVu Sans, sans-serif" font-size="7.55" fill="#496171" font-weight="400" text-anchor="middle">3336</text>
+<circle cx="249.000" cy="147.000" fill="#D0DDE2" r="1.45"/>
+<circle cx="249.000" cy="122.000" fill="#D0DDE2" r="1.45"/>
+<circle cx="249.000" cy="97.000" fill="#D0DDE2" r="1.45"/>
+<circle cx="249.000" cy="72.000" fill="#D0DDE2" r="1.45"/>
+<circle cx="249.000" cy="47.000" fill="#D0DDE2" r="1.45"/>
+<text x="249.000" y="160.000" font-family="DejaVu Sans, sans-serif" font-size="7.55" fill="#496171" font-weight="400" text-anchor="middle">3337</text>
+<circle cx="282.000" cy="147.000" fill="#D0DDE2" r="1.45"/>
+<circle cx="282.000" cy="122.000" fill="#D0DDE2" r="1.45"/>
+<circle cx="282.000" cy="97.000" fill="#D0DDE2" r="1.45"/>
+<circle cx="282.000" cy="72.000" fill="#D0DDE2" r="1.45"/>
+<circle cx="282.000" cy="47.000" fill="#D0DDE2" r="1.45"/>
+<text x="282.000" y="160.000" font-family="DejaVu Sans, sans-serif" font-size="7.55" fill="#496171" font-weight="400" text-anchor="middle">3338</text>
+<text x="34.000" y="149.400" font-family="DejaVu Sans, sans-serif" font-size="7.55" fill="#496171" font-weight="400" text-anchor="end">3293</text>
+<text x="34.000" y="124.400" font-family="DejaVu Sans, sans-serif" font-size="7.55" fill="#496171" font-weight="400" text-anchor="end">3294</text>
+<text x="34.000" y="99.400" font-family="DejaVu Sans, sans-serif" font-size="7.55" fill="#496171" font-weight="400" text-anchor="end">3295</text>
+<text x="34.000" y="74.400" font-family="DejaVu Sans, sans-serif" font-size="7.55" fill="#496171" font-weight="400" text-anchor="end">3296</text>
+<text x="34.000" y="49.400" font-family="DejaVu Sans, sans-serif" font-size="7.55" fill="#496171" font-weight="400" text-anchor="end">3297</text>
+<text x="43.000" y="31.000" font-family="DejaVu Sans, sans-serif" font-size="7.85" fill="#496171" font-weight="400" text-anchor="start">b   /   2.5 s voltage code</text>
+<text x="163.000" y="177.000" font-family="DejaVu Sans, sans-serif" font-size="8" fill="#496171" font-weight="400" text-anchor="middle">a   /   1 s voltage code</text>
+<path d="M51.000 140.750 L282.000 53.250" fill="none" stroke="#26598A" stroke-width="1.3"/>
+<circle cx="84.000" cy="122.000" fill="#FFFFFF" r="4.35"/>
+<circle cx="84.000" cy="122.000" fill="#006B62" r="3.2"/>
+<circle cx="216.000" cy="72.000" fill="#FFFFFF" r="4.35"/>
+<circle cx="216.000" cy="72.000" fill="#006B62" r="3.2"/>
+<circle cx="183.000" cy="97.000" fill="#FFFFFF" r="4.35"/>
+<circle cx="183.000" cy="97.000" fill="#B4381C" r="3.2"/>
+<path d="M187.664 75.567 L194.264 82.167" fill="none" stroke="#8C5714" stroke-width="1.8"/>
+<path d="M187.664 82.167 L194.264 75.567" fill="none" stroke="#8C5714" stroke-width="1.8"/>
+<text x="315.000" y="42.000" font-family="DejaVu Sans, sans-serif" font-size="12.6" fill="#26598A" font-weight="700" text-anchor="start">2b − a ≥ 3256</text>
+<circle cx="319.000" cy="64.000" fill="#006B62" r="3.1"/>
+<text x="329.000" y="67.000" font-family="DejaVu Sans, sans-serif" font-size="8.1" fill="#006B62" font-weight="700" text-anchor="start">Two clear pass examples</text>
+<circle cx="319.000" cy="81.000" fill="#B4381C" r="3.1"/>
+<text x="329.000" y="84.000" font-family="DejaVu Sans, sans-serif" font-size="8.1" fill="#B4381C" font-weight="700" text-anchor="start">One clear failure</text>
+<path d="M316.000 95.000 L322.000 101.000" fill="none" stroke="#8C5714" stroke-width="1.5"/>
+<path d="M316.000 101.000 L322.000 95.000" fill="none" stroke="#8C5714" stroke-width="1.5"/>
+<text x="329.000" y="101.000" font-family="DejaVu Sans, sans-serif" font-size="8.1" fill="#8C5714" font-weight="700" text-anchor="start">Common fractional report</text>
+<text x="315.000" y="123.000" font-family="DejaVu Sans, sans-serif" font-size="8.1" fill="#496171" font-weight="400" text-anchor="start">The blue line lies between</text>
+<text x="315.000" y="135.000" font-family="DejaVu Sans, sans-serif" font-size="8.1" fill="#496171" font-weight="400" text-anchor="start">consecutive integer scores.</text>
+<text x="315.000" y="150.000" font-family="DejaVu Sans, sans-serif" font-size="8.1" fill="#496171" font-weight="400" text-anchor="start">Any point between the margins</text>
+<text x="315.000" y="162.000" font-family="DejaVu Sans, sans-serif" font-size="8.1" fill="#496171" font-weight="400" text-anchor="start">can remain undecided.</text>
+</svg>

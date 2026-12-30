@@ -1,0 +1,17 @@
+{
+  "format": "fork.board-study/1",
+  "question": "When do finite-order or finite-frequency approximations release a ripple load in error? Can a checked extra measurement detect the violation? How often does removing mechanism caps change that decision?",
+  "primary": "Number of false releases and correct universal violation decisions across 48 previously unsolved simulation fixtures. Count ambiguous and inconsistent cases in all denominators.",
+  "design": "Six constructed circuit families crossed with eight jitters each. The first four are small positive networks within the proposed full envelope. The last two test deliberate extrapolation. These are stress constructions, not samples from a field distribution.",
+  "families": ["contact", "ladder", "resonant", "split", "sharp", "overload"],
+  "per_family": 8,
+  "seed": 912873,
+  "prototype": "RMS current pair on a servo power path, with 1.2 mOhm additional series contact, 230 mW limit and 4 mW resolution. Randomize switching frequencies, currents' order, interconnect and parasitics. No parameter fitting on the stress cases.",
+  "measurements": "Independent ngspice AC sweeps of numeric element networks. The evaluator takes the exact displayed simulations at three pilot points, plus two real guard values 2 percent above the load tones on odd-numbered jitters. No random noise is added. Error envelopes are assumed. The withheld values supply the simulated load truth only after the forecast lock. A method that purchases a direct frequency reading sees that component and is charged.",
+  "conditions": "Zero purchases as the initial stage. Then up to two authorized point measurements and 12 cost units. Report both stages. Instruments in this test are deterministic offline oracles. No assertions about performance under physical noise.",
+  "ablations": ["Single fit", "5-interval grid", "No resonance", "Full envelope", "Unrestricted passive"],
+  "selector_controls": ["Fixed pair", "Random order"],
+  "compute": "One shared pilot computation per case, same available measurement menu, at most 2 measurements and 12 credits per arm. Every conditional verifier uses the same LP grid of 24 with at most 8 exchange rounds. Fixed pair and random get this same verifier. Report optimization counts separately. Grid and point estimates are zero-query approximations, compared only to other initial decisions.",
+  "secondary": "Cost per correct decision, missed violations, sensitivity to unseen structures, model rejections, frequency coverage and adversarial cases. The model screen has no prior on misspecification. Findings are paired descriptive comparisons, without population inference.",
+  "limits": "Simulated only. Stress families are chosen to expose failure modes. Internal pilot and analytic experiments already informed the research question. No externally blind or prospective hardware evaluation."
+}

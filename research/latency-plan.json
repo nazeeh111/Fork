@@ -1,0 +1,8 @@
+{
+  "format":"fork.delay-sensitivity/1",
+  "scope":"Post hoc diagnostic on the same 96 simulated rail and workload combinations. The earlier classifications and meter choices are frozen. This adds no independent test set.",
+  "intervention":"Vary the maximum delay from zero through fourteen slots, preserving charge, 17 mV ceiling, final completion at slot fifteen, 1 mA current grid, and the entire two-acquisition instrument menu.",
+  "diagnostics":"At the submitted and largest delay limits, compare the true menu with two relaxations. The first offers exact sensing through the biggest guaranteed delivered current. The second grants full knowledge that no series loss exists and admits the design current limit. Distinguish an infeasible admissible linear core from insufficient range and poor instrumentation.",
+  "reference":"Recompute direct-slot integer feasibility on all 96 times 15 times 12 portfolios, then on both diagnostic relaxations at each of two delays. Do not treat the numerical infeasibility flag as a certificate.",
+  "evidence":"Store proof endpoints for each price plateau. Score the first sufficient delay, price at submitted and maximal relaxation and reasons for failures. An altered requirement is an engineering decision. No estimate authorizes a test, a changed workload or a device release."
+}

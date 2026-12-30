@@ -1,0 +1,1 @@
+{"backend":"ngspice","condition":"independent board","format":"fork.offline/1","payload":["R1 port p1 1.0506409048981799e-02","L2 p1 p2 9.7822275256802432e-09","R3 p2 0 9.9476011722013629e-03","C4 p2 0 8.9541980752501471e-02","L5 p2 0 5.0230192904962698e-11"]}

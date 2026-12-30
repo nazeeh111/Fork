@@ -1,0 +1,169 @@
+{
+  "format": "fork.evidence/1",
+  "source": "synthetic",
+  "reference": "Exact analytic shared reports with a declared component-wise error radius",
+  "condition": "calculated octave stress test",
+  "observations": [
+    {
+      "channel": "h00.re",
+      "value": "0.5",
+      "error": "0.5"
+    },
+    {
+      "channel": "h00.im",
+      "value": 0,
+      "error": "0.5"
+    },
+    {
+      "channel": "h01.re",
+      "value": "0.5",
+      "error": "0.5"
+    },
+    {
+      "channel": "h01.im",
+      "value": 0,
+      "error": "0.5"
+    },
+    {
+      "channel": "h02.re",
+      "value": "0.5",
+      "error": "0.5"
+    },
+    {
+      "channel": "h02.im",
+      "value": 0,
+      "error": "0.5"
+    },
+    {
+      "channel": "h03.re",
+      "value": "0.5",
+      "error": "0.5"
+    },
+    {
+      "channel": "h03.im",
+      "value": 0,
+      "error": "0.5"
+    },
+    {
+      "channel": "h04.re",
+      "value": "0.5",
+      "error": "0.5"
+    },
+    {
+      "channel": "h04.im",
+      "value": 0,
+      "error": "0.5"
+    },
+    {
+      "channel": "h05.re",
+      "value": "0.5",
+      "error": "0.5"
+    },
+    {
+      "channel": "h05.im",
+      "value": 0,
+      "error": "0.5"
+    },
+    {
+      "channel": "h06.re",
+      "value": "0.5",
+      "error": "0.5"
+    },
+    {
+      "channel": "h06.im",
+      "value": 0,
+      "error": "0.5"
+    },
+    {
+      "channel": "h07.re",
+      "value": "0.5",
+      "error": "0.5"
+    },
+    {
+      "channel": "h07.im",
+      "value": 0,
+      "error": "0.5"
+    },
+    {
+      "channel": "h08.re",
+      "value": "0.5",
+      "error": "0.5"
+    },
+    {
+      "channel": "h08.im",
+      "value": 0,
+      "error": "0.5"
+    },
+    {
+      "channel": "h09.re",
+      "value": "0.5",
+      "error": "0.5"
+    },
+    {
+      "channel": "h09.im",
+      "value": 0,
+      "error": "0.5"
+    },
+    {
+      "channel": "h10.re",
+      "value": "0.5",
+      "error": "0.5"
+    },
+    {
+      "channel": "h10.im",
+      "value": 0,
+      "error": "0.5"
+    },
+    {
+      "channel": "h11.re",
+      "value": "0.5",
+      "error": "0.5"
+    },
+    {
+      "channel": "h11.im",
+      "value": 0,
+      "error": "0.5"
+    },
+    {
+      "channel": "h12.re",
+      "value": "0.5",
+      "error": "0.5"
+    },
+    {
+      "channel": "h12.im",
+      "value": 0,
+      "error": "0.5"
+    },
+    {
+      "channel": "h13.re",
+      "value": "0.5",
+      "error": "0.5"
+    },
+    {
+      "channel": "h13.im",
+      "value": 0,
+      "error": "0.5"
+    },
+    {
+      "channel": "h14.re",
+      "value": "0.5",
+      "error": "0.5"
+    },
+    {
+      "channel": "h14.im",
+      "value": 0,
+      "error": "0.5"
+    },
+    {
+      "channel": "h15.re",
+      "value": "0.5",
+      "error": "0.5"
+    },
+    {
+      "channel": "h15.im",
+      "value": 0,
+      "error": "0.5"
+    }
+  ],
+  "trials": []
+}

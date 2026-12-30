@@ -1,0 +1,8 @@
+{
+ "format":"fork.code-tree-plan/1",
+ "status":"Post-analysis follow-up to the 1 mV study. A pilot examination found that branching on the integer voltage code proved an earlier decision for tn10-p13. No priority claim.",
+ "cohort":"Every pilot whose initial 1 mV earliest upper and lower clock times differ. Keep the earlier study intact.",
+ "question":"Can an exact code procedure separate the classes at the first tick allowed by the existing lower certificate? Does a shared continuous-valued transcript still exist when the code is relaxed to a real number?",
+ "proof":"Branch on an integer interval with exhaustive complementary children. Eliminate a real-valued shared code on each child. Recover a signed filter from a strictly negative conic bound at a leaf. Search failure is unresolved. An explicit joint integer report is an obstruction. Require the original lower proof, input conditions, and global coefficient checks.",
+ "test":"Use exact host-integer evaluation at random, edge and leaf vectors plus a host C run. Report numbers of leaves and failures. This is a mathematical reduction of ADC ambiguity. It is not a new cell trial."
+}

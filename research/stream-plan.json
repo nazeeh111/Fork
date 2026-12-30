@@ -1,0 +1,11 @@
+{
+ "format":"fork.stream-study/1",
+ "status":"Exploratory design after observing the one-sample assignments and before scoring the HPPC endpoints. Addresses a counterfactual sensor. Does not change the study action budget or claim physical feasibility.",
+ "question":"How early could any monitor separate the two voltage margins if monitoring were continuous after a pilot and waiting were the only cost?",
+ "assignment_sha256":"71a6d103ed388054cc7b0eb6853838d3a93e9a62c1e78b66464d2122280dec5a",
+ "data":"All 55 primary 5 mV pilot questions that admit both clear classes and one synthetic pulse question. Inputs end at the pilot. No later readings, duration or target used.",
+ "information":"From 0.5 seconds until the declared deadline, all positive time instants may be observed, with the same 5 mV bounded adversarial error on each response. Cost is maximum waiting time. This explicitly changes the measurement menu. Ignore unavailable future pulse duration for this conditional hypothesis.",
+ "upper":"A finite list of times with a positive-polynomial dual certificate that no pair from opposite margin classes shares the reports. The proof must cover arbitrary relaxation mixtures, rather than just the pole grid.",
+ "lower":"An explicit paired construction with a common transcript for every real time in the entire interval. Inter-sample inequality must be independently checked. One pair defeats any adaptive polling policy through the deadline.",
+ "report":"Number of certified brackets, unresolved cases, median width and time limits. Compare with one-sample timing only where available. No measurement or data efficiency claim. This is a conditional information limit."
+}

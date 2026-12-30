@@ -1,0 +1,15 @@
+"""Public API. Checking an artifact does not require a numerical optimizer."""
+
+# Bind after the submodule has loaded so that importing fork.check later
+# cannot replace the public callable with a module object.
+from .check import check as check
+
+__version__ = "0.2.0"
+__all__ = ["check", "verify"]
+
+
+def verify(design, claim, evidence, budget, **options):
+    """Compute and independently replay a conditional decision on four JSON objects."""
+    from .engine import verify as run
+
+    return run(design, claim, evidence, budget, **options)

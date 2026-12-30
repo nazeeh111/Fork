@@ -1,0 +1,86 @@
+"""Small independent AC check on element lines. No Fork kernels or simulator imports."""
+
+from __future__ import annotations
+
+import math
+
+
+def solve(a, b):
+    n = len(a)
+    for j in range(n):
+        p = max(range(j, n), key=lambda k: abs(a[k][j]))
+        if abs(a[p][j]) < 1e-25:
+            raise ValueError("Disconnected port")
+        a[j], a[p] = a[p], a[j]
+        b[j], b[p] = b[p], b[j]
+        for k in range(j + 1, n):
+            f = a[k][j] / a[j][j]
+            b[k] -= f * b[j]
+            for i in range(j + 1, n):
+                a[k][i] -= f * a[j][i]
+    x = [0j] * n
+    for j in reversed(range(n)):
+        x[j] = (b[j] - sum(a[j][k] * x[k] for k in range(j + 1, n))) / a[j][j]
+    return x
+
+
+def port(lines, hertz):
+    """Grounded nodal admittance method. One ampere AC normalization."""
+    components = [s.split() for s in lines]
+    nodes = sorted({s for _, a, b, _ in components for s in [a, b]} - {"0"})
+    idx = {s: i for i, s in enumerate(nodes)}
+    n = len(nodes)
+    y = [[0j] * n for _ in nodes]
+    currents = [0j] * n
+    currents[idx["port"]] = 1
+    omega = 2j * math.pi * float(hertz)
+    for key, a, b, value in components:
+        v = float(value)
+        if not math.isfinite(v) or v <= 0:
+            raise ValueError("Nonpositive component")
+        g = {"R": 1 / v, "C": omega * v, "L": 1 / (omega * v)}[key[0]]
+        if a != "0":
+            y[idx[a]][idx[a]] += g
+        if b != "0":
+            y[idx[b]][idx[b]] += g
+        if "0" not in (a, b):
+            y[idx[a]][idx[b]] -= g
+            y[idx[b]][idx[a]] -= g
+    return solve(y, currents)[idx["port"]] * 1000
+
+
+def equivalents(spec):
+    """Recover independent ideal Foster witnesses for the four nominal families."""
+    family = spec["family"]
+    if family not in ("contact", "ladder", "resonant", "split"):
+        return None
+    nums = [float(z.split()[-1]) for z in spec["elements"]]
+    modes = []
+
+    def add(name, freq, weight):
+        modes.append([name, format(freq, ".15g"), format(weight, ".15g")])
+
+    add("contact", 1, 1000 * nums[0])
+    add("trace", 1, math.tau * 1e6 * nums[1])
+    if family == "contact":
+        r, c = nums[2:]
+        add("bulk", 1 / (math.tau * r * c), 1000 * r)
+    elif family == "ladder":
+        # Port impedance is the (1,1) element of (G+sC)^(-1).
+        # The two eigenvalues of C^(-1/2)G C^(-1/2) give the poles.
+        r1, c1, r2, r3, c2 = nums[2:]
+        a = (1 / r1 + 1 / r2) / c1
+        d = (1 / r2 + 1 / r3) / c2
+        b = 1 / (r2 * math.sqrt(c1 * c2))
+        delta = math.hypot(a - d, 2 * b)
+        small = (a + d - delta) / 2
+        large = (a + d + delta) / 2
+        add("bulk", small / math.tau, 1000 * (d - small) / (c1 * small * delta))
+        add("bulk", large / math.tau, 1000 * (large - d) / (c1 * large * delta))
+    else:
+        for i in range(2, len(nums), 3):
+            r, c, ind = nums[i : i + 3]
+            if abs(r * math.sqrt(c / ind) - 22) > 1e-9:
+                raise ValueError("Unregistered quality")
+            add("antiresonance", 1 / (math.tau * math.sqrt(c * ind)), 1000 * r)
+    return modes

@@ -1,0 +1,49 @@
+"""Equal-size starting supports for resonator search. No proof depends on the choice."""
+
+from __future__ import annotations
+
+from random import Random
+
+from .io import Q, q, require
+
+
+def seed(oracle, model, plant, rule, random_state):
+    require(rule in ("geometric", "workload", "uniform"), "Use geometric, workload, or uniform")
+    require(
+        type(random_state) is int and 0 <= random_state <= 2**32 - 1,
+        "Expected a 32-bit nonnegative seed",
+    )
+    if rule == "geometric" or plant["kind"] != "impedance":
+        return
+    rng = Random(random_state)
+    tones = [
+        (q(f), abs(model.claim[2 * i]) + abs(model.claim[2 * i + 1]))
+        for i, (_, f) in enumerate(sorted(plant["tones_hz"].items()))
+    ]
+    for g, base in oracle.sites.items():
+        if g.mode != "RLC" or len(base) < 3:
+            continue
+        sites = {g.lo, g.hi}
+        if rule == "uniform":
+            for _ in range(2 * len(base)):
+                if len(sites) == len(base):
+                    break
+                sites.add(g.lo + (g.hi - g.lo) * Q(rng.randrange(1, 10**12), 10**12))
+        else:
+            for freq, weight in sorted(tones, key=lambda row: (-row[1], row[0])):
+                if len(sites) == len(base):
+                    break
+                if weight and g.lo < freq < g.hi:
+                    sites.add(freq)
+        if sites == {g.lo, g.hi}:
+            continue
+        # Retain the original columns farthest from the proposed frequencies
+        # in log distance. Use ratios for reproducible comparisons.
+        while len(sites) < len(base):
+
+            def score(t, chosen=sites):
+                return min(max(t / z, z / t) for z in chosen), -t
+
+            sites.add(max(base - sites, key=score))
+        require(len(sites) == len(base), "Initial grid changed size")
+        oracle.sites[g] = sites

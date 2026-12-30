@@ -1,0 +1,11 @@
+{
+  "format": "fork.reset-menu/1",
+  "unit": "credits",
+  "budget": 9,
+  "offers": [
+    {"id":"precision","permitted":true,"reason":"Small range","command_ma":"2.03","delivery_ma":"0.03","readback_error_ma":"0.01","error_mv":"0.03","cost":1},
+    {"id":"wide","permitted":true,"reason":"Lower resolution","command_ma":"3.06","delivery_ma":"0.06","readback_error_ma":"0.05","error_mv":"0.24","cost":2},
+    {"id":"reference","permitted":true,"reason":"Reference instrument","command_ma":"3.01","delivery_ma":"0.01","readback_error_ma":"0.005","error_mv":"0.045","cost":9},
+    {"id":"loan","permitted":false,"reason":"Unavailable equipment","command_ma":"3.5","delivery_ma":"0.01","readback_error_ma":0,"error_mv":0,"cost":1}
+  ]
+}

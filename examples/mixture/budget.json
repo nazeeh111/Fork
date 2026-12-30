@@ -1,0 +1,25 @@
+{
+  "format": "fork.budget/1",
+  "unit": "credits",
+  "limit": 2,
+  "actions": [
+    {
+      "id": "sweep-lo",
+      "cost": 1,
+      "error": {
+        "lo.re": "0.27"
+      },
+      "permitted": true,
+      "reason": "Approved offline test point"
+    },
+    {
+      "id": "sweep-hi",
+      "cost": 1,
+      "error": {
+        "hi.re": "0.27"
+      },
+      "permitted": true,
+      "reason": "Approved offline test point"
+    }
+  ]
+}

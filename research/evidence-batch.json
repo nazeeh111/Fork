@@ -1,0 +1,269 @@
+[
+  {
+    "value": "\"lock\":\"e700a49fa84478d8a4d1d3b96dffc42278055f99503aea81c3538881822e70d9\"",
+    "source": "results/bit/scores.json",
+    "path": [
+      "lock"
+    ],
+    "expected": "e700a49fa84478d8a4d1d3b96dffc42278055f99503aea81c3538881822e70d9"
+  },
+  {
+    "value": "\"lock\":\"e62e16cb3b94bd2e6c322a97d88d165e4e6084219e8624278e36c2a86c179c83\"",
+    "source": "results/boards/scores.json",
+    "path": [
+      "lock"
+    ],
+    "expected": "e62e16cb3b94bd2e6c322a97d88d165e4e6084219e8624278e36c2a86c179c83"
+  },
+  {
+    "value": "\"correct\":57",
+    "source": "results/bit/summary.json",
+    "path": [
+      "statistics",
+      "Fork",
+      "all",
+      "correct"
+    ],
+    "expected": 57
+  },
+  {
+    "value": "\"correct\":60",
+    "source": "results/bit/summary.json",
+    "path": [
+      "statistics",
+      "Learned Q",
+      "all",
+      "correct"
+    ],
+    "expected": 60
+  },
+  {
+    "value": "\"covered\":39",
+    "source": "results/bit/summary.json",
+    "path": [
+      "statistics",
+      "Fork",
+      "all",
+      "covered"
+    ],
+    "expected": 39
+  },
+  {
+    "value": "\"cost\":338",
+    "source": "results/boards/scores.json",
+    "path": [
+      "aggregate",
+      "after",
+      "Full envelope",
+      "cost"
+    ],
+    "expected": 338
+  },
+  {
+    "value": "\"cost\":513",
+    "source": "results/boards/scores.json",
+    "path": [
+      "aggregate",
+      "after",
+      "Unrestricted passive",
+      "cost"
+    ],
+    "expected": 513
+  },
+  {
+    "value": "\"total_nnls\":3312",
+    "source": "results/accounting.json",
+    "path": [
+      "battery",
+      "total_nnls"
+    ],
+    "expected": 3312
+  },
+  {
+    "value": "\"total_nnls\":1728",
+    "source": "results/accounting.json",
+    "path": [
+      "boards",
+      "total_nnls"
+    ],
+    "expected": 1728
+  },
+  {
+    "value": "\"total_lp\":4580",
+    "source": "results/accounting.json",
+    "path": [
+      "boards",
+      "total_lp"
+    ],
+    "expected": 4580
+  },
+  {
+    "value": "\"total_lp\":3684",
+    "source": "results/accounting.json",
+    "path": [
+      "battery",
+      "total_lp"
+    ],
+    "expected": 3684
+  },
+  {
+    "value": "\"through\":\"1/260\"",
+    "source": "results/contact/frontier.json",
+    "path": [
+      "stages",
+      0,
+      "through"
+    ],
+    "expected": "1/260"
+  },
+  {
+    "value": "\"through\":\"24/325\"",
+    "source": "results/contact/frontier.json",
+    "path": [
+      "stages",
+      1,
+      "through"
+    ],
+    "expected": "24/325"
+  },
+  {
+    "value": "\"ratio_lower\":\"961467/78422\"",
+    "source": "examples/octaves/order.json",
+    "path": [
+      "certificate",
+      "ratio_lower"
+    ],
+    "expected": "961467/78422"
+  },
+  {
+    "value": "\"513.07609786\"",
+    "source": "results/rail/hidden/pair.json",
+    "path": [
+      "second_mVrms",
+      0
+    ],
+    "expected": "513.07609786"
+  },
+  {
+    "value": "\"revised_ceiling_mw\":\"229.96529792\"",
+    "source": "results/rail/harden.json",
+    "path": [
+      "revised_ceiling_mw"
+    ],
+    "expected": "229.96529792"
+  },
+  {
+    "value": "\"max_error_mohm\":\"1.9451994859309707e-07\"",
+    "source": "results/foster/g05-r06/ngspice.json",
+    "path": [
+      "max_error_mohm"
+    ],
+    "expected": "1.9451994859309707e-07"
+  },
+  {
+    "value": "\"false_release\":4",
+    "source": "results/boards/scores.json",
+    "path": [
+      "aggregate",
+      "after",
+      "Full envelope",
+      "false_release"
+    ],
+    "expected": 4
+  },
+  {
+    "value": "\"found_violation\":30",
+    "source": "results/boards/scores.json",
+    "path": [
+      "aggregate",
+      "after",
+      "Unrestricted passive",
+      "found_violation"
+    ],
+    "expected": 30
+  },
+  {
+    "value": "\"sweep-b, sweep-a\":39",
+    "source": "results/paired.json",
+    "path": [
+      "purchased_paths",
+      "Unrestricted passive",
+      "sweep-b, sweep-a"
+    ],
+    "expected": 39
+  },
+  {
+    "value": "\"contained\":71",
+    "source": "results/transfer/assessment-plus-RL.json",
+    "path": [
+      "summary",
+      "contained"
+    ],
+    "expected": 71
+  },
+  {
+    "value": "\"decisions\":0",
+    "source": "results/transfer/assessment-plus-RL.json",
+    "path": [
+      "summary",
+      "decisions"
+    ],
+    "expected": 0
+  },
+  {
+    "value": "\"excluded\":40",
+    "source": "results/spectrum/assessment-base.json",
+    "path": [
+      "counts",
+      "excluded"
+    ],
+    "expected": 40
+  },
+  {
+    "value": "\"compatible\":71",
+    "source": "results/spectrum/assessment-lead.json",
+    "path": [
+      "counts",
+      "compatible"
+    ],
+    "expected": 71
+  },
+  {
+    "value": "\"decision\":\"unresolved\"",
+    "source": "results/scaling/summary.json",
+    "path": [
+      "rows",
+      -1,
+      "decision"
+    ],
+    "expected": "unresolved"
+  },
+  {
+    "value": "\"median_generation_cpu_ms\":\"19688.966\"",
+    "source": "results/scaling/summary.json",
+    "path": [
+      "rows",
+      -1,
+      "median_generation_cpu_ms"
+    ],
+    "expected": "19688.966"
+  },
+  {
+    "value": "\"median_generation_cpu_ms\":\"774.91\"",
+    "source": "results/scaling/summary.json",
+    "path": [
+      "rows",
+      -2,
+      "median_generation_cpu_ms"
+    ],
+    "expected": "774.91"
+  },
+  {
+    "value": "\"strict_improvement_over_error_box\":false",
+    "source": "results/handoff/score.json",
+    "path": [
+      "strict_improvement_over_error_box"
+    ],
+    "expected": false
+  }
+]

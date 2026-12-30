@@ -1,0 +1,12 @@
+{
+  "format": "fork.reset-menu/1",
+  "unit": "credits",
+  "budget": 10,
+  "offers": [
+    {"id":"short","command_ma":"18.1","delivery_ma":"0.05","readback_error_ma":"0.005","error_mv":"0.02","cost":1,"permitted":true,"reason":"Synthetic low range"},
+    {"id":"medium","command_ma":"25.1","delivery_ma":"0.05","readback_error_ma":"0.01","error_mv":"0.03","cost":2,"permitted":true,"reason":"Synthetic mid range"},
+    {"id":"wide","command_ma":35,"delivery_ma":"0.05","readback_error_ma":"0.04","error_mv":"0.2","cost":3,"permitted":true,"reason":"Synthetic full range"},
+    {"id":"trimmed","command_ma":"31.1","delivery_ma":"0.05","readback_error_ma":"0.01","error_mv":"0.04","cost":6,"permitted":true,"reason":"Synthetic trimmed range"},
+    {"id":"reference","command_ma":35,"delivery_ma":"0.05","readback_error_ma":"0.005","error_mv":"0.015","cost":10,"permitted":true,"reason":"Synthetic full range reference"}
+  ]
+}

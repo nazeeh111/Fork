@@ -1,0 +1,1 @@
+{"affected":[[6,8294],[8,5031],[8,7163],[10,7163],[12,7163]],"plan":"00561bd00420bcd48b83ac7e7968e4a8e79356ace5302ab8d15dfaa3fc6f4210","runtime":{"machine":"arm64","numpy":"2.5.5","python":"3.12.16","scipy":"1.18.1","system":"Darwin"},"source":"aa859b7b51626480ed1bd39413d0bed928b58d46cb08ecd0240b38ab4d6ca772"}

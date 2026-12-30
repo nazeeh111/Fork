@@ -1,0 +1,1 @@
+{"acceptance":null,"action":"sweep-b","condition":"independent board","format":"fork.observation/1","parent":"06b0769971048f9f33232056ebaba03a4b3ad8a3449c3fe2b759cfe7d2eb16ff","reference":"ngspice offline approval 602dd9f643e8472c18c98ca3651a4fef2311346c27a6566618fa93fce97748b1","source":"synthetic","values":{"b.im":"4.440005808612423","b.re":"20.451012845767078"}}

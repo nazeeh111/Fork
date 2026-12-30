@@ -1,0 +1,9 @@
+# The evidence manifests hash file bytes on every platform.
+* text=auto eol=lf
+*.pdf binary
+data/arts/LICENSE.txt -text whitespace=cr-at-eol
+research/history/** -text linguist-vendored
+assets/*.svg linguist-generated
+results/**/*.json linguist-generated
+results/**/*.h linguist-generated
+results/**/*.cir linguist-generated

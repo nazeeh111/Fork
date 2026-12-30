@@ -1,0 +1,10 @@
+{
+  "format":"fork.reset-menu/1",
+  "unit":"credits",
+  "budget":5,
+  "offers":[
+    {"id":"local","command_ma":"14.1","delivery_ma":"0.03","readback_error_ma":"0.01","error_mv":"0.18","cost":1,"permitted":true,"reason":"Synthetic small fixture"},
+    {"id":"bench","command_ma":"15.1","delivery_ma":"0.03","readback_error_ma":"0.01","error_mv":"0.18","cost":2,"permitted":true,"reason":"Synthetic measurement slot"},
+    {"id":"wide","command_ma":20,"delivery_ma":"0.03","readback_error_ma":"0.01","error_mv":"0.18","cost":5,"permitted":true,"reason":"Synthetic external range"}
+  ]
+}

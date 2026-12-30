@@ -1,0 +1,64 @@
+{
+  "format": "fork.design/1",
+  "id": "octaves-16",
+  "condition": "calculated octave stress test",
+  "assumptions": [
+    "Linear, time-invariant small-signal one-port throughout acquisition.",
+    "Simultaneous RMS tones are orthogonal. Only the specified ripple dissipations enter the budget.",
+    "Series sum of the stated positive mode families, with the specified mass caps.",
+    "Reported errors enclose the truth component by component, including any discrepancy."
+  ],
+  "plant": {
+    "kind": "impedance",
+    "tones_hz": {
+      "h00": 1,
+      "h01": 2,
+      "h02": 4,
+      "h03": 8,
+      "h04": 16,
+      "h05": 32,
+      "h06": 64,
+      "h07": 128,
+      "h08": 256,
+      "h09": 512,
+      "h10": 1024,
+      "h11": 2048,
+      "h12": 4096,
+      "h13": 8192,
+      "h14": 16384,
+      "h15": 32768
+    },
+    "load_rms_A": {
+      "h00": 1,
+      "h01": 1,
+      "h02": 1,
+      "h03": 1,
+      "h04": 1,
+      "h05": 1,
+      "h06": 1,
+      "h07": 1,
+      "h08": 1,
+      "h09": 1,
+      "h10": 1,
+      "h11": 1,
+      "h12": 1,
+      "h13": 1,
+      "h14": 1,
+      "h15": 1
+    },
+    "series_mohm": 1,
+    "blocks": [
+      {
+        "id": "loss",
+        "mode": "RLC",
+        "stage": 0,
+        "Q": 40,
+        "pole_hz": [
+          1,
+          32768
+        ],
+        "cap": 16
+      }
+    ]
+  }
+}

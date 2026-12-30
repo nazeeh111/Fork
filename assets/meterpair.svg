@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 490 199" width="980" height="398">
+<title>Small and wide instruments constrain different parts of the convex voltage curve.</title>
+<rect width="490" height="199" fill="white"/>
+<text x="0.000" y="13.000" font-family="DejaVu Sans Mono, monospace" font-size="8" fill="#006B62" font-weight="700" text-anchor="start">FIG. M1</text>
+<text x="53.000" y="13.000" font-family="DejaVu Sans, sans-serif" font-size="10" fill="#142C3C" font-weight="700" text-anchor="start">The extra voltage a measurement can still hide</text>
+<path d="M30.000 153.000 L240.000 153.000" fill="none" stroke="#D0DDE2" stroke-width="0.65"/>
+<text x="24.000" y="155.600" font-family="DejaVu Sans Mono, monospace" font-size="7.7" fill="#496171" font-weight="400" text-anchor="end">0.0</text>
+<path d="M30.000 118.200 L240.000 118.200" fill="none" stroke="#D0DDE2" stroke-width="0.65"/>
+<text x="24.000" y="120.800" font-family="DejaVu Sans Mono, monospace" font-size="7.7" fill="#496171" font-weight="400" text-anchor="end">0.2</text>
+<path d="M30.000 83.400 L240.000 83.400" fill="none" stroke="#D0DDE2" stroke-width="0.65"/>
+<text x="24.000" y="86.000" font-family="DejaVu Sans Mono, monospace" font-size="7.7" fill="#496171" font-weight="400" text-anchor="end">0.4</text>
+<path d="M30.000 48.600 L240.000 48.600" fill="none" stroke="#D0DDE2" stroke-width="0.65"/>
+<text x="24.000" y="51.200" font-family="DejaVu Sans Mono, monospace" font-size="7.7" fill="#496171" font-weight="400" text-anchor="end">0.6</text>
+<path d="M30.000 153.000 L30.000 41.640" fill="none" stroke="#D0DDE2" stroke-width="0.6"/>
+<text x="30.000" y="165.000" font-family="DejaVu Sans Mono, monospace" font-size="8" fill="#142C3C" font-weight="400" text-anchor="middle">1</text>
+<path d="M135.000 153.000 L135.000 41.640" fill="none" stroke="#D0DDE2" stroke-width="0.6"/>
+<text x="135.000" y="165.000" font-family="DejaVu Sans Mono, monospace" font-size="8" fill="#142C3C" font-weight="400" text-anchor="middle">2</text>
+<path d="M240.000 153.000 L240.000 41.640" fill="none" stroke="#D0DDE2" stroke-width="0.6"/>
+<text x="240.000" y="165.000" font-family="DejaVu Sans Mono, monospace" font-size="8" fill="#142C3C" font-weight="400" text-anchor="middle">3</text>
+<text x="0.000" y="30.000" font-family="DejaVu Sans Mono, monospace" font-size="8" fill="#496171" font-weight="700" text-anchor="start">EXCESS DROP   /   mV</text>
+<path d="M30.000 153.000 L240.000 52.080" fill="none" stroke="#B4381C" stroke-width="1.5" stroke-dasharray="3 2"/>
+<path d="M30.000 153.000 L135.000 139.080" fill="none" stroke="#006B62" stroke-width="2.1"/>
+<path d="M135.000 139.080 L240.000 52.080" fill="none" stroke="#006B62" stroke-width="2.1"/>
+<circle cx="135.000" cy="102.540" fill="#FFFFFF" r="4.4"/>
+<circle cx="135.000" cy="102.540" fill="#B4381C" r="2.9"/>
+<circle cx="135.000" cy="139.080" fill="#FFFFFF" r="4.4"/>
+<circle cx="135.000" cy="139.080" fill="#006B62" r="2.9"/>
+<circle cx="240.000" cy="52.080" fill="#FFFFFF" r="4.4"/>
+<circle cx="240.000" cy="52.080" fill="#006B62" r="2.9"/>
+<text x="125.000" y="93.000" font-family="DejaVu Sans, sans-serif" font-size="8.2" fill="#B4381C" font-weight="700" text-anchor="end">0.29</text>
+<text x="121.000" y="133.000" font-family="DejaVu Sans, sans-serif" font-size="8.2" fill="#006B62" font-weight="700" text-anchor="end">0.08</text>
+<text x="225.000" y="45.000" font-family="DejaVu Sans, sans-serif" font-size="8.2" fill="#006B62" font-weight="700" text-anchor="end">0.58</text>
+<text x="135.000" y="179.000" font-family="DejaVu Sans, sans-serif" font-size="8" fill="#496171" font-weight="400" text-anchor="middle">Delivery in mA</text>
+<path d="M267.000 49.000 L285.000 49.000" fill="none" stroke="#B4381C" stroke-width="1.5" stroke-dasharray="3 2"/>
+<text x="292.000" y="52.000" font-family="DejaVu Sans, sans-serif" font-size="9" fill="#B4381C" font-weight="700" text-anchor="start">Wide range alone</text>
+<text x="267.000" y="69.000" font-family="DejaVu Sans, sans-serif" font-size="8.1" fill="#142C3C" font-weight="400" text-anchor="start">At 2 mA the job has only 0.10 mV of room.</text>
+<text x="267.000" y="82.000" font-family="DejaVu Sans, sans-serif" font-size="8.1" fill="#142C3C" font-weight="400" text-anchor="start">The possible 0.29 mV defeats slot two.</text>
+<path d="M267.000 107.000 L285.000 107.000" fill="none" stroke="#006B62" stroke-width="2.1"/>
+<text x="292.000" y="110.000" font-family="DejaVu Sans, sans-serif" font-size="9" fill="#006B62" font-weight="700" text-anchor="start">Both instruments</text>
+<text x="267.000" y="127.000" font-family="DejaVu Sans, sans-serif" font-size="8.1" fill="#142C3C" font-weight="400" text-anchor="start">The tighter 2 mA cap protects slot two.</text>
+<text x="267.000" y="140.000" font-family="DejaVu Sans, sans-serif" font-size="8.1" fill="#142C3C" font-weight="400" text-anchor="start">The 3 mA cap protects slot one.</text>
+<rect x="267.000" y="154.000" width="223.000" height="25.000" fill="#DCEEE9"/>
+<text x="278.000" y="170.000" font-family="DejaVu Sans, sans-serif" font-size="8.4" fill="#006B62" font-weight="700" text-anchor="start">Combined cost    3 credits    /    single    9</text>
+<text x="0.000" y="195.000" font-family="DejaVu Sans, sans-serif" font-size="7.6" fill="#496171" font-weight="400" text-anchor="start">Synthetic example. Curves bound the extra drop when the reports remain compatible with a linear port.</text>
+</svg>

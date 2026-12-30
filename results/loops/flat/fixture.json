@@ -1,0 +1,1 @@
+{"backend":"ngspice","condition":"prototype-A fixture 1","format":"fork.offline/1","payload":["R1 port p1 1.2000000000000000e-02","L1 p1 0 1.5915494309189538e-08"]}

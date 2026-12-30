@@ -1,0 +1,11 @@
+{
+  "status": "Post-score engineering experiment. Proposed after observing high solver cost on the evenly spaced octave construction.",
+  "question": "Does placing a fixed number of starting columns on known workload frequencies improve certificate discovery on perturbed octave families?",
+  "counts": [6,8,10,12,16],
+  "seeds": [7163,5031,8294],
+  "rules": ["geometric","uniform","workload"],
+  "claim": "Same dissipation task, fixed Q=40, with adjacent tone ratios in [2.00,2.30]. No world sampled from the starting support. The analytical construction is a separate existence control.",
+  "budget": "Exactly n initial sites, both span endpoints included, eight exchange iterations per objective, one LP thread, the same solver and independent verifier. One additional matched generation and checker timing per run. Use process CPU time, count every solve attempt. No baseline or measurement cost change in either primary study.",
+  "metrics": "Cases returning two witnesses, median solver time, LP calls and outer gap. Speed ratios only on matched, correctly decided cases. Report failures and denominators. This is a constructed adversarial stress, not a field or hardware comparison.",
+  "formula": "Draw n-1 adjacent frequency ratios as integers 200..230 divided by 100. Start at 10 Hz and use exact rational multiplication. Each loaded frequency is part of the design and appears before any optimization. Two trials with a common n and seed have identical evidence."
+}

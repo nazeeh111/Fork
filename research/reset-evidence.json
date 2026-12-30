@@ -1,0 +1,576 @@
+[
+  {
+    "value": "\"minimum_credits\":3",
+    "source": "results/dual-range/decision.json",
+    "path": [
+      "result",
+      "minimum_credits"
+    ],
+    "expected": 3
+  },
+  {
+    "value": "\"covered_subsets\":3",
+    "source": "results/dual-range/decision.json",
+    "path": [
+      "result",
+      "covered_subsets"
+    ],
+    "expected": 3
+  },
+  {
+    "value": "\"status\":\"verified\"",
+    "source": "results/dual-range/linear-2.json",
+    "path": [
+      "result",
+      "status"
+    ],
+    "expected": "verified"
+  },
+  {
+    "value": "\"peak_bound_mv\":\"361/102\"",
+    "source": "results/dual-range/linear-2.json",
+    "path": [
+      "result",
+      "peak_bound_mv"
+    ],
+    "expected": "361/102"
+  },
+  {
+    "value": "\"spent\":3",
+    "source": "results/dual-range/linear-2.json",
+    "path": [
+      "result",
+      "spent"
+    ],
+    "expected": 3
+  },
+  {
+    "value": "\"at_most_pc\":\"400\"",
+    "source": "results/dual-range/loss-2.json",
+    "path": [
+      "result",
+      "obstruction",
+      "at_most_pc"
+    ],
+    "expected": "400"
+  },
+  {
+    "value": "\"required_pc\":\"500\"",
+    "source": "results/dual-range/loss-2.json",
+    "path": [
+      "result",
+      "obstruction",
+      "required_pc"
+    ],
+    "expected": "500"
+  },
+  {
+    "value": "\"slot\":2",
+    "source": "results/dual-range/loss-2.json",
+    "path": [
+      "result",
+      "obstruction",
+      "slot"
+    ],
+    "expected": 2
+  },
+  {
+    "value": "\"new_designs\":32",
+    "source": "results/reset/summary.json",
+    "path": [
+      "checks",
+      "new_designs"
+    ],
+    "expected": 32
+  },
+  {
+    "value": "\"inside\":32",
+    "source": "results/reset/summary.json",
+    "path": [
+      "checks",
+      "inside"
+    ],
+    "expected": 32
+  },
+  {
+    "value": "\"wrong\":0",
+    "source": "results/reset/summary.json",
+    "path": [
+      "checks",
+      "wrong"
+    ],
+    "expected": 0
+  },
+  {
+    "value": "\"verified\":15",
+    "source": "results/reset/summary.json",
+    "path": [
+      "checks",
+      "verified"
+    ],
+    "expected": 15
+  },
+  {
+    "value": "\"falsified\":16",
+    "source": "results/reset/summary.json",
+    "path": [
+      "checks",
+      "falsified"
+    ],
+    "expected": 16
+  },
+  {
+    "value": "\"ambiguous\":1",
+    "source": "results/reset/summary.json",
+    "path": [
+      "checks",
+      "ambiguous"
+    ],
+    "expected": 1
+  },
+  {
+    "value": "\"two_required\":0",
+    "source": "results/reset/summary.json",
+    "path": [
+      "checks",
+      "two_required"
+    ],
+    "expected": 0
+  },
+  {
+    "value": "\"credits\":\"180\"",
+    "source": "results/reset/summary.json",
+    "path": [
+      "totals",
+      "all",
+      "Fork",
+      "credits"
+    ],
+    "expected": "180"
+  },
+  {
+    "value": "\"tests\":\"61\"",
+    "source": "results/reset/summary.json",
+    "path": [
+      "totals",
+      "all",
+      "Fork",
+      "tests"
+    ],
+    "expected": "61"
+  },
+  {
+    "value": "\"guaranteed\":\"61\"",
+    "source": "results/reset/summary.json",
+    "path": [
+      "totals",
+      "all",
+      "Fork",
+      "guaranteed"
+    ],
+    "expected": "61"
+  },
+  {
+    "value": "\"credits\":\"180\"",
+    "source": "results/reset/summary.json",
+    "path": [
+      "totals",
+      "all",
+      "One with feasibility table",
+      "credits"
+    ],
+    "expected": "180"
+  },
+  {
+    "value": "\"tests\":\"61\"",
+    "source": "results/reset/summary.json",
+    "path": [
+      "totals",
+      "all",
+      "One with feasibility table",
+      "tests"
+    ],
+    "expected": "61"
+  },
+  {
+    "value": "\"guaranteed\":\"61\"",
+    "source": "results/reset/summary.json",
+    "path": [
+      "totals",
+      "all",
+      "One with feasibility table",
+      "guaranteed"
+    ],
+    "expected": "61"
+  },
+  {
+    "value": "\"credits\":\"960\"",
+    "source": "results/reset/summary.json",
+    "path": [
+      "totals",
+      "all",
+      "Largest precision",
+      "credits"
+    ],
+    "expected": "960"
+  },
+  {
+    "value": "\"tests\":\"96\"",
+    "source": "results/reset/summary.json",
+    "path": [
+      "totals",
+      "all",
+      "Largest precision",
+      "tests"
+    ],
+    "expected": "96"
+  },
+  {
+    "value": "\"guaranteed\":\"61\"",
+    "source": "results/reset/summary.json",
+    "path": [
+      "totals",
+      "all",
+      "Largest precision",
+      "guaranteed"
+    ],
+    "expected": "61"
+  },
+  {
+    "value": "\"credits\":\"288\"",
+    "source": "results/reset/summary.json",
+    "path": [
+      "totals",
+      "all",
+      "Largest cheap",
+      "credits"
+    ],
+    "expected": "288"
+  },
+  {
+    "value": "\"tests\":\"96\"",
+    "source": "results/reset/summary.json",
+    "path": [
+      "totals",
+      "all",
+      "Largest cheap",
+      "tests"
+    ],
+    "expected": "96"
+  },
+  {
+    "value": "\"guaranteed\":\"60\"",
+    "source": "results/reset/summary.json",
+    "path": [
+      "totals",
+      "all",
+      "Largest cheap",
+      "guaranteed"
+    ],
+    "expected": "60"
+  },
+  {
+    "value": "\"credits\":\"5568/11\"",
+    "source": "results/reset/summary.json",
+    "path": [
+      "totals",
+      "all",
+      "Uniform",
+      "credits"
+    ],
+    "expected": "5568/11"
+  },
+  {
+    "value": "\"tests\":\"1632/11\"",
+    "source": "results/reset/summary.json",
+    "path": [
+      "totals",
+      "all",
+      "Uniform",
+      "tests"
+    ],
+    "expected": "1632/11"
+  },
+  {
+    "value": "\"guaranteed\":\"441/11\"",
+    "source": "results/reset/summary.json",
+    "path": [
+      "totals",
+      "all",
+      "Uniform",
+      "guaranteed"
+    ],
+    "expected": "441/11"
+  },
+  {
+    "value": "\"credits\":\"672\"",
+    "source": "results/reset/summary.json",
+    "path": [
+      "totals",
+      "all",
+      "D-optimal",
+      "credits"
+    ],
+    "expected": "672"
+  },
+  {
+    "value": "\"tests\":\"192\"",
+    "source": "results/reset/summary.json",
+    "path": [
+      "totals",
+      "all",
+      "D-optimal",
+      "tests"
+    ],
+    "expected": "192"
+  },
+  {
+    "value": "\"guaranteed\":\"40\"",
+    "source": "results/reset/summary.json",
+    "path": [
+      "totals",
+      "all",
+      "D-optimal",
+      "guaranteed"
+    ],
+    "expected": "40"
+  },
+  {
+    "value": "\"tested\":61",
+    "source": "results/reset/summary.json",
+    "path": [
+      "returns",
+      "all",
+      "linear",
+      "tested"
+    ],
+    "expected": 61
+  },
+  {
+    "value": "\"attempts\":61",
+    "source": "results/reset/summary.json",
+    "path": [
+      "returns",
+      "all",
+      "linear",
+      "attempts"
+    ],
+    "expected": 61
+  },
+  {
+    "value": "\"released\":61",
+    "source": "results/reset/summary.json",
+    "path": [
+      "returns",
+      "all",
+      "linear",
+      "released"
+    ],
+    "expected": 61
+  },
+  {
+    "value": "\"release_errors\":0",
+    "source": "results/reset/summary.json",
+    "path": [
+      "returns",
+      "all",
+      "linear",
+      "release_errors"
+    ],
+    "expected": 0
+  },
+  {
+    "value": "\"contingent_failures\":0",
+    "source": "results/reset/summary.json",
+    "path": [
+      "returns",
+      "all",
+      "linear",
+      "contingent_failures"
+    ],
+    "expected": 0
+  },
+  {
+    "value": "\"tested\":61",
+    "source": "results/reset/summary.json",
+    "path": [
+      "returns",
+      "all",
+      "knee",
+      "tested"
+    ],
+    "expected": 61
+  },
+  {
+    "value": "\"attempts\":61",
+    "source": "results/reset/summary.json",
+    "path": [
+      "returns",
+      "all",
+      "knee",
+      "attempts"
+    ],
+    "expected": 61
+  },
+  {
+    "value": "\"released\":2",
+    "source": "results/reset/summary.json",
+    "path": [
+      "returns",
+      "all",
+      "knee",
+      "released"
+    ],
+    "expected": 2
+  },
+  {
+    "value": "\"release_errors\":0",
+    "source": "results/reset/summary.json",
+    "path": [
+      "returns",
+      "all",
+      "knee",
+      "release_errors"
+    ],
+    "expected": 0
+  },
+  {
+    "value": "\"contingent_failures\":59",
+    "source": "results/reset/summary.json",
+    "path": [
+      "returns",
+      "all",
+      "knee",
+      "contingent_failures"
+    ],
+    "expected": 59
+  },
+  {
+    "value": "\"feasible_three\":61",
+    "source": "results/reset/latency.json",
+    "path": [
+      "groups",
+      "all",
+      "feasible_three"
+    ],
+    "expected": 61
+  },
+  {
+    "value": "\"feasible_relaxed\":62",
+    "source": "results/reset/latency.json",
+    "path": [
+      "groups",
+      "all",
+      "feasible_relaxed"
+    ],
+    "expected": 62
+  },
+  {
+    "value": "\"cheaper_if_relaxed\":5",
+    "source": "results/reset/latency.json",
+    "path": [
+      "groups",
+      "all",
+      "cheaper_if_relaxed"
+    ],
+    "expected": 5
+  },
+  {
+    "value": "\"new_if_relaxed\":1",
+    "source": "results/reset/latency.json",
+    "path": [
+      "groups",
+      "all",
+      "new_if_relaxed"
+    ],
+    "expected": 1
+  },
+  {
+    "value": "\"proofs\":321",
+    "source": "results/reset/latency.json",
+    "path": [
+      "groups",
+      "all",
+      "proofs"
+    ],
+    "expected": 321
+  },
+  {
+    "value": "\"jobs\":96",
+    "source": "results/reset/latency.json",
+    "path": [
+      "groups",
+      "all",
+      "jobs"
+    ],
+    "expected": 96
+  },
+  {
+    "value": "\"3_exposure\":6",
+    "source": "results/reset/latency.json",
+    "path": [
+      "groups",
+      "all",
+      "3_exposure"
+    ],
+    "expected": 6
+  },
+  {
+    "value": "\"3_linear_core\":29",
+    "source": "results/reset/latency.json",
+    "path": [
+      "groups",
+      "all",
+      "3_linear_core"
+    ],
+    "expected": 29
+  },
+  {
+    "value": "\"solves\":1152",
+    "source": "results/reset/oracle.json",
+    "path": [
+      "solves"
+    ],
+    "expected": 1152
+  },
+  {
+    "value": "\"solves\":17664",
+    "source": "results/reset/latency-oracle.json",
+    "path": [
+      "solves"
+    ],
+    "expected": 17664
+  },
+  {
+    "value": "\"fresh\":32",
+    "source": "results/reset/designs.json",
+    "path": [
+      "fresh"
+    ],
+    "expected": 32
+  },
+  {
+    "value": "\"reused\":0",
+    "source": "results/reset/designs.json",
+    "path": [
+      "reused"
+    ],
+    "expected": 0
+  },
+  {
+    "value": "\"fresh\":2",
+    "source": "results/reset/pilots.json",
+    "path": [
+      "fresh"
+    ],
+    "expected": 2
+  },
+  {
+    "value": "\"reused\":0",
+    "source": "results/reset/pilots.json",
+    "path": [
+      "reused"
+    ],
+    "expected": 0
+  }
+]

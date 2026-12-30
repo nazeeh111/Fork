@@ -1,0 +1,17 @@
+{
+  "protocol": "fork.study/1",
+  "primary": "fraction of all cases resolved correctly by a universally checked decision after at most one additional complex-frequency query",
+  "claim": "P_ac <= 11.8 mW for a proposed two-tone ripple load. Underlying RMS currents 0.65 A at 100 Hz and 0.4 A at 1 kHz.",
+  "archive": "BIT-EIS, unmodified signs converted to re and im in milliohms. Only g00-g20 in the primary comparison.",
+  "split": "All 80 sweeps of the three -1 cell labels are development. All 71 sweeps of the three -2 labels are assessment. One 41-point sweep per split lacks the last, over-budget frequency. No cell is split.",
+  "evidence": "Real and imaginary at 10000, 10 and 1 Hz. Independent component-wise bound of 0.32 mOhm as an assumption. Task resolution 0.7 mW. No tuning on assessment targets.",
+  "counterfactual_limit": "An archive supplies all rows before the study. A derived linear functional of measured impedance stands in for loss. There is no measured loaded-circuit validation or prospective acquisition.",
+  "caps": {"additional_probes": 1, "credits": 8, "grid": 24, "exchange": 6, "rounds": 18, "training_cells": 3, "threads": 1},
+  "compute_rule": "One common frozen feature computation per case. Give every selector exactly the same input, slate, and previous record. After all choices are frozen, use identical replay and proof settings per chosen test. Charge zero probes for a skipped or unresolved case and include it in denominators. Report offline feature costs and actual optimization counts separately.",
+  "seed": 482713,
+  "target_threshold_mW": 11.8,
+  "methods": ["Fork", "No query", "Random", "D-optimal", "Goal c-optimal", "Pair discrimination", "Minimax grid", "Model falsification", "Decision edge cut", "Learned Q", "Single fit"],
+  "statistics": "Report all outcomes, per-identifier means, exact paired sign permutations across identifiers and cluster bootstrap intervals as descriptive statistics. Three held-out identifiers cannot support a general superiority claim. The single fit always makes a guess and never provides a certificate.",
+  "sensitivity": "A measured proxy within 0.1864 mW of the threshold is separately marked. Report false release, false rejection, missed violations including unresolved cases, width and cost.",
+  "release_goal": "A tenfold improvement requires positive denominators and comparable correctness. Do not treat a zero error count or skipping tests as proof of improvement."
+}

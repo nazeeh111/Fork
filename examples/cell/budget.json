@@ -1,0 +1,87 @@
+{
+  "format": "fork.budget/1",
+  "unit": "credits",
+  "limit": 8,
+  "actions": [
+    {
+      "id": "sweep-f5",
+      "cost": 2,
+      "error": {
+        "f5.re": "0.32",
+        "f5.im": "0.32"
+      },
+      "permitted": true,
+      "reason": "Approved offline test point"
+    },
+    {
+      "id": "sweep-f12",
+      "cost": 4,
+      "error": {
+        "f12.re": "0.32",
+        "f12.im": "0.32"
+      },
+      "permitted": true,
+      "reason": "Approved offline test point"
+    },
+    {
+      "id": "sweep-f15",
+      "cost": 2,
+      "error": {
+        "f15.re": "0.32",
+        "f15.im": "0.32"
+      },
+      "permitted": true,
+      "reason": "Approved offline test point"
+    },
+    {
+      "id": "sweep-f18",
+      "cost": 3,
+      "error": {
+        "f18.re": "0.32",
+        "f18.im": "0.32"
+      },
+      "permitted": true,
+      "reason": "Approved offline test point"
+    },
+    {
+      "id": "sweep-f22",
+      "cost": 4,
+      "error": {
+        "f22.re": "0.32",
+        "f22.im": "0.32"
+      },
+      "permitted": true,
+      "reason": "Approved offline test point"
+    },
+    {
+      "id": "sweep-f25",
+      "cost": 2,
+      "error": {
+        "f25.re": "0.32",
+        "f25.im": "0.32"
+      },
+      "permitted": true,
+      "reason": "Approved offline test point"
+    },
+    {
+      "id": "sweep-f35",
+      "cost": 5,
+      "error": {
+        "f35.re": "0.32",
+        "f35.im": "0.32"
+      },
+      "permitted": true,
+      "reason": "Approved offline test point"
+    },
+    {
+      "id": "sweep-f45",
+      "cost": 10,
+      "error": {
+        "f45.re": "0.32",
+        "f45.im": "0.32"
+      },
+      "permitted": true,
+      "reason": "Approved offline test point"
+    }
+  ]
+}
