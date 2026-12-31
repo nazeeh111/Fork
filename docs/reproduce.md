@@ -113,7 +113,7 @@ python -m tools.compile_curve
 
 The spectrum diagnostic intentionally sees the full sweep after scoring. The transfer experiment reuses the original measurement choices and separately tests the 24 unidentified LFP sweeps. The remaining checks cover an archive handoff, a post-score simulated failure and analytical prices near every transition. They are not new primary results. The exact task, costs and limitations are in [the battery plan](../research/benchmark-plan.json), [board plan](../research/boards-plan.json), [transfer plan](../research/transfer-plan.json) and [audit](../EXPERIMENT_AUDIT.md).
 
-The report is generated from [editable Markdown](../paper/Fork.md) by `python -m paper.render`. It needs ReportLab and the DejaVu family supplied with Matplotlib. Set `FORK_FONT_DIR` to its TTF directory to avoid importing Matplotlib. The twenty figures use the archived results and explicit mathematical constructions.
+The report is generated from [editable Markdown](../paper/Fork.md) by `python -m paper.render`. It needs ReportLab and the DejaVu family supplied with Matplotlib. Set `FORK_FONT_DIR` to its TTF directory to avoid importing Matplotlib. The twenty-four figures use the archived results and explicit mathematical constructions.
 
 
 
@@ -192,3 +192,22 @@ Rebuilding the report needs ReportLab, Pillow, pypdf, Poppler’s `pdftoppm` and
 ## Clean-room consumer test
 
 To check a local release directory with the application, wheel, ZIP, manifest and checksums, run `python -B -m tools.inspect_package --folder release --full` from the builder's checkout. Supply `--pip-python` and `--numerical` with absolute Python executable paths to add a fresh isolated wheel installation, numerical search and independent zipapp check. A source ZIP already contains its own manifest, portable CLI and wheel. Extract it and run `python -B -S -m tools.verify_release --full` from the extracted root to avoid site packages entirely.
+
+## History-dependent responses
+
+The [history results](../results/carryover/README.md) use derived workloads already in Git. Run `python3 -B -S -m tools.carryover_cases` to replay the small examples, the 97 new typed facts and the separate order control. `python3 -B -S -m tools.verify_release --full` additionally reruns the complete stored price and outcome studies after the earlier archival inputs have been restored. To regenerate the new plans use distinct destinations. The following commands work from a public source checkout.
+
+```sh
+d=work/history-run
+python3 -B -S -m bench.carryover_orders --save "$d/orders.json"
+python3 -B -S -m bench.carryover_compare --orders "$d/orders.json" --save "$d/controls.json"
+python3 -B -S -m bench.carryover_score --orders "$d/orders.json" --save "$d/score.json"
+python3 -B -S -m bench.conditioning --save "$d/charge.json"
+python3 -B -S -m bench.revisit --folder "$d" --save "$d/revisit.json"
+python3 -B -S -m bench.opportunity --save "$d/opportunity.json"
+python3 -B -S -m bench.history_reference
+```
+
+Each stage pins its source or checks its input cohort. The optional policy reads the deposited primary records, including the paid measurement sequence. The separate reference reads the deposited results too. Compare each generated file to its corresponding `results/carryover` file. All new outcome voltages are synthetic. The associated derived data and Figure H3 retain the [OpenThread source terms](../data/current/README.md).
+
+The history-control implementation imports no Fork package. It recomputes the order, membership of the simulated contrast in the required error interval, cover counts and conditional releases. It takes the checked cold upper response as an input. This is computational cross-checking within the project. No independent group has supplied a validation result.

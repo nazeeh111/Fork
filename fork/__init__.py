@@ -4,19 +4,24 @@
 # cannot replace the public callable with a module object.
 from .check import check as check
 
-__version__ = "0.3.0"
+__version__ = "0.4.0"
 __all__ = [
     "check",
+    "check_carryover",
     "check_qualification",
     "check_retime",
+    "check_revisit",
     "check_shape",
     "check_trace",
     "check_work",
+    "history_models",
     "qualify",
     "reduce_capture",
     "retime_load",
+    "revisit",
     "shape_bounds",
     "verify",
+    "verify_carryover",
     "verify_trace",
     "work_plan",
 ]
@@ -107,6 +112,65 @@ def check_qualification(spec, ask, document, *, menu=None, report=None):
     from .qualification import check
 
     return check(spec, ask, document, report=report)
+
+
+def verify_carryover(
+    spec, ask, base, probes, *, menu=None, report=None, returns=None, previous=None
+):
+    """Challenge a cold release with a mixture of recovery times."""
+    from .carryover_search import run
+
+    return run(
+        spec, ask, base, probes, menu=menu, report=report, returns=returns, previous=previous
+    )
+
+
+def check_carryover(spec, ask, base, probes, document, *, menu=None, report=None, returns=None):
+    """Check a fixed revision and all purchased contrast measurements."""
+    from .carryover import check as replay
+
+    return replay(spec, ask, base, probes, document, menu=menu, report=report, returns=returns)
+
+
+def revisit(
+    spec, ask, base, fixture, *, menu=None, report=None, prior=None, returns=None, previous=None
+):
+    """Select matched prefixes under weaker assumptions about hidden memory."""
+    from .reassessment_search import run
+
+    return run(
+        spec,
+        ask,
+        base,
+        fixture,
+        menu=menu,
+        report=report,
+        prior=prior,
+        returns=returns,
+        previous=previous,
+    )
+
+
+def check_revisit(
+    spec, ask, base, fixture, document, *, menu=None, report=None, prior=None, returns=None
+):
+    """Replay matched calibration, its minimum test count and its paid history."""
+    from .reassessment import check as replay
+
+    return replay(
+        spec, ask, base, fixture, document, menu=menu, report=report, prior=prior, returns=returns
+    )
+
+
+def history_models(
+    spec, ask, base, setup, decision, *, menu=None, report=None, returns=None, prior=None
+):
+    """Compile a replayable counterexample pair from checked external evidence."""
+    from .witness import build
+
+    return build(
+        spec, ask, base, setup, decision, menu=menu, report=report, returns=returns, prior=prior
+    )
 
 
 def reduce_capture(metadata, raw):

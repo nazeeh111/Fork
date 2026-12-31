@@ -32,6 +32,11 @@ def run(pdf, out):
     assert "\\n" not in text and "`" not in text
     for phrase in (
         "15.1 mA",
+        "16,000 pC",
+        "15.28",
+        "5.07 mV",
+        "1,026",
+        "7,109,600,000",
         "17,664",
         "1,152",
         "3.58 mV",

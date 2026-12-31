@@ -1,0 +1,9 @@
+{
+  "format": "fork.matched-prefix/1",
+  "condition": "Exact repeats of a prefix. No transfer between distinct histories.",
+  "slot_ns": 1000,
+  "peak_ma": 3, "max_prefix_slots": 3, "read_ma": 1, "error_mv": "0.04",
+  "budget": 3, "service_fraction": "0.5",
+  "model": "independent",
+  "permitted": true, "reason": "Synthetic history replays only.", "reuse_prior": false
+}

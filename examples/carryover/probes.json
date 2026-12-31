@@ -1,0 +1,20 @@
+{
+  "format": "fork.carryover-probes/1",
+  "slot_ns": 1000,
+  "condition": "Synthetic differential fixture. Identical holds in all three arms. Only the final voltage contrast is reported.",
+  "retention": ["0.1","0.9"],
+  "unit": "credits",
+  "budget": 6,
+  "max_tests": 2,
+  "peak_ma": 5,
+  "max_prefix_slots": 3,
+  "permitted": true,
+  "reason": "Separate authorization for the simulated contrast fixture only.",
+  "offers": [
+    {"id":"short","prefix_ma":[4],"read_ma":1,"error_mv":"0.04","cost":1,"permitted":true,"reason":"One conditioning slot"},
+    {"id":"spaced","prefix_ma":[5,2],"read_ma":1,"error_mv":"0.04","cost":1,"permitted":true,"reason":"Two unequal holds"},
+    {"id":"train","prefix_ma":[4,4,2],"read_ma":1,"error_mv":"0.04","cost":2,"permitted":true,"reason":"Three holds"},
+    {"id":"reference","prefix_ma":[5,5],"read_ma":1,"error_mv":"0.03","cost":6,"permitted":true,"reason":"Higher power fixture"},
+    {"id":"reserved","prefix_ma":[3,3,3],"read_ma":1,"error_mv":"0.04","cost":1,"permitted":false,"reason":"This sequence is unavailable"}
+  ]
+}

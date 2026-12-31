@@ -559,10 +559,12 @@ def draw_all(complete=True):
     if complete:
         f["scaling"] = scaling()
     from .extension import figures
+    from .history_figures import diagrams as histories
     from .meter_figures import diagrams
 
     f.update(figures())
     f.update(diagrams())
+    f.update(histories())
     for k, g in f.items():
         g.svg(k)
     return f

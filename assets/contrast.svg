@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 490 187" width="980" height="374">
+<title>Three reset drives. Subtraction isolates the history-dependent voltage.</title>
+<rect width="490" height="187" fill="white"/>
+<text x="0.000" y="13.000" font-family="DejaVu Sans Mono, monospace" font-size="8" fill="#006B62" font-weight="700" text-anchor="start">FIG. H1</text>
+<text x="53.000" y="13.000" font-family="DejaVu Sans, sans-serif" font-size="10" fill="#142C3C" font-weight="700" text-anchor="start">One contrast requires three separate runs</text>
+<text x="0.000" y="53.000" font-family="DejaVu Sans, sans-serif" font-size="8.2" fill="#142C3C" font-weight="700" text-anchor="start">Combined</text>
+<rect x="92.000" y="42.000" width="50.000" height="18.000" fill="#E8EFF2"/>
+<path d="M92.000 60.000 L92.000 42.000" fill="none" stroke="#26598A" stroke-width="1.25"/>
+<path d="M92.000 42.000 L142.000 42.000" fill="none" stroke="#26598A" stroke-width="1.8"/>
+<text x="117.000" y="37.000" font-family="DejaVu Sans, sans-serif" font-size="7.2" fill="#26598A" font-weight="700" text-anchor="middle">3 mA</text>
+<rect x="142.000" y="36.000" width="50.000" height="24.000" fill="#E8EFF2"/>
+<path d="M142.000 42.000 L142.000 36.000" fill="none" stroke="#26598A" stroke-width="1.25"/>
+<path d="M142.000 36.000 L192.000 36.000" fill="none" stroke="#26598A" stroke-width="1.8"/>
+<text x="167.000" y="31.000" font-family="DejaVu Sans, sans-serif" font-size="7.2" fill="#26598A" font-weight="700" text-anchor="middle">4 mA</text>
+<rect x="192.000" y="54.000" width="50.000" height="6.000" fill="#DCEEE9"/>
+<path d="M192.000 36.000 L192.000 54.000" fill="none" stroke="#006B62" stroke-width="1.25"/>
+<path d="M192.000 54.000 L242.000 54.000" fill="none" stroke="#006B62" stroke-width="1.8"/>
+<text x="217.000" y="49.000" font-family="DejaVu Sans, sans-serif" font-size="7.2" fill="#006B62" font-weight="700" text-anchor="middle">1 mA</text>
+<path d="M242.000 54.000 L242.000 60.000" fill="none" stroke="#006B62" stroke-width="1.25"/>
+<path d="M92.000 61.000 L242.000 61.000" fill="none" stroke="#D0DDE2" stroke-width="0.65"/>
+<text x="261.000" y="52.000" font-family="DejaVu Sans, sans-serif" font-size="10" fill="#006B62" font-weight="700" text-anchor="start">A</text>
+<text x="0.000" y="93.000" font-family="DejaVu Sans, sans-serif" font-size="8.2" fill="#142C3C" font-weight="700" text-anchor="start">Prefix only</text>
+<rect x="92.000" y="82.000" width="50.000" height="18.000" fill="#E8EFF2"/>
+<path d="M92.000 100.000 L92.000 82.000" fill="none" stroke="#26598A" stroke-width="1.25"/>
+<path d="M92.000 82.000 L142.000 82.000" fill="none" stroke="#26598A" stroke-width="1.8"/>
+<text x="117.000" y="77.000" font-family="DejaVu Sans, sans-serif" font-size="7.2" fill="#26598A" font-weight="700" text-anchor="middle">3 mA</text>
+<rect x="142.000" y="76.000" width="50.000" height="24.000" fill="#E8EFF2"/>
+<path d="M142.000 82.000 L142.000 76.000" fill="none" stroke="#26598A" stroke-width="1.25"/>
+<path d="M142.000 76.000 L192.000 76.000" fill="none" stroke="#26598A" stroke-width="1.8"/>
+<text x="167.000" y="71.000" font-family="DejaVu Sans, sans-serif" font-size="7.2" fill="#26598A" font-weight="700" text-anchor="middle">4 mA</text>
+<rect x="192.000" y="100.000" width="50.000" height="0.000" fill="#DCEEE9"/>
+<path d="M192.000 76.000 L192.000 100.000" fill="none" stroke="#006B62" stroke-width="1.25"/>
+<path d="M192.000 100.000 L242.000 100.000" fill="none" stroke="#006B62" stroke-width="1.8"/>
+<text x="217.000" y="95.000" font-family="DejaVu Sans, sans-serif" font-size="7.2" fill="#006B62" font-weight="700" text-anchor="middle">0 mA</text>
+<path d="M242.000 100.000 L242.000 100.000" fill="none" stroke="#006B62" stroke-width="1.25"/>
+<path d="M92.000 101.000 L242.000 101.000" fill="none" stroke="#D0DDE2" stroke-width="0.65"/>
+<text x="261.000" y="92.000" font-family="DejaVu Sans, sans-serif" font-size="10" fill="#006B62" font-weight="700" text-anchor="start">B</text>
+<text x="0.000" y="133.000" font-family="DejaVu Sans, sans-serif" font-size="8.2" fill="#142C3C" font-weight="700" text-anchor="start">Read only</text>
+<rect x="92.000" y="140.000" width="50.000" height="0.000" fill="#E8EFF2"/>
+<path d="M92.000 140.000 L92.000 140.000" fill="none" stroke="#26598A" stroke-width="1.25"/>
+<path d="M92.000 140.000 L142.000 140.000" fill="none" stroke="#26598A" stroke-width="1.8"/>
+<text x="117.000" y="135.000" font-family="DejaVu Sans, sans-serif" font-size="7.2" fill="#26598A" font-weight="700" text-anchor="middle">0 mA</text>
+<rect x="142.000" y="140.000" width="50.000" height="0.000" fill="#E8EFF2"/>
+<path d="M142.000 140.000 L142.000 140.000" fill="none" stroke="#26598A" stroke-width="1.25"/>
+<path d="M142.000 140.000 L192.000 140.000" fill="none" stroke="#26598A" stroke-width="1.8"/>
+<text x="167.000" y="135.000" font-family="DejaVu Sans, sans-serif" font-size="7.2" fill="#26598A" font-weight="700" text-anchor="middle">0 mA</text>
+<rect x="192.000" y="134.000" width="50.000" height="6.000" fill="#DCEEE9"/>
+<path d="M192.000 140.000 L192.000 134.000" fill="none" stroke="#006B62" stroke-width="1.25"/>
+<path d="M192.000 134.000 L242.000 134.000" fill="none" stroke="#006B62" stroke-width="1.8"/>
+<text x="217.000" y="129.000" font-family="DejaVu Sans, sans-serif" font-size="7.2" fill="#006B62" font-weight="700" text-anchor="middle">1 mA</text>
+<path d="M242.000 134.000 L242.000 140.000" fill="none" stroke="#006B62" stroke-width="1.25"/>
+<path d="M92.000 141.000 L242.000 141.000" fill="none" stroke="#D0DDE2" stroke-width="0.65"/>
+<text x="261.000" y="132.000" font-family="DejaVu Sans, sans-serif" font-size="10" fill="#006B62" font-weight="700" text-anchor="start">C</text>
+<path d="M286.000 29.000 L286.000 152.000" fill="none" stroke="#D0DDE2" stroke-width="1"/>
+<text x="302.000" y="48.000" font-family="DejaVu Sans, sans-serif" font-size="8.7" fill="#496171" font-weight="700" text-anchor="start">Final-slot means</text>
+<text x="302.000" y="71.000" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#142C3C" font-weight="700" text-anchor="start">A − B − C</text>
+<text x="302.000" y="87.000" font-family="DejaVu Sans, sans-serif" font-size="8.1" fill="#496171" font-weight="400" text-anchor="start">Linear tail and static read cancel.</text>
+<rect x="302.000" y="103.000" width="182.000" height="39.000" fill="#DCEEE9"/>
+<text x="311.000" y="119.000" font-family="DejaVu Sans, sans-serif" font-size="9.2" fill="#006B62" font-weight="700" text-anchor="start">16,000 pC total</text>
+<text x="311.000" y="132.000" font-family="DejaVu Sans, sans-serif" font-size="7.8" fill="#006B62" font-weight="400" text-anchor="start">Two prefixes, two read holds</text>
+<text x="0.000" y="178.000" font-family="DejaVu Sans, sans-serif" font-size="7.6" fill="#496171" font-weight="400" text-anchor="start">Calculated minimum under the grid contract. Each hold lasts 1 µs. All three runs start at the same reset state.</text>
+</svg>

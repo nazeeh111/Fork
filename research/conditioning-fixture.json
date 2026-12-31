@@ -1,0 +1,14 @@
+{
+  "format":"fork.carryover-range/1",
+  "condition":"Same simulated workload and grid as the cold scheduling problem. All nonnegative integer holding levels through 35 mA are allowed. Differential read and a fresh reset for each arm.",
+  "slot_ns":200000,
+  "retention":["0.1","0.9"],
+  "peak_ma":35,
+  "quantum_ma":1,
+  "max_prefix_slots":15,
+  "read_ma":10,
+  "error_mv":"0.003",
+  "budget_pc":214000000,
+  "permitted":true,
+  "reason":"Simulated fixture only."
+}

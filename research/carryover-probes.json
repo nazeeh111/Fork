@@ -1,0 +1,20 @@
+{
+  "format":"fork.carryover-probes/1",
+  "slot_ns":200000,
+  "condition":"Synthetic matched contrasts, 200 microseconds per slot as in the cold study. All three arms start at rest. Independent authorization for this numerical model only.",
+  "retention":["0.1","0.9"],
+  "unit":"credits",
+  "budget":10,
+  "max_tests":2,
+  "peak_ma":35,
+  "max_prefix_slots":15,
+  "permitted":true,
+  "reason":"No instrument or real supply is controlled.",
+  "offers":[
+    {"id":"brief","prefix_ma":[34,20],"read_ma":10,"error_mv":"0.02","cost":1,"permitted":true,"reason":"Two holds"},
+    {"id":"sharp","prefix_ma":[35],"read_ma":10,"error_mv":"0.008","cost":2,"permitted":true,"reason":"Short precision range"},
+    {"id":"long","prefix_ma":[27,27,27,27,27,27],"read_ma":10,"error_mv":"0.012","cost":3,"permitted":true,"reason":"Six lower current holds"},
+    {"id":"soak","prefix_ma":[32,32,32,32,32,32,32,32,32,32],"read_ma":10,"error_mv":"0.02","cost":4,"permitted":true,"reason":"Long conditioning"},
+    {"id":"reference","prefix_ma":[35,35,35,35,35,35,35,35,35,35,35,35,35,35,35],"read_ma":10,"error_mv":"0.003","cost":10,"permitted":true,"reason":"Long precision conditioning"}
+  ]
+}

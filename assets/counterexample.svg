@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 490 217" width="980" height="434">
+<title>Two responses fit both earlier readings. On slot three one gives 3 mV and the other 8.07 mV.</title>
+<rect width="490" height="217" fill="white"/>
+<text x="0.000" y="13.000" font-family="DejaVu Sans Mono, monospace" font-size="8" fill="#006B62" font-weight="700" text-anchor="start">FIG. H4</text>
+<text x="53.000" y="13.000" font-family="DejaVu Sans, sans-serif" font-size="10" fill="#142C3C" font-weight="700" text-anchor="start">Two explanations fit the same measurements</text>
+<text x="1.000" y="35.000" font-family="DejaVu Sans Mono, monospace" font-size="7.6" fill="#496171" font-weight="400" text-anchor="start">PRIOR CONTRASTS    /    mV</text>
+<text x="207.000" y="35.000" font-family="DejaVu Sans Mono, monospace" font-size="7.6" fill="#496171" font-weight="400" text-anchor="start">REPEATED 3 mA HOLDS    /    mV</text>
+<path d="M184.000 29.000 L184.000 158.000" fill="none" stroke="#D0DDE2" stroke-width="1"/>
+<rect x="0.000" y="48.000" width="165.000" height="45.000" fill="#E8EFF2"/>
+<text x="9.000" y="63.000" font-family="DejaVu Sans, sans-serif" font-size="8.3" fill="#142C3C" font-weight="400" text-anchor="start">After 4 mA</text>
+<text x="9.000" y="82.000" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#142C3C" font-weight="700" text-anchor="start">0 ± 0.04</text>
+<circle cx="130.000" cy="77.000" fill="#006B62" r="3.6"/>
+<circle cx="145.000" cy="77.000" fill="#B4381C" r="3.6"/>
+<rect x="0.000" y="103.000" width="165.000" height="45.000" fill="#E8EFF2"/>
+<text x="9.000" y="118.000" font-family="DejaVu Sans, sans-serif" font-size="8.3" fill="#142C3C" font-weight="400" text-anchor="start">After 4, 4, 2 mA</text>
+<text x="9.000" y="137.000" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#142C3C" font-weight="700" text-anchor="start">1.65 ± 0.04</text>
+<circle cx="130.000" cy="132.000" fill="#006B62" r="3.6"/>
+<circle cx="145.000" cy="132.000" fill="#B4381C" r="3.6"/>
+<path d="M224.000 144.000 L428.000 144.000" fill="none" stroke="#D0DDE2" stroke-width="0.6"/>
+<text x="214.000" y="146.900" font-family="DejaVu Sans, sans-serif" font-size="8.1" fill="#496171" font-weight="400" text-anchor="end">0</text>
+<path d="M224.000 112.500 L428.000 112.500" fill="none" stroke="#D0DDE2" stroke-width="0.6"/>
+<text x="214.000" y="115.400" font-family="DejaVu Sans, sans-serif" font-size="8.1" fill="#496171" font-weight="400" text-anchor="end">3</text>
+<path d="M224.000 81.000 L428.000 81.000" fill="none" stroke="#D0DDE2" stroke-width="0.6"/>
+<text x="214.000" y="83.900" font-family="DejaVu Sans, sans-serif" font-size="8.1" fill="#496171" font-weight="400" text-anchor="end">6</text>
+<path d="M224.000 49.500 L428.000 49.500" fill="none" stroke="#D0DDE2" stroke-width="0.6"/>
+<text x="214.000" y="52.400" font-family="DejaVu Sans, sans-serif" font-size="8.1" fill="#496171" font-weight="400" text-anchor="end">9</text>
+<path d="M224.000 107.250 L428.000 107.250" fill="none" stroke="#142C3C" stroke-width="0.9" stroke-dasharray="3 2"/>
+<text x="433.000" y="108.250" font-family="DejaVu Sans, sans-serif" font-size="7.8" fill="#142C3C" font-weight="400" text-anchor="start">3.5 limit</text>
+<path d="M224.000 112.500 L326.000 112.500" fill="none" stroke="#142C3C" stroke-width="2.6"/>
+<text x="249.000" y="157.000" font-family="DejaVu Sans, sans-serif" font-size="8.1" fill="#496171" font-weight="400" text-anchor="middle">1</text>
+<text x="300.000" y="157.000" font-family="DejaVu Sans, sans-serif" font-size="8.1" fill="#496171" font-weight="400" text-anchor="middle">2</text>
+<text x="351.000" y="157.000" font-family="DejaVu Sans, sans-serif" font-size="8.1" fill="#496171" font-weight="400" text-anchor="middle">3</text>
+<text x="402.000" y="157.000" font-family="DejaVu Sans, sans-serif" font-size="8.1" fill="#496171" font-weight="400" text-anchor="middle">4</text>
+<path d="M326.000 112.500 L326.000 59.265" fill="none" stroke="#B4381C" stroke-width="2.1"/>
+<path d="M326.000 59.265 L377.000 59.265" fill="none" stroke="#B4381C" stroke-width="2.1"/>
+<path d="M377.000 59.265 L428.000 59.265" fill="none" stroke="#B4381C" stroke-width="2.1"/>
+<circle cx="428.000" cy="59.265" fill="#B4381C" r="3"/>
+<text x="433.000" y="62.265" font-family="DejaVu Sans, sans-serif" font-size="9.2" fill="#B4381C" font-weight="700" text-anchor="start">8.07</text>
+<path d="M326.000 112.500 L326.000 112.500" fill="none" stroke="#006B62" stroke-width="2.1"/>
+<path d="M326.000 112.500 L377.000 112.500" fill="none" stroke="#006B62" stroke-width="2.1"/>
+<path d="M377.000 112.500 L428.000 112.500" fill="none" stroke="#006B62" stroke-width="2.1"/>
+<circle cx="428.000" cy="112.500" fill="#006B62" r="3"/>
+<text x="433.000" y="124.500" font-family="DejaVu Sans, sans-serif" font-size="9.2" fill="#006B62" font-weight="700" text-anchor="start">3</text>
+<rect x="0.000" y="171.000" width="490.000" height="36.000" fill="#DCEEE9"/>
+<text x="9.000" y="186.000" font-family="DejaVu Sans, sans-serif" font-size="9.1" fill="#006B62" font-weight="700" text-anchor="start">Next contrast</text>
+<text x="9.000" y="199.000" font-family="DejaVu Sans, sans-serif" font-size="7.9" fill="#496171" font-weight="400" text-anchor="start">Replay 3, 3, 3 mA and sense at 1 mA</text>
+<circle cx="247.000" cy="189.000" fill="#006B62" r="3.1"/>
+<text x="256.000" y="185.000" font-family="DejaVu Sans, sans-serif" font-size="7.9" fill="#006B62" font-weight="400" text-anchor="start">Lower fit</text>
+<text x="256.000" y="199.000" font-family="DejaVu Sans, sans-serif" font-size="9.5" fill="#006B62" font-weight="700" text-anchor="start">0 mV</text>
+<circle cx="360.000" cy="189.000" fill="#B4381C" r="3.1"/>
+<text x="369.000" y="185.000" font-family="DejaVu Sans, sans-serif" font-size="7.9" fill="#B4381C" font-weight="400" text-anchor="start">Adverse fit</text>
+<text x="369.000" y="199.000" font-family="DejaVu Sans, sans-serif" font-size="9.5" fill="#B4381C" font-weight="700" text-anchor="start">1.69 mV</text>
+</svg>

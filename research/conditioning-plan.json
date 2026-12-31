@@ -1,0 +1,7 @@
+{
+  "format":"fork.conditioning-study/1",
+  "status":"Exploratory extension after seeing listed instrument costs. Same simulated profiles, explicit expansion of the experimental action space.",
+  "decision":"Minimize total incremental positive charge in all three arms. Exact uniform current grid on conditioning slots. Read amplitude and contrast error fixed per acquisition. No peak jump constraint. The read-only arm uses the same number of leading zeros. Count all arms even if the correct reference has zero loss.",
+  "controls":"For each earlier release, compare the certified minimum charge to a uniform conditioning drive of any permitted length with the same current grid. Exhaustively compare small slots and levels. Recheck every failure through its explicit state recurrence. Test an idle maximum, a tight charge budget, refused permission, high error, a partial first hold, an interior retention, and a nonzero read.",
+  "scope":"Retrospective and deterministic. No thermal validation, no application timing or reset feasibility claim, no comparison between charge and illustrative credits. Expanding the admissible commands is an experimental assumption."
+}

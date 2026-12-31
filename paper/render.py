@@ -277,7 +277,7 @@ def draw(c, section, gs, num, count, debug=False):
     if num == 0:
         label(c, "Fork", LEFT - 2, 114, 54, "LabelBold", INK)
         label(c, "What is the least evidence a design needs?", LEFT, 151, 18.4, "Body", INK)
-        label(c, "v0.3    /    2026", W - LEFT, 111, 9, "Code", TEAL, "end")
+        label(c, "v0.4    /    2026", W - LEFT, 111, 9, "Code", TEAL, "end")
     else:
         label(c, f"{num:02}", LEFT, 70, 9, "Code", TEAL)
         head.drawOn(c, LEFT, HEIGHT - 80 - head.height)

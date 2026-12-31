@@ -260,6 +260,8 @@ Start with a job
   fork qualify JOB --menu METERS --out ORDER    Choose permitted tests
   fork qualify-check JOB DECISION               Replay against the job
   fork tradeoffs JOB --menu METERS              Compare timing and cost
+  fork carryover JOB                            Test recovery between pulses
+  fork revisit JOB                              Recheck actual workload histories
   fork scope METADATA WAVEFORM                  Bound irregular samples
   fork verify DESIGN --help                     Work from impedance data
 
@@ -268,10 +270,12 @@ Use fork COMMAND --help for the inputs to one operation.""",
     )
     a.add_argument("--version", action="version", version=__version__)
     sub = a.add_subparsers(dest="cmd", required=True, metavar="COMMAND", title="All operations")
+    from .carryover_cli import register as register_carryover
     from .qualify_cli import register as register_brief
     from .trace_cli import register
 
     register_brief(sub)
+    register_carryover(sub)
     register(sub)
     from .calibration_cli import register as calibration
 
@@ -683,6 +687,10 @@ def run(a):
     from .trace_cli import ACTIONS
     from .trace_cli import run as transient_command
 
+    if a.cmd in ("carryover", "carryover-check", "revisit", "revisit-check"):
+        from .carryover_cli import command as carryover
+
+        return carryover(a)
     if a.cmd in ("qualify", "qualify-check", "scope", "tradeoffs", "tradeoffs-check"):
         from .qualify_cli import command as qualify
 

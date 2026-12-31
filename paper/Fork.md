@@ -7,7 +7,7 @@ An engineering agent proposes a 54 mA burst. A fixture has observed the port onl
 
 **Abstract.** We study the cost of establishing an electrical claim when the design can change. A policy must remain sound after adding an unknown convex series drop and must qualify a feasible schedule for every compatible linear reference. Under an attainable common impulse ceiling we derive the minimum required test amplitude. One reset reading suffices. Two passive systems defeat every adaptive policy of smaller peak. A synthetic case needs a 15.1 mA command, with a proof of the deadline missed below it.
 
-With imperfect current readback, a common response to every instrument makes the least worst-case adaptive cost equal the least sufficient batch cost under a reset contract. Two complementary tests can beat every single purchase. In 96 simulations the best informed single-test rule nevertheless tied the portfolio method. Of 35 refusals, 29 already admit a linear core that defeats every schedule.
+With imperfect current readback, a common response to every instrument makes the least worst-case adaptive cost equal the least sufficient batch cost under a reset contract. Two complementary tests can beat every single purchase. In 96 simulations the best informed single-test rule nevertheless tied the portfolio method. With delayed resistance, 27 earlier approvals fail in simulation. Replaying selected histories recovers 23 withheld passes in 112 additional contrasts. Checking histories separately used 342 on the same cases.
 
 **Evidence status.** This is a local computational study. The voltage tests above are simulated. Published recordings also support separate retrospective tasks. No new hardware measurements, external replication, adoption or general performance advantage are claimed.
 
@@ -27,7 +27,7 @@ The primary resource here is the largest commanded current. Prior work examines 
 
 The hardest part of a counterexample is making it admissible. We require actual circuits or explicit response curves behind each impossibility claim. An optimization failure stays unresolved. A numerical approximation can propose a schedule, an inequality or a pair of networks. The verifier checks those objects against the input history and the claim.
 
-Sections 2–10 treat current range and transient evidence. Sections 11–16 price imperfect instruments. Sections 17–33 examine hidden source dynamics. Sections 34–44 study acquisition policies. Sections 45–48 treat electrical work.
+Sections 2–10 treat current range and transient evidence. Sections 11–16 price imperfect instruments. Sections 17–33 examine hidden source dynamics. Sections 34–44 study acquisition policies. Sections 45–48 treat electrical work. Sections 49–59 reopen fixed schedules after admitting recovery dynamics.
 
 ## 2  What a finite voltage history constrains
 
@@ -849,7 +849,194 @@ In the 40 mA example a linear reading supports 230.274 to 230.872 pJ. Add an odd
 
 At that slope the largest proved uniform amplitude on a four-decimal grid is 0.9932. With no slope bound it is 0.25. The eighty numerical waveform checks exercise particular circuits. They cannot validate assumptions about a physical instrument. The charging and recovery examples at the start of this report offer a different option when the load can be rescheduled.
 
-## 49  Where the evidence ends
+## 49  When the first pulse always passes
+
+A designer verifies a voltage ceiling on a burst by measuring a step from rest. A second device has the identical response to every such step in its first slot. Yet the second device fails later in the burst. A hidden resistance can depend on the ordered history of loads.
+
+### Keep the earlier evidence
+
+Take the exact revised profile from Sections 2–16. Before the first above-band hold let the additional resistance be zero. Retain the earlier passive core and static convex loss. The new term therefore changes neither the initial pilot nor the single-slot measurements. For a prefix P followed by a hold of current x, let the extra mean drop in that slot be x R(P). The resistance is nonnegative, giving a dissipative contribution. It need not be small. The task remains to protect the fixed schedule.
+
+![Three reset drives and subtraction](../assets/contrast.svg)
+
+Apply P and a positive read current I. In a second arm apply P followed by zero. In a third use zeros followed by I. All start at the same reset state. Subtract the final means of the two control arms from that of the combined arm. Stationarity cancels the linear tail and the static read. The observation is I R(P) within a declared absolute contrast error e. Only that difference enters the inference. Each purchase costs three trajectories.
+
+Exact holds and independently justified bounds for alignment, offsets, repeatability and integration are essential. An operating-point change within the read can invalidate proportionality. A fixture must protect all three trajectories even when the proposed design is unsafe. Fork never issues device commands.
+
+## 50  An unknown distribution of recovery times
+
+Consider a first family of additional resistances. At each slot a state changes from z to r z + d(x) with retention r between a and b in [0,1]. The stress increment is d(x) = max(0, x² − C²), where C is the old linear limit. Read the state immediately before a new hold. The contribution of the latest conditioning slot has weight one.
+
+> p(P,r) = d(last) + r d(previous) + r² d(two earlier) + …
+> s(P) = ∫ p(P,r) dμ(r)       and       R(P) = F(s(P)).
+
+Here μ is a common unknown probability measure over retentions. F is a common continuous nonnegative nondecreasing function, zero at zero. It has no finite upper slope constraint. Its scale absorbs any positive overall normalization. A finite alternative is an executable bank of scalar recursions followed by linear mixing and affine interpolation. This is a delayed loss hypothesis inspired by decaying state models [36]. Its state need not represent junction temperature.
+
+### Maintain a joint cold witness
+
+Let v_t be the cold upper drop on slot t. An upper bound suffices for a pass. To exhibit a failure at that bound, require a cold system that actually attains the vector. When calibration excludes the original maximum first coefficient, replace it by the smaller slope allowed by the observations. Retain the upper later lags. Use the maximal convex instantaneous curve through the new caps, as in Sections 11–12.
+
+Recheck the entire prior history. This includes the Toeplitz condition for the new coefficients, the common initial amplitude and all lower observation bounds. If these checks pass, the new response is a joint contact. If any fails, this implementation leaves the price unresolved. On 61 reused cold approvals the old contact remained feasible 50 times. The reduced slope produced valid contacts in the remaining 11.
+
+### Why the old tests cannot settle this claim
+
+Suppose a target slot has positive current and positive stress at some allowed retention. A concentrated measure there makes its state positive. A sufficiently steep F can then violate any finite remaining allowance. Every one-slot response from rest still has zero additional loss. This witness defeats an unlimited number of such tests, even with perfect readout.
+
+## 51  Finite witnesses for functional uncertainty
+
+Divide the contrast box by positive I. Denote the resistance interval by [L_i,U_i] with the lower end clipped at zero. Add the origin at state zero with both bounds zero. Reject any empty box. Equal states must receive equal resistance.
+
+**Order lemma.** A joint continuous monotone response exists exactly when every pair with L_i > U_j has s_i > s_j. The forward implication is monotonicity. Conversely at each distinct observed state take the largest lower bound at or below it. The pairwise condition enforces every upper bound. Interpolate affinely between successive values, then hold the last value. This also proves feasibility with coincident states.
+
+For a positive deployment current x_t let c_t = (B − v_t) / x_t. A possible failure at t adds exactly the comparisons s_t > s_j for all j with U_j ≤ c_t. Necessity is immediate. For sufficiency take the least upper bound at or above s_t. It exceeds c_t and is attainable at s_t by the same construction. If none exists choose any finite value above all lower bounds and c_t.
+
+### Alternative theorem
+
+Each required strict comparison is positivity of an integral of a difference polynomial D_i. Exactly one certificate exists over the reals.
+
+> A. Some common probability measure makes ∫ D_i dμ > 0 for every i.
+> B. Some nonnegative weights summing to one have Σ w_i D_i(r) ≤ 0 for every r in [a,b].
+
+The attainable vectors of integrals form the compact convex hull of the curve D(r). If this hull misses the open positive orthant, a separating normal has nonnegative entries. Its infimum on that orthant is zero. Normalize it to obtain B. If the hull intersects the orthant, any finite convex representation gives A. These cases exclude one another. This is classical convex separation [37].
+
+Fork checks joint consistency first. To admit a schedule it then needs exclusion certificates for every possible violating slot. A single physical violation needs only one slot, with one law and one spectrum explaining all observations. Finite games propose weights or retentions. The checker uses exact Bernstein enclosures and Sturm root counts, including interior tangencies. Failure to find a short rational proof can leave a result unresolved.
+
+## 52  The danger of checking every mode separately
+
+Four 3 mA holds have a 3 mV cold drop and a 3.5 mV limit. The 1 mA linear band gives the fourth slot exposure T = 8 + 8r + 8r². It dominates every earlier slot. A 1 mA read with 0.04 mV error can limit resistance to 0.08 Ω on every zero-loss reference branch. The profile tolerates 1/6 Ω.
+
+A single 4 mA hold gives A = 15. Holding 5 then 2 mA gives B = 3 + 24r. A covers T through r = 1/2. B covers T from 1/2 through one. The two actions therefore protect every individual retention. But the protecting action changes with r.
+
+![Gaps for pure retentions and an equal mixture](../assets/mixture.svg)
+
+Mix equal masses at 0.1 and 0.9. Both measurements have state 15. The target state is 15.28. F can remain zero at both measurements and rise past 1/6 Ω at the target. Thus checking every pure decay gives a false assurance for the larger class.
+
+Condition instead at 4, 4, 2 mA. This gives D = 3 + 15r + 15r². The identity 7A + 8D = 15T + 9 holds pointwise and after arbitrary mixing. At least one of A and D must cover T. D alone fails at 0.1. At prices 1, 1 and 2 for A, B and D, the minimum is three credits. The cheaper pair misses an admissible failure.
+
+## 53  From a list to a synthesized drive
+
+Require the verifier to serve every compatible zero-additional-loss reference for every bounded measurement error. It may refuse other reports. All passes must protect against the enlarged family.
+
+### Listed tests
+
+A reference can answer every query with its positive error limit e. The resulting resistance interval [0, 2e/I] contains every interval from a reference-compatible reading, after intersection with nonnegative resistance. A batch sufficient on this script is therefore sufficient for the required service. Following the same script through any adaptive strategy gives a leaf at which a release is compulsory. If that set of purchases fails the batch criterion, a compatible counterexample also explains all repeated readings. Hence the minimum worst-case price is the least sufficient batch price.
+
+### All bounded grid histories
+
+Now fix the read level I, its contrast error e and slot duration T. Permit every prefix of length at most L at grid spacing q and peak Kq. Price the incremental charge over all three arms. With n conditioning quanta the bill is 2T(nq + I). A decision without an experiment costs zero.
+
+**Packing proposition.** At any fixed n, fill the latest slot to capacity before using its predecessor. At most one hold is partly filled. The resulting history simultaneously maximizes the state of every retention. First sort a pair of holds so the larger receives the larger weight. Then transfer charge from the smaller into the larger until a bound is reached. Each exchange is nondecreasing for every geometric weighting because d is increasing and convex. Repeating this operation fills the latest available slot. Leading zeros can be removed.
+
+The property is monotone in n. Search by bisection and check the chosen drive and its immediate predecessor. The opponent for the latter has true contrast between zero and twice the error for every less expensive drive, by monotonicity. It can follow the same positive-error script as the reference regardless of the number of cheaper probes. This supplies a lower bound against adaptive policies over the entire grid.
+
+In Figure H1 the optimum uses 16,000 pC. At retention 0.9 the less expensive 2.9 then 4 mA history reaches only 21.669 mA². The target needs 21.68 mA². A rise across that narrow gap suffices to defeat all tests costing at most 15,800 pC each.
+
+## 54  How expensive is the new guarantee?
+
+The six synthetic rails and 16 adapted current workloads of Sections 15–16 give 96 cases. We retain the 61 schedules qualified after simulated linear returns. The other 35 have no release to challenge. All data are already exposed. The new question concerns a fixed profile with additional delayed resistance. Each job can buy at most two of five listed contrasts with up to ten illustrative credits.
+
+| Planning assumption | Priced | Credits | Cover all mixtures |
+|---|---:|---:|---:|
+| Fixed retention 0.5 | 58 | 495 | 47 |
+| One unknown retention | 58 | 532 | 58 |
+| Best sufficient single | 58 | 532 | 58 |
+| Full mixture | 58 | 532 | 58 |
+
+The cheaper fixed-retention prescription can leave 11 decisions exposed. Neither the mixed-mode gap of Figure H2 nor an advantage over the informed single-test rule appeared in the optima here. A separate Bernstein interval implementation checked 976 subsets across the 61 jobs and agreed with every full-model price or refusal. The computation conditions on the same cold bounds.
+
+### Change the fixture
+
+Allow all conditioning histories through 15 slots and 35 mA on the 1 mA grid. Read at 10 mA with a contrast error of 0.003 mV. The new fixture is a separate authorization. Three schedules still lack sufficient evidence. For the remaining 58, the minimum total charge of individually optimized constant-level pulses was 7,266,800,000 pC. Packed histories required 7,109,600,000 pC. The 47 strict improvements and 11 ties amount to about 2.16% less charge in aggregate. No tenfold advantage appears.
+
+### Reproduce the comparisons
+
+The price records are in `results/carryover`. Use `bench.carryover_compare` for the interval calculation. Use `bench.conditioning` for the second charge computation, including the check of the opposing states and the search over pulse length and current. Credit and charge prices answer different questions. Neither measures the operating expense of a real laboratory.
+
+## 55  How many workload prefixes need repeating?
+
+A single projection through a scalar mixture can be too restrictive. Consider an arbitrary repeatable additional resistance R(P), still zero after histories entirely inside the linear band. A test can reproduce an approved deployment prefix followed by a fixed probe current. All acquired observations are retained as separate bounds.
+
+**Independent histories.** Different above-band prefixes may have unrelated resistance. Histories differing only by leading zeros from rest coincide. This family includes changes in the law after a specific sequence even when total charge and peak match.
+
+**Ordered histories.** Write P ≤ Q when p(P,r) ≤ p(Q,r) for every allowed retention. Require only that R respects this order. Several hidden states may interact through an arbitrary coordinatewise nondecreasing function. One unknown monotone function of one fixed mixture is a special case. The order is a substantive physical assumption.
+
+### A finite table is sufficient
+
+At each history x let L(x) be the greatest measured lower bound at or below x, also allowing zero. Let U(x) be the least measured upper bound at or above x, allowing infinity. Include the zero state explicitly. These bounds are nondecreasing. Feasibility is equivalent to L ≤ U, since L itself fits. If a failure is permitted at x, raise L on the upper set of x just enough to demonstrate it while keeping all acquired observations.
+
+### Executable extension
+
+For the independent case, use exact matching on the listed histories with a zero default. For the ordered case, select a retention witnessing each failed order comparison between the finitely many relevant histories. This finite bank reproduces their entire order.
+
+For each higher table value at i and each lower one at j, some coordinate of i is larger. Use an increasing ramp on that coordinate from zero at j to one at i, clipped at both ends. For each i take the minimum of its ramps and multiply by its table value. Use the constant value if there are no ramps. Take the maximum across i. At each recorded site its own term is exact, higher terms vanish and lower ones cannot exceed it. This continuous monotone interaction realizes the counterexample on a finite bank of states. The origin fixes zero at rest.
+
+## 56  The minimum count against adaptive testing
+
+Write b_j for the loss allowance on each positive slot of the revised job. Let a reference use at most fraction f of every allowance. All compatible references in this stricter class must be served under every permitted error. Every release must still protect all consistent systems under the original ceiling. Check that the class is inhabited before demanding service.
+
+At a query site i let V(i) be the lesser of U(i) and all f b_j for target histories j at or above i. Check that L ≤ V. V is itself an admissible reference after replacing any infinite values outside the queries with a sufficiently large common value. Each eligible query site is also a target, so its V is finite.
+
+### Coverage theorem
+
+Remove the targets already protected by U. A test at i covers a remaining j exactly under these two inequalities.
+
+> j ≤ i in the history order.                V(i) + 2e/I ≤ b_j.
+
+The least possible worst-case number of matched experiments equals the minimum number of these sets covering all remaining targets. For the upper bound, any measurement admitting a reference puts the resistance at i below the displayed allowance. Monotonicity transfers it to j. If no compatible model survives, stop and inspect the premises.
+
+For the lower bound use one common report I V(i) + e at every chosen site. On this branch every admissible strategy must issue a passing decision. If any j remains uncovered, the previous and newly purchased upper bounds above it all strictly exceed b_j. Raise V on its principal upper set to a common level strictly between b_j and those upper bounds, retaining larger values elsewhere. This new response breaches the ceiling and matches the same reports. The strategy fails. Repeating the same acquisition cannot help on this branch.
+
+### Check the count
+
+A proposed cover proves sufficiency. For a lower bound choose a remaining target. Every cover includes an action that handles it. For each such action the verifier checks a smaller bound after removing all the targets that action supplies. Subproblems with identical remaining targets share a single proof node. The checker never takes a search timeout as a count lower bound.
+
+## 57  Could a favorable result still help?
+
+The service theorem can leave a difficult case open. For example, a less demanding guarantee can be met by measuring a history whose response dominates two targets. An unexpectedly high reading there can make a direct measurement of one target worthwhile. The operator must explicitly allow any further purchases.
+
+### A second exact question
+
+Remove the already purchased slots. What is the least number of extra tests on any consistent path that could yield a justified release? For a new measurement at i, replace the expression V(i) + 2e/I in the coverage theorem by L(i). Use the same relation j ≤ i and the original allowance b_j.
+
+Any future report must be compatible with some response whose value at i is at least L(i). It cannot force an upper bound below L(i). Thus the new sets include every target any successful continuation could cover. For sufficiency, take the common feasible response L and reports I L(i) − e. These measurements attain all the proposed upper bounds at once. Apply monotone transfer. The minimum cover cardinality is therefore both a lower bound and an attainable best case.
+
+### What the operator sees
+
+A pending result records the lower bound, hypothetical favorable outcomes and one authorized measurement proposal. Actual returns remain mandatory and are checked against the original files. After a paid reading, remove that action and repeat the calculation. If no available continuation could suffice, leave the physical claim open and give a counterexample. An already unavoidable violation on the compatible upper cold response also stops the search.
+
+The experiment may be affordable in the best case and still end in a refusal. This count has no probability interpretation. It does not minimize expected expense or guarantee that the actual device will pass. The additional attempts share the original matched-stage budget. They are distinct from the worst-case minimum needed for reference service.
+
+The software exposes these choices through `fork revisit`. Setting `try_remaining` is an explicit operator decision. The synthetic fixture files specify all permissions. A new physical campaign must establish its own history order, calibration, trajectory permissions and stopping rules.
+
+## 58  Recovery after a failed qualification
+
+In simulation add two decays with retentions 0.1 and 0.9 to each of the 61 frozen schedules. Their mean state S gives resistance (S − 2200)/10000 clipped to [0,0.25] Ω. Increments use the squared mA value above the 10 mA band. Each hold lasts 200 µs. Compute all three arms separately before subtracting final means. Contrast readouts are rounded to nine decimal places. No random noise is added.
+
+Twenty-seven frozen profiles exceed 17 mV. The listed tests verify six and withhold 55, including 28 that actually meet the limit. In the cold control the same tests verify 58, with three passing profiles withheld. The first stage uses 58 contrasts or 174 simulated trajectories on each branch.
+
+![Contrast and release counts for the 55 refusals](../assets/recovery.svg)
+
+On the 55 delayed refusals we added a grant of up to 15 matched contrasts per job. The reference fraction was 0.5. The ordered service plan recovered 20 of the 28 passing profiles in 80 contrasts. Independent matching recovered 22 in 315. Inspecting the missed cases motivated the optional continuation. With it, both approaches recovered the same 23, using 336 and 1,026 trajectories respectively. All 27 violations remained withheld. Five passing schedules still lacked a release.
+
+A service plan stopped early if it used fewer contrasts than its finite guaranteed count. This happened 17 times in the ordered case and 27 times under independent histories. On all 61 ordered cases, six were already justified without buying anything, 49 had positive prices and six lacked a guarantee.
+
+This is post hoc policy development. The tighter order supplies extra physical information. Figure H3 counts the additional experiments only. Including stage one, the two policies used 170 and 400 contrasts. The inputs repeat loads and circuits. These are paired software checks without a claim of independent sampling or laboratory savings.
+
+## 59  Export two executable responses
+
+A compact example preserves an important distinction. The selected meter tests can guarantee a decision for the stipulated reference class. A later reading can exclude that class and leave an actual disagreement. The correct response is to retain both explanations and confront them with another permitted history.
+
+![Contrasts, two permitted predictions and the next observation](../assets/counterexample.svg)
+
+Both responses in Figure H4 have retention 0.9. At a state of 15 both give zero excess. At 28.65 their resistances are 1.61 and 1.69 Ω. With the 1 mA read those values are the two ends of the paid meter interval. The four-slot job reaches intermediate states 15.2 and 21.68. One resistance remains zero there. The other has risen to 1.69 Ω. Both can be continuous and monotone. The third mean drop differs by 5.07 mV.
+
+### What the export preserves
+
+The checker recompiles the pair from the trusted job, prior approval, original readings and current decision. It checks each resistance against the applicable intervals and verifies the failing trajectory exactly. The separate predictor consumes a data file using only standard Python. For ordered histories the export builds finite ramp networks from the order witnesses of Section 55. For unrelated histories it uses a finite table with a zero default.
+
+An alternate current sequence asks what these examples would predict. It does not justify the new sequence against the entire class. A failing response can remain possible even when both exported fits happen to agree. If both already violate the limit, the export states that outcome instead of suggesting the existence of a passing system.
+
+## 60  Where the evidence ends
 
 The computational record supports a narrower claim than an autonomous verification system for arbitrary devices. It shows that a constrained engineering problem can return an independently replayable reason for a release, a blocker or a measurement expense. In some cases a different interconnection removes an entire source assumption at one tone.
 
@@ -867,7 +1054,7 @@ After a purchased report, freeze a revised prediction before the custodian expos
 
 **Current status.** No new hardware trials or outside adoption. The open question is whether a discrepancy envelope chosen before review can preserve useful decisions on an independent rig.
 
-## 50  References and artifact guide
+## 61  References and artifact guide
 
 ### Foundations and comparisons
 
@@ -903,7 +1090,7 @@ After a purchased report, freeze a revised prediction before the custodian expos
 
 [16] Z. Lin and colleagues. [Public BIT-EIS dataset](https://github.com/LinZK-BIT/bit-eis-vary-temperature-dataset) and [associated Journal of Energy Chemistry paper](https://doi.org/10.1016/j.jechem.2025.08.018). Numbers in this report use the supplied data under the repository's MIT license.
 
-## 51  Pulse studies and independent checks
+## 62  Pulse studies and independent checks
 
 ### Sources for the extension
 
@@ -931,7 +1118,7 @@ Use `python -m tools.demo` for the checkout. Restore the optional archives as in
 
 The research notes give extended proofs and study plans. The results directory holds the scored tables, network decks and forecast locks. See `docs/protocol.md` for the independent pilot and `docs/monitor.md` for the deployment boundary.
 
-## 52  Additional sources and scope
+## 63  Additional sources and scope
 
 ### Passivity and measurement design
 
@@ -960,3 +1147,19 @@ The research notes give extended proofs and study plans. The results directory h
 [35] Z. Yang and L. Xie. [Frequency-selective Vandermonde decomposition of Toeplitz matrices](https://arxiv.org/abs/1605.02431). The finite completion test in the software also admits histories whose truncated cosine density becomes negative.
 
 The manuscript makes no priority claim. The research artifact includes precise propositions, source transformations, plans, executable experiments, formal scope and negative results. Internal same-family semantic reviews remain provisional. A proof of a conditional result is distinct from external validation.
+
+## 64  History experiments and reproducibility
+
+### Precedents
+
+[36] [Nexperia's diode application handbook](https://assets.nexperia.com/documents/brochure/Nexperia_document_book_DiodeApplicationHandbook_2022.pdf#page=62) describes compact thermal networks. Dynamic on-resistance measurements with [double-pulse testing](https://doi.org/10.3390/electronics10101202) illustrate the importance of conditioning. See also [paired-pulse system identification](https://doi.org/10.1016/j.mbs.2009.11.010). The delayed electrical response in Sections 49–59 is a restricted constitutive model with no fitted thermal units.
+
+[37] M. Sion. [On general minimax theorems](https://msp.org/pjm/1958/8-1/pjm-v8-n1-p14-p.pdf), 1958. K. Pelckmans. [MINLIP for the Identification of Monotone Wiener Systems](https://arxiv.org/abs/1006.4832), 2010. See also [design of experiments for nonlinear system identification](https://www.sciencedirect.com/science/article/abs/pii/S000510982030234X). Separation, order constraints, exchange arguments and set cover are established techniques. The research question is how much evidence a specific design requires when the underlying mechanism is allowed to vary.
+
+### Replay and proof scope
+
+Run `python3 -B -S -m tools.carryover_cases` from the [source repository](https://github.com/nazeeh111/Fork). The small examples replay stored decisions. A separate implementation in `bench.history_reference` imports no Fork code. It starts with the cold response bounds, builds interval order relations, checks contrast values against rational dynamics, enumerates minimum test counts and reconstructs release eligibility. This uses the same project and cases. External replication is still needed.
+
+The longer replay in `tools.verify_release --full` checks the individual physical counterexamples, price records, optional decision paths and paid measurements. The Lean files Carryover, Packing and History cover finite observation order, exclusion by averaging, scalar mixture identities, a two-hold exchange, matched coverage and a monotone failing alternative. The nonlinear port interpretation, real separation argument, control implementation and measurement conditions remain outside those formal statements.
+
+The new comparisons reuse the current profiles described in [27]. Their tabulations and Figure H3 retain CC BY-SA 4.0. The prices depend on the declared contract. No safe operating range of any particular hardware is certified.

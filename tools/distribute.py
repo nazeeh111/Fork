@@ -73,6 +73,7 @@ def cli():
     from fork.trace_files import read_job
 
     data["tools/qualify_preview.py"] = (ROOT / "tools/qualify_preview.py").read_bytes()
+    data["tools/carryover_preview.py"] = (ROOT / "tools/carryover_preview.py").read_bytes()
     job = ROOT / "examples/accelerator"
     data["demo/qualification/spec.json"] = encode(read_job(job))
     for k in ("decision", "linear", "knee"):
@@ -114,7 +115,12 @@ def cli():
         data["demo/" + name + ".json"] = (ROOT / "results" / (name + ".json")).read_bytes()
     for key in ("examples/rail", "examples/step", "examples/shape", "examples/work"):
         data.update(files(key, {".json", ".h"}))
-    for base in ("examples/accelerator", "examples/transient", "examples/dual-range"):
+    for base in (
+        "examples/accelerator",
+        "examples/transient",
+        "examples/dual-range",
+        "examples/carryover",
+    ):
         data.update(files(base, {".json", ".csv"}))
     return pack(data, start=b"#!/usr/bin/env python3\n")
 
@@ -214,6 +220,17 @@ def source(app, wheel):
         "results/reset/summary.json",
         "research/reset-evidence.json",
         "proofs/Reset.lean",
+        "proofs/Carryover.lean",
+        "proofs/Packing.lean",
+        "proofs/History.lean",
+        "examples/carryover/certificates.json",
+        "results/carryover/orders.json",
+        "results/carryover/score.json",
+        "results/carryover/controls.json",
+        "results/carryover/charge.json",
+        "results/carryover/revisit.json",
+        "results/carryover/opportunity.json",
+        "research/carryover-evidence.json",
         "results/reset/latency-oracle.json",
         "results/dual-range/decision.json",
         "examples/accelerator/load.csv",

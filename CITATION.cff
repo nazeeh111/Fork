@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "Cite the version and commit of Fork used for verification. Cite the original measurement sources separately."
 title: "Fork"
 type: software
-version: "0.3.0"
+version: "0.4.0"
 authors:
   - name: "Fork contributors"
 license: MIT

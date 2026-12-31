@@ -1,6 +1,10 @@
 # Experiment audit
 
-**Latest review — WARN, provisional.** The [meter review](research/review-meters.md) found a release-blocking error in the treatment of timestamped measurements. Its follow-up confirmed the corrections. Two additional findings received local fixes and regression tests. Historical verdicts describe the versions under review.
+**Latest review — PASS, provisional.** A fresh same-family review checked the corrected records and executable histories, including 97 typed facts and the measurement intervals for 123 pairs. Both previous counting findings were resolved. [Evidence and limits](research/review-history.md)
+
+**Initial history review — WARN, provisional.** The [history review](research/review-history.md) found two accounting issues. Six already verified schedules had no recorded price zero in the full-cohort total. The early-stop summary was missing. Rebuilding the tables corrected both while preserving every recommendation, recorded outcome and cost on the 55 previously withheld schedules. The original review used a fresh context from the same model family. No external laboratory replication is claimed.
+
+**Previous review — WARN, provisional.** The [meter review](research/review-meters.md) found a release-blocking error in the treatment of timestamped measurements. Its follow-up confirmed the corrections. Two additional findings received local fixes and regression tests. Historical verdicts describe the versions under review.
 
 ## Original comparison
 
@@ -52,4 +56,24 @@ The [initial and follow-up reviews](research/review-range.md) both returned **WA
 
 The [two reviews](research/review-meters.md) returned **FAIL** followed by **WARN**. The 96 calculated price outcomes reproduced. The first finding concerned the gate for later raw measurements. The repaired checker preserves tighter actual boxes, uses the same impulse amplitude across the whole response, and checks an explicit delivery for each acquired interval. Ordinary files cannot claim a reduction without the waveform manifest. [Boundary cases](tests/test_scope_boundaries.py) and [file replay](tests/test_manifest_gate.py) include both an invalid acceptance and an unjustified refusal.
 
-The [meter evidence ledger](research/reset-evidence.json) binds 57 additional claims to source records. Taken with the previous ledgers, the full replay checks 228 typed claims. These checks can detect a changed fact or a mismatch between records and calculations. They do not establish source authenticity, the adequacy of an apparatus model or laboratory validation.
+The [meter evidence ledger](research/reset-evidence.json) binds 57 additional claims to source records. At that revision the full replay checked 228 typed claims. These checks can detect a changed fact or a mismatch between records and calculations. They do not establish source authenticity, the adequacy of an apparatus model or laboratory validation.
+
+
+## Initial review of delayed response and history replay
+
+[Recorded comparison](results/carryover/README.md) · [Corrections](research/review-history.md) · [Proof scope](proofs/README.md)
+
+| Check | Verdict | Scope |
+|---|---|---|
+| Target provenance | PASS | Both delayed and cold workloads are simulations. The small examples are synthetic. |
+| Costs and denominators | WARN | Corrected six immediate guarantees on the ordered 61-case cohort. |
+| Traceability | PASS | The review reproduced the original 74 typed claims and the eight small certificates. Twenty accounting claims were added afterward. |
+| Execution | WARN | The initial run preserved all purchases without publishing the planned early-stop totals. The new control recomputes both from transcripts. |
+| Gate and scope | PASS | Changed evidence and permissions were rejected in the tested cases. Permission attestations still require real custody. |
+| Evaluation type | PASS | Simulation and mathematical fixtures. No device outcomes or independent adoption. |
+
+The current five ledgers contain 325 typed claims, including three fields from the executable model pair. The history study reuses previously exposed inputs. The charge comparison changes the fixture. The optional continuation was developed after observing errors. Prices conditional on the history order cannot establish the physical truth of that order.
+
+## Recheck of executable responses
+
+The later review returned **PASS** for each of the six checks within its scope. The reviewer reproduced the counts and measured-interval comparisons in [the follow-up note](research/review-history.md#recheck-of-executable-responses). This is a same-family internal assessment, with no hardware operation, external reproduction or general safety conclusion. The first review and its findings remain in the history.

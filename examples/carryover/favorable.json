@@ -1,0 +1,8 @@
+{
+  "format":"fork.matched-prefix/1",
+  "condition":"Permit one visit to each deployment prefix. Optionally seek a favorable outcome when the reference goal cannot be met.",
+  "slot_ns":1000, "peak_ma":3, "max_prefix_slots":3,
+  "read_ma":1, "error_mv":"0.04", "budget":3,
+  "service_fraction":"0.8", "model":"ordered", "retention":["0.1","0.9"],
+  "permitted":true, "reason":"Only this synthetic example.", "reuse_prior":false, "try_remaining":true
+}

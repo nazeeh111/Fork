@@ -26,6 +26,9 @@ def verify(*, full=False, spice=False):
     from . import reset_cases
 
     reset_cases.verify(full=full, spice=spice)
+    from . import carryover_cases
+
+    carryover_cases.verify(full=full)
     if full and spice:
         with TemporaryDirectory() as d:
             recording = Path(d) / "new.json"

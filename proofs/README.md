@@ -1,9 +1,13 @@
 # Formal scope
 
-The twelve Lean 4 files require only `Std` and each other. Run `python -m tools.verify_release --examples --lean` to compile them in dependency order with a temporary module cache. The direct command `lean proofs/Information.lean` checks the general theorem. The toolchain pin is [lean-toolchain](../lean-toolchain). Each file prints the axioms used by its main results. The tested proof set uses the standard Lean principles `propext`, `Quot.sound` and, on some files, `Classical.choice`. No admitted theorem or additional axiom is used.
+The sixteen Lean 4 files require only `Std` and each other. Run `python -m tools.verify_release --examples --lean` to compile them in dependency order with a temporary module cache. The direct command `lean proofs/Information.lean` checks the general theorem. The toolchain pin is [lean-toolchain](../lean-toolchain). Each file prints the axioms used by its main results. The tested proof set uses the standard Lean principles `propext`, `Quot.sound` and, on some files, `Classical.choice`. No admitted theorem or additional axiom is used.
 
 | File | Checked | Boundary |
 |---|---|---|
+| [Carryover.lean](Carryover.lean) | Feasibility of monotone finite boxes, exclusion by positive averaging, differential cancellation, two pure tests and the mixed-mode failure. | Rational algebra and a supplied positive linear functional. Continuous separation and numerical search remain separate. |
+| [Packing.lean](Packing.lean) | Monotonicity, increasing differences and a two-slot optimal exchange for the clipped squared stress. | The iteration over all prefix lengths and bisection are described mathematically. |
+| [History.lean](History.lean) | Transfer to a dominated history, the adverse lift through an upper set and the least compatible monotone lower response. | Assumes the history order and error bounds. The cover graph, physical realization and laboratory inputs are separate. |
+| [Reset.lean](Reset.lean) | Common-script policy lower bound, transfer condition and scalar delivery-error inequalities. | The physical hull and the lab contract are separate. |
 | [Calibration.lean](Calibration.lean) | An integer prefix induction, missed deadline, convex chord bound, midpoint overlap and the two-error calibration inequality. | The electrical reduction, price search and all-peak theorem are separate mathematical and executable arguments. |
 | [Shape.lean](Shape.lean) | Capping and trimming rational concave responses, a common transcript, and the equivalence of one separating sensor and adaptive success. | Requires the named historic contacts, channel order and timing assumptions. |
 | [Domains.lean](Domains.lean) | Necessary and sufficient fault-domain counts for arbitrary policies under informative and silent channel semantics. | Physical independence of the chosen groups is an external assumption. |

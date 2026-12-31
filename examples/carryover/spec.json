@@ -1,0 +1,17 @@
+{
+  "format": "fork.trace/1",
+  "id": "burst-train",
+  "source": "synthetic",
+  "condition": "Held current increments. Slot means at the same port. Every capture starts at rest.",
+  "reference": "Exact cold response of a one-ohm reference. All signals are synthetic.",
+  "slot_ns": 1000,
+  "load_ma": [3, 3, 3, 3],
+  "claim": {"metric": "peak_mv", "limit": "3.5", "guard": "0.05"},
+  "history": [
+    {"id": "pilot", "reference": "Unit impulse from rest", "current_ma": [1,0,0,0], "drop_mv": [1,0,0,0], "error_mv": 0}
+  ],
+  "fixture": {
+    "peak_ma": 3, "quantum_ma": "0.1", "signed": false, "error_mv": 0, "delivery_ma": 0,
+    "max_slots": 1, "reset_slots": 2, "budget_slots": 3, "permitted": true, "reason": "One synthetic pulse only"
+  }
+}

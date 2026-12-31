@@ -30,6 +30,10 @@ def run(output=None):
             return read(job / (key.removesuffix("-report") + ".json"))
         return read(ROOT / "results/accelerator" / (key + ".json"))
 
+    from tools.carryover_preview import explain
+
+    explain(lambda k: read(ROOT / "examples/carryover" / (k + ".json")))
+    print()
     preview(get)
     from tools.qualify_preview import meters
 

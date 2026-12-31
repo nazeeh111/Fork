@@ -1,0 +1,9 @@
+{
+  "format":"fork.matched-prefix/1",
+  "condition":"Earlier numerical acquisition arms and clock retained. Independently authorized replay of all held prefixes from the same rest state, read at 10 mA.",
+  "slot_ns":200000,
+  "peak_ma":35,"max_prefix_slots":15,"read_ma":10,"error_mv":"0.003",
+  "budget":15,"service_fraction":"0.5",
+  "model":"ordered","retention":["0.1","0.9"],
+  "permitted":true,"reason":"Simulated follow-up only.","reuse_prior":true
+}

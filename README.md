@@ -2,21 +2,60 @@
 
 **Which measurement would justify the design?**
 
-Fork checks proposed electrical designs against the evidence an engineer already has. It searches for two physical systems that fit the readings but disagree on the claim. When the evidence falls short, it can price a measurement, reschedule a load without discarding charge, or show why even a perfect meter would leave a failure possible.
+An engineering agent proposes a load. Fork looks for another physical system that fits the same measurements and breaks the proposed limit. It can export the competing models, find a less demanding schedule, and prove which permitted test would settle a specified decision. When the evidence cannot support a release, Fork keeps it open.
 
-The first application is power delivery. The verifier runs locally on a CPU. A second person can replay the saved reasoning with standard Python, the original design and the actual returns.
+[Research report](paper/Fork.pdf) · [Bring a waveform](docs/waveforms.md) · [Test a hidden mechanism](docs/carryover.md) · [Engineering API](docs/engineering.md) · [Reproduce](docs/reproduce.md)
 
-[Research report](paper/Fork.pdf) · [Bring a waveform](docs/waveforms.md) · [Choose instruments](docs/meters.md) · [Engineering API](docs/engineering.md) · [Reproduce](docs/reproduce.md)
+## A failure no first pulse can reveal
+
+Both simulated devices below agree with the calibration and two additional readings. The first two pulses look identical. On the third, one device stays at **3 mV** and the other reaches **8.07 mV**, above the 3.5 mV limit. One extra measurement can separate these two explanations.
+
+![Both models fit the prior measurements. At slot three one predicts 3 mV and the other 8.07 mV. Their proposed test contrasts differ by 1.69 mV.](assets/counterexample.svg)
+
+Run this from the repository root with Python 3.11 or later. It works offline on a CPU without installing packages.
+
+```sh
+job=examples/carryover
+python3 -B -S -m fork carryover-check "$job" "$job/memory-decision.json" \
+  --returns "$job/memory.json" --models work/pair
+python3 -I -B -S fork/predict.py work/pair/models.json
+```
+
+The standalone predictor evaluates both systems with exact fractions. Change the input with `--current-ma 3 3 1 3`. To check the exported models against the original evidence, rerun the first command with `--check-models work/pair`. These two examples are witnesses. Predictions on another load do not certify it against every possible system.
+
+### Which measurement would change the decision?
+
+Reuse the two paid readings. Allow the lab to replay a prefix of the actual workload.
+
+```sh
+python3 -B -S -m fork revisit "$job" --fixture "$job/followup.json" \
+  --prior "$job/memory-decision.json" --prior-returns "$job/memory.json" \
+  --out work/follow
+```
+
+Fork selects the first three holds, followed by a 1 mA read. It also gives the two control runs needed to isolate the history effect. Their combined result is called a **contrast**. A sufficiently low contrast certifies the fixed schedule under the stated assumptions. A high one leaves a checkable violation. [Replay both outcomes](docs/carryover.md#a-smaller-question-after-a-hold)
+
+The required evidence depends on how much physics the engineer can justify. [Ordered histories](research/revisit.md) allow a more stressful prefix to cover a milder one. For this synthetic job without earlier contrasts, one measurement suffices under that order. Independent histories need three. With a [different fixture](examples/carryover/fixture.json), Fork can synthesize a pulse and [prove the least charge across all allowed waveforms](research/carryover.md#designing-a-drive-instead).
+
+## Follow one workload through six measurements
+
+```sh
+python3 -B -S -m tools.history_case D-2-3 --out work/D-2-3
+```
+
+This rebuilds a [history study](results/carryover/README.md) case with a load adapted from an OpenThread current trace and simulated circuit voltages. After four additional measurements, two compatible systems still predict peaks of **16.747 mV and 18.284 mV** on opposite sides of the 17 mV ceiling. Two more observations bring the checked upper bound to **16.756322 mV**. The simulated peak was 16.429486 mV. The case was used during development.
+
+The output preserves each order, return, decision, the two executable models at step four and the final CSV. [Replay selected steps and check the export](docs/carryover.md#inspect-an-archived-workload).
+
+## Redesign a load without losing charge
 
 ![A 54 mA burst and a lower-peak revision with the same charge. The revision passes on one simulated system and fails on another.](assets/burst.svg)
-
-## One design, two possible outcomes
 
 An accelerator job draws up to 54 mA. The last calibrated point is 10 mA. All 9,900 pC must arrive by slot ten. Each unit may move at most three slots later. The mean voltage drop in every slot must stay within 12 mV. An unknown nonlinear loss could appear above the calibrated range.
 
 The least sufficient command in this example is **15.1 mA**. A smaller test can leave two passive systems indistinguishable even after repeated adaptive measurements. In one, at most 9,200 pC can arrive by slot nine, when 9,700 pC are due. [The proof](research/calibration.md) specifies the linear band, convex series loss, delivery error, readback and scheduling assumptions.
 
-Run the synthetic job from the repository root with Python 3.11 or later. These commands need no install.
+Run the synthetic job and independently check the order.
 
 ```sh
 job=examples/accelerator
@@ -73,6 +112,8 @@ Credits are illustrative. The proof leaves the submitted deadline intact. In a [
 
 | Input | Start with | Result |
 |---|---|---|
+| A schedule verified from rest | [`fork carryover`](docs/carryover.md) | A failure under delayed resistance, competing executable models or a sufficient contrast |
+| A workload that needs more evidence | [`fork revisit`](research/revisit.md) | A minimum count under a declared history order, or the shortest still possible success |
 | A load and an impulse history | [`fork qualify`](docs/trace.md) | Necessary calibration range, deadline failure or charge-preserving revision |
 | A list of priced instruments | [`fork qualify --menu`](docs/meters.md) | Next test, minimum worst-case bill and counterexamples for cheaper options |
 | Timestamped voltage and current | [`fork scope`](docs/waveforms.md) | Error intervals that account for sampling gaps and clock uncertainty |
@@ -94,6 +135,15 @@ fork request work/rail.json
 Connect a design agent with [Python or JSON lines](docs/engineering.md). The [thermal adapter](integrations/thermal.py) shows how to introduce a different apparatus. Keep real captures private and bind them to local authorization and calibration.
 
 ## What survived testing?
+
+[The history study](results/carryover/README.md) reopened 61 previously qualified loads in simulation. Adding delayed resistance made 27 exceed the limit. Initial tests verified six and withheld 55, including 28 that would actually pass. Repeating selected workload histories recovered 23 of those 28. Both strategies below reached the same decisions with optional follow-up enabled. Five passing schedules stayed unresolved. Neither released a simulated violation.
+
+| Follow-up assumption on the 55 withheld schedules | Additional contrasts | Separate reset runs |
+|---|---:|---:|
+| A more stressful history can bound a milder history | 112 | 336 |
+| Each distinct history needs its own evidence | 342 | 1,026 |
+
+Both policies had the same allowed measurements and budget. The first assumes more physical structure. This was a retrospective comparison after inspecting the cases. The counts exclude the initial 58 contrasts. No new hardware was tested.
 
 - **Six simulated power networks.** Fork guaranteed 61 of 96 jobs for 180 illustrative credits. The best informed single-test rule tied it. An independent integer optimizer agreed on all 1,440 prices or refusals across the delay study. Of 35 unguaranteed jobs at the submitted delay, 29 already fail on an admissible linear core. Six need more guaranteed range. [Full comparison and limitations](results/reset/README.md)
 - **A missed mechanism.** A series law invisible throughout the permitted test range overturned all 16 original linear passes in a constructed stress test. Maximum-current testing sometimes cleared more jobs than the minimum-range policy when readings were favorable. [First study](results/current/README.md) · [Ringing extension](results/ringing/README.md)

@@ -95,6 +95,88 @@ def run(args):
             "proofs replayed" in command([sys.executable, "-B", "-I", folder / APP], scratch),
             "Broken zipapp",
         )
+        portable = [sys.executable, "-B", "-I", "-S", folder / APP]
+        examples = scratch / "kits"
+        message = command([*portable, "example", examples], scratch)
+        kits = {f.name for f in examples.iterdir() if f.is_dir()}
+        require(
+            kits
+            == {
+                "accelerator",
+                "carryover",
+                "dual-range",
+                "rail",
+                "shape",
+                "step",
+                "transient",
+                "work",
+            }
+            and message.startswith(str(len(kits)) + " synthetic"),
+            "Incomplete extraction",
+        )
+        job = examples / "carryover"
+        pair = scratch / "models"
+        check = [
+            *portable,
+            "carryover-check",
+            job,
+            job / "memory-decision.json",
+            "--returns",
+            job / "memory.json",
+        ]
+        command([*check, "--models", pair], scratch)
+        command([*check, "--check-models", pair], scratch)
+        predicted = command(
+            [sys.executable, "-I", "-B", "-S", root / "fork/predict.py", pair / "models.json"],
+            scratch,
+        )
+        require(
+            predicted == (pair / "predictions.csv").read_text()
+            and "3,3,3,807/100,507/100" in predicted,
+            "The checked export and the standalone simulator diverge",
+        )
+        issued = scratch / "issued"
+        trial = [
+            job,
+            "--fixture",
+            job / "followup.json",
+            "--prior",
+            job / "memory-decision.json",
+            "--prior-returns",
+            job / "memory.json",
+        ]
+        command([*portable, "revisit", *trial, "--out", issued], scratch)
+        verified = scratch / "verified"
+        command(
+            [
+                *portable,
+                "revisit",
+                *trial,
+                "--using",
+                issued / "decision.json",
+                "--returns",
+                job / "matched-low.json",
+                "--out",
+                verified,
+                "--gate",
+            ],
+            scratch,
+        )
+        command(
+            [
+                *portable,
+                "revisit-check",
+                *trial,
+                verified / "decision.json",
+                "--returns",
+                job / "matched-low.json",
+                "--profile",
+                verified / "verified.csv",
+                "--gate",
+            ],
+            scratch,
+        )
+        print("Portable starters, standalone counterexample and matched release passed", flush=True)
         opts = ["--full"] if args.full else []
         result = command([sys.executable, "-B", "-S", "-m", "tools.verify_release", *opts])
         require("All requested checks passed" in result, "Source replay failed")

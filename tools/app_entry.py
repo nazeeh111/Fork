@@ -34,6 +34,10 @@ def demo():
         def input_file(key):
             return loads(z.read("examples/" + key + ".json"))
 
+        from tools.carryover_preview import explain
+
+        explain(lambda k: input_file("carryover/" + k))
+        print()
         from tools.qualify_preview import report as show_qualification
 
         show_qualification(lambda k: read("qualification/" + k))
@@ -136,25 +140,33 @@ def extract(target):
     from fork.io import require, write
 
     base = Path(target).resolve()
+    folders = set()
     with ZipFile(sys.argv[0]) as z:
         for name in z.namelist():
-            if name.startswith(
-                (
-                    "examples/rail/",
-                    "examples/step/",
-                    "examples/work/",
-                    "examples/shape/",
-                    "examples/accelerator/",
-                    "examples/dual-range/",
-                    "examples/transient/",
+            if name.startswith("examples/"):
+                relative = Path(name.removeprefix("examples/"))
+                require(
+                    len(relative.parts) >= 2
+                    and relative.parts[0]
+                    in {
+                        "rail",
+                        "step",
+                        "work",
+                        "shape",
+                        "accelerator",
+                        "dual-range",
+                        "carryover",
+                        "transient",
+                    },
+                    "Unexpected starter kit",
                 )
-            ):
-                path = base / name.removeprefix("examples/")
+                path = base / relative
                 require(
                     path.resolve().is_relative_to(base), "Destination escapes starter directory"
                 )
                 write(path, z.read(name))
-    print("Seven synthetic design kits and C header in", base)
+                folders.add(relative.parts[0])
+    print(len(folders), "synthetic design kits and C header in", base)
 
 
 if __name__ == "__main__":

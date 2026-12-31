@@ -1,0 +1,14 @@
+{
+  "format": "fork.carryover-range/1",
+  "condition": "Exact held currents. All grid prefixes through three slots allowed in the synthetic contrast fixture only.",
+  "slot_ns": 1000,
+  "retention": ["0.1","0.9"],
+  "peak_ma": 4,
+  "quantum_ma": "0.1",
+  "max_prefix_slots": 3,
+  "read_ma": 1,
+  "error_mv": "0.04",
+  "budget_pc": 20000,
+  "permitted": true,
+  "reason": "Purely mathematical charge optimization. No instrument operation."
+}

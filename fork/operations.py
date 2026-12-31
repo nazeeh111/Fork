@@ -161,6 +161,37 @@ def dispatch(message):
     args = message["args"]
     require(isinstance(args, dict), "Expected named arguments")
     operation = message["op"]
+    if operation == "history-models":
+        from . import history_models
+
+        fields(
+            args,
+            ("spec", "ask", "base", "setup", "decision"),
+            ("menu", "report", "returns", "prior"),
+        )
+        return history_models(**args)
+    if operation in ("revisit", "revisit-check"):
+        from . import check_revisit, revisit
+
+        names = ("spec", "ask", "base", "fixture")
+        extra = ("menu", "report", "prior", "returns")
+        if operation == "revisit":
+            fields(args, names, (*extra, "previous"))
+            return revisit(**args)
+        fields(args, (*names, "document"), extra)
+        return check_revisit(**args)
+    if operation in ("carryover", "carryover-check"):
+        from .carryover import check as check_carryover
+
+        names = ("spec", "ask", "base", "probes")
+        extra = ("menu", "report", "returns")
+        if operation == "carryover":
+            from .carryover_search import run as verify_carryover
+
+            fields(args, names, (*extra, "previous"))
+            return verify_carryover(**args)
+        fields(args, (*names, "document"), extra)
+        return check_carryover(**args)
     if operation in ("tradeoffs", "tradeoffs-check"):
         from . import tradeoffs
 

@@ -1,0 +1,9 @@
+{
+  "format": "fork.matched-prefix/1",
+  "condition": "Each experiment replays an authorized deployment prefix from the same rest state. Read the last contrast at 1 mA.",
+  "slot_ns": 1000,
+  "peak_ma": 3, "max_prefix_slots": 3, "read_ma": 1, "error_mv": "0.04",
+  "budget": 3, "service_fraction": "0.5",
+  "model": "ordered", "retention": ["0.1","0.9"],
+  "permitted": true, "reason": "Synthetic history replays only.", "reuse_prior": false
+}
