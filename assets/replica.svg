@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 490 205" width="980" height="410">
+<title>Two responses fit the same readings. The next direct contrast distinguishes them.</title>
+<rect width="490" height="205" fill="white"/>
+<text x="0.000" y="13.000" font-family="DejaVu Sans Mono, monospace" font-size="8" fill="#006B62" font-weight="700" text-anchor="start">FIG. T1</text>
+<text x="53.000" y="13.000" font-family="DejaVu Sans, sans-serif" font-size="10" fill="#142C3C" font-weight="700" text-anchor="start">The same evidence permits opposite decisions</text>
+<text x="0.000" y="33.000" font-family="DejaVu Sans, sans-serif" font-size="8.5" fill="#496171" font-weight="700" text-anchor="start">Slot 11 mean drop   /   mV</text>
+<text x="345.000" y="33.000" font-family="DejaVu Sans, sans-serif" font-size="8.5" fill="#B4381C" font-weight="700" text-anchor="middle">17 mV limit</text>
+<rect x="345.000" y="41.000" width="120.000" height="59.000" fill="#F9E6DD"/>
+<path d="M105.000 41.000 L105.000 100.000" fill="none" stroke="#D0DDE2" stroke-width="0.9"/>
+<text x="105.000" y="111.000" font-family="DejaVu Sans, sans-serif" font-size="7.7" fill="#496171" font-weight="400" text-anchor="middle">16.94</text>
+<path d="M185.000 41.000 L185.000 100.000" fill="none" stroke="#D0DDE2" stroke-width="0.9"/>
+<text x="185.000" y="111.000" font-family="DejaVu Sans, sans-serif" font-size="7.7" fill="#496171" font-weight="400" text-anchor="middle">16.96</text>
+<path d="M265.000 41.000 L265.000 100.000" fill="none" stroke="#D0DDE2" stroke-width="0.9"/>
+<text x="265.000" y="111.000" font-family="DejaVu Sans, sans-serif" font-size="7.7" fill="#496171" font-weight="400" text-anchor="middle">16.98</text>
+<path d="M345.000 41.000 L345.000 100.000" fill="none" stroke="#B4381C" stroke-width="0.9" stroke-dasharray="3 2"/>
+<text x="345.000" y="111.000" font-family="DejaVu Sans, sans-serif" font-size="7.7" fill="#496171" font-weight="400" text-anchor="middle">17.00</text>
+<path d="M425.000 41.000 L425.000 100.000" fill="none" stroke="#D0DDE2" stroke-width="0.9"/>
+<text x="425.000" y="111.000" font-family="DejaVu Sans, sans-serif" font-size="7.7" fill="#496171" font-weight="400" text-anchor="middle">17.02</text>
+<text x="0.000" y="60.000" font-family="DejaVu Sans, sans-serif" font-size="8.5" fill="#142C3C" font-weight="700" text-anchor="start">Ordered device</text>
+<path d="M105.000 57.000 L150.718 57.000" fill="none" stroke="#006B62" stroke-width="1.6"/>
+<circle cx="150.718" cy="57.000" fill="#006B62" r="3.4"/>
+<text x="158.718" y="60.000" font-family="DejaVu Sans, sans-serif" font-size="8.7" fill="#006B62" font-weight="700" text-anchor="start">16.951</text>
+<text x="0.000" y="88.000" font-family="DejaVu Sans, sans-serif" font-size="8.5" fill="#142C3C" font-weight="700" text-anchor="start">Extra loss</text>
+<path d="M105.000 85.000 L410.718 85.000" fill="none" stroke="#B4381C" stroke-width="1.6"/>
+<circle cx="410.718" cy="85.000" fill="#B4381C" r="3.4"/>
+<text x="418.718" y="88.000" font-family="DejaVu Sans, sans-serif" font-size="8.7" fill="#B4381C" font-weight="700" text-anchor="start">17.016</text>
+<path d="M0.000 121.000 L490.000 121.000" fill="none" stroke="#D0DDE2" stroke-width="0.65"/>
+<text x="0.000" y="137.000" font-family="DejaVu Sans, sans-serif" font-size="8.5" fill="#496171" font-weight="700" text-anchor="start">Proposed measurement   /   contrast in µV</text>
+<path d="M111.000 145.000 L111.000 188.000" fill="none" stroke="#D0DDE2" stroke-width="0.65"/>
+<text x="111.000" y="199.000" font-family="DejaVu Sans, sans-serif" font-size="8" fill="#496171" font-weight="400" text-anchor="middle">0</text>
+<path d="M199.000 145.000 L199.000 188.000" fill="none" stroke="#D0DDE2" stroke-width="0.65"/>
+<text x="199.000" y="199.000" font-family="DejaVu Sans, sans-serif" font-size="8" fill="#496171" font-weight="400" text-anchor="middle">8</text>
+<path d="M287.000 145.000 L287.000 188.000" fill="none" stroke="#D0DDE2" stroke-width="0.65"/>
+<text x="287.000" y="199.000" font-family="DejaVu Sans, sans-serif" font-size="8" fill="#496171" font-weight="400" text-anchor="middle">16</text>
+<path d="M375.000 145.000 L375.000 188.000" fill="none" stroke="#D0DDE2" stroke-width="0.65"/>
+<text x="375.000" y="199.000" font-family="DejaVu Sans, sans-serif" font-size="8" fill="#496171" font-weight="400" text-anchor="middle">24</text>
+<path d="M463.000 145.000 L463.000 188.000" fill="none" stroke="#D0DDE2" stroke-width="0.65"/>
+<text x="463.000" y="199.000" font-family="DejaVu Sans, sans-serif" font-size="8" fill="#496171" font-weight="400" text-anchor="middle">32</text>
+<text x="0.000" y="159.000" font-family="DejaVu Sans, sans-serif" font-size="8.5" fill="#142C3C" font-weight="700" text-anchor="start">Ordered device</text>
+<rect x="111.000" y="150.200" width="66.000" height="11.600" fill="#006B62"/>
+<text x="144.000" y="158.800" font-family="DejaVu Sans, sans-serif" font-size="8.4" fill="#FFFFFF" font-weight="700" text-anchor="middle">0 to 6</text>
+<text x="0.000" y="181.000" font-family="DejaVu Sans, sans-serif" font-size="8.5" fill="#142C3C" font-weight="700" text-anchor="start">Extra loss</text>
+<rect x="397.000" y="172.200" width="66.000" height="11.600" fill="#B4381C"/>
+<text x="430.000" y="180.800" font-family="DejaVu Sans, sans-serif" font-size="8.4" fill="#FFFFFF" font-weight="700" text-anchor="middle">26 to 32</text>
+</svg>

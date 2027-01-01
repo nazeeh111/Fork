@@ -1,0 +1,33 @@
+{
+  "format": "fork.order-audit-plan/1",
+  "source": "3785efbaeabaa8ab2c07080dc5946767c9aca1e5",
+  "tree": "2b2945ea80e5006b9d8047c1616f330516bd20d0",
+  "study": "Post-hoc stress test of all archived ordered passes in the opportunity study. No new readings, no registration, no physical validation. The original outcomes were already available.",
+  "question": "How much nonmonotone history-dependent resistance can every archived ordered release tolerate? Which exact-prefix contrasts are unavoidable to keep serving the previously accepted class?",
+  "population": "Check all 61 cold releases. Compute a radius only for records with an ordered verification after optional continuation, including those that needed no follow-up. No new verdict on any other schedule. Retain all six electrical networks, no pooling as independent trials.",
+  "perturbation": "The extra resistance is a monotone function of history exposures plus a repeatable residual between zero and d milliohms, vanishing on inactive histories, unchanged by padding with resting zeros. A finite delay line may detect a bounded neighborhood of a normalized prefix. Only final contrasts are observed. The rest of the contract stays fixed.",
+  "measurements": "One hypothetical contrast per unused eligible active matched prefix from the original fixture. Use existing error and remaining budget. No new authorization. Reference set is all ordered survivors of the complete fixed record. Each robust release must cover all consistent perturbed responses. Charge three resets per contrast.",
+  "levels_mohm": [
+    "0",
+    "1",
+    "2",
+    "5",
+    "10",
+    "20",
+    "50",
+    "100",
+    "unlimited"
+  ],
+  "endpoints": [
+    "tolerances in exact milliohms, including direct-only passes",
+    "number preserved, reopened, recoverable within budget, unavailable, above budget",
+    "sufficient and necessary matched contrasts, charged as three resets each, on recoverable cases",
+    "at least one jointly executable alternative for every reopened case at every stated finite level",
+    "verify a fresh boundary and a strict violation immediately beyond for each finite radius"
+  ],
+  "checks": [
+    "Second calculation on archived inputs without the engine, recomputing the order by the separate Bernstein implementation and enumerating covers",
+    "Exact threshold checks, no inactive residual, tampering and independent-state tests",
+    "No population inference or adoption claim"
+  ]
+}

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 490 171" width="980" height="342">
+<title>Each column is the tolerance of one previously verified workload.</title>
+<rect width="490" height="171" fill="white"/>
+<text x="0.000" y="13.000" font-family="DejaVu Sans Mono, monospace" font-size="8" fill="#006B62" font-weight="700" text-anchor="start">FIG. T4</text>
+<text x="53.000" y="13.000" font-family="DejaVu Sans, sans-serif" font-size="10" fill="#142C3C" font-weight="700" text-anchor="start">Vulnerability of the 29 original decisions</text>
+<text x="0.000" y="32.000" font-family="DejaVu Sans, sans-serif" font-size="8.4" fill="#496171" font-weight="700" text-anchor="start">Additional resistance tolerated   /   mΩ</text>
+<text x="24.000" y="152.400" font-family="DejaVu Sans, sans-serif" font-size="7.7" fill="#496171" font-weight="400" text-anchor="end">0</text>
+<path d="M32.000 150.000 L482.000 150.000" fill="none" stroke="#D0DDE2" stroke-width="0.6"/>
+<text x="24.000" y="131.900" font-family="DejaVu Sans, sans-serif" font-size="7.7" fill="#496171" font-weight="400" text-anchor="end">50</text>
+<path d="M32.000 129.500 L482.000 129.500" fill="none" stroke="#D0DDE2" stroke-width="0.6"/>
+<text x="24.000" y="111.400" font-family="DejaVu Sans, sans-serif" font-size="7.7" fill="#496171" font-weight="400" text-anchor="end">100</text>
+<path d="M32.000 109.000 L482.000 109.000" fill="none" stroke="#D0DDE2" stroke-width="0.6"/>
+<text x="24.000" y="90.900" font-family="DejaVu Sans, sans-serif" font-size="7.7" fill="#496171" font-weight="400" text-anchor="end">150</text>
+<path d="M32.000 88.500 L482.000 88.500" fill="none" stroke="#D0DDE2" stroke-width="0.6"/>
+<text x="24.000" y="70.400" font-family="DejaVu Sans, sans-serif" font-size="7.7" fill="#496171" font-weight="400" text-anchor="end">200</text>
+<path d="M32.000 68.000 L482.000 68.000" fill="none" stroke="#D0DDE2" stroke-width="0.6"/>
+<text x="24.000" y="49.900" font-family="DejaVu Sans, sans-serif" font-size="7.7" fill="#496171" font-weight="400" text-anchor="end">250</text>
+<path d="M32.000 47.500 L482.000 47.500" fill="none" stroke="#D0DDE2" stroke-width="0.6"/>
+<rect x="36.000" y="149.741" width="10.000" height="0.259" fill="#B4381C"/>
+<path d="M41.000 149.741 L65.000 109.741" fill="none" stroke="#B4381C" stroke-width="0.75"/>
+<text x="68.000" y="111.741" font-family="DejaVu Sans, sans-serif" font-size="8.5" fill="#B4381C" font-weight="700" text-anchor="start">F-4-2    0.63 mΩ</text>
+<rect x="51.350" y="149.203" width="10.000" height="0.797" fill="#B4381C"/>
+<rect x="66.700" y="149.203" width="10.000" height="0.797" fill="#B4381C"/>
+<rect x="82.050" y="147.711" width="10.000" height="2.289" fill="#B4381C"/>
+<rect x="97.400" y="147.444" width="10.000" height="2.556" fill="#B4381C"/>
+<rect x="112.750" y="145.826" width="10.000" height="4.174" fill="#006B62"/>
+<rect x="128.100" y="145.657" width="10.000" height="4.343" fill="#006B62"/>
+<rect x="143.450" y="145.042" width="10.000" height="4.958" fill="#006B62"/>
+<rect x="158.800" y="143.001" width="10.000" height="6.999" fill="#006B62"/>
+<rect x="174.150" y="142.909" width="10.000" height="7.091" fill="#006B62"/>
+<rect x="189.500" y="141.895" width="10.000" height="8.105" fill="#006B62"/>
+<rect x="204.850" y="141.064" width="10.000" height="8.936" fill="#006B62"/>
+<rect x="220.200" y="138.300" width="10.000" height="11.700" fill="#006B62"/>
+<rect x="235.550" y="138.289" width="10.000" height="11.711" fill="#006B62"/>
+<rect x="250.900" y="138.289" width="10.000" height="11.711" fill="#006B62"/>
+<path d="M255.900 138.289 L279.900 98.289" fill="none" stroke="#006B62" stroke-width="0.75"/>
+<text x="282.900" y="100.289" font-family="DejaVu Sans, sans-serif" font-size="8.5" fill="#006B62" font-weight="700" text-anchor="start">B-4-2    28.56 mΩ</text>
+<rect x="266.250" y="137.286" width="10.000" height="12.714" fill="#006B62"/>
+<rect x="281.600" y="133.639" width="10.000" height="16.361" fill="#006B62"/>
+<rect x="296.950" y="133.631" width="10.000" height="16.369" fill="#006B62"/>
+<rect x="312.300" y="133.506" width="10.000" height="16.494" fill="#006B62"/>
+<rect x="327.650" y="131.477" width="10.000" height="18.523" fill="#006B62"/>
+<rect x="343.000" y="128.590" width="10.000" height="21.410" fill="#006B62"/>
+<rect x="358.350" y="127.207" width="10.000" height="22.793" fill="#006B62"/>
+<rect x="373.700" y="114.284" width="10.000" height="35.716" fill="#006B62"/>
+<rect x="389.050" y="114.284" width="10.000" height="35.716" fill="#006B62"/>
+<rect x="404.400" y="112.183" width="10.000" height="37.817" fill="#006B62"/>
+<rect x="419.750" y="103.854" width="10.000" height="46.146" fill="#006B62"/>
+<rect x="435.100" y="103.854" width="10.000" height="46.146" fill="#006B62"/>
+<rect x="450.450" y="45.797" width="10.000" height="104.203" fill="#006B62"/>
+<rect x="465.800" y="45.797" width="10.000" height="104.203" fill="#006B62"/>
+<path d="M470.800 45.797 L446.800 53.797" fill="none" stroke="#006B62" stroke-width="0.75"/>
+<text x="443.800" y="55.797" font-family="DejaVu Sans, sans-serif" font-size="8.5" fill="#006B62" font-weight="700" text-anchor="end">A-4-2    254.15 mΩ</text>
+<text x="36.000" y="166.000" font-family="DejaVu Sans, sans-serif" font-size="8.3" fill="#496171" font-weight="400" text-anchor="start">Five jobs lose their guarantee at a 10 mΩ allowance.</text>
+</svg>

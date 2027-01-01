@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 490 150" width="980" height="300">
+<title>Sharing covers two replicas until the eleventh slot. Two distinct direct contrasts are needed there.</title>
+<rect width="490" height="150" fill="white"/>
+<text x="0.000" y="13.000" font-family="DejaVu Sans Mono, monospace" font-size="8" fill="#006B62" font-weight="700" text-anchor="start">FIG. T3</text>
+<text x="53.000" y="13.000" font-family="DejaVu Sans, sans-serif" font-size="10" fill="#142C3C" font-weight="700" text-anchor="start">Two replicas on the same read fixture</text>
+<text x="0.000" y="33.000" font-family="DejaVu Sans, sans-serif" font-size="8.5" fill="#496171" font-weight="700" text-anchor="start">Read slot</text>
+<text x="142.000" y="33.000" font-family="DejaVu Sans, sans-serif" font-size="8.5" fill="#496171" font-weight="700" text-anchor="middle">6</text>
+<text x="0.000" y="56.000" font-family="DejaVu Sans, sans-serif" font-size="9" fill="#142C3C" font-weight="700" text-anchor="start">C-3-2</text>
+<rect x="119.000" y="41.000" width="46.000" height="22.000" fill="#DCEEE9"/>
+<text x="142.000" y="55.100" font-family="DejaVu Sans, sans-serif" font-size="8.3" fill="#006B62" font-weight="700" text-anchor="middle">Read</text>
+<text x="0.000" y="87.000" font-family="DejaVu Sans, sans-serif" font-size="9" fill="#142C3C" font-weight="700" text-anchor="start">C-4-2</text>
+<rect x="119.000" y="72.000" width="46.000" height="22.000" fill="#E8EFF2"/>
+<text x="142.000" y="86.100" font-family="DejaVu Sans, sans-serif" font-size="8.3" fill="#26598A" font-weight="700" text-anchor="middle">Reuse</text>
+<text x="202.000" y="33.000" font-family="DejaVu Sans, sans-serif" font-size="8.5" fill="#496171" font-weight="700" text-anchor="middle">7</text>
+<rect x="179.000" y="41.000" width="46.000" height="22.000" fill="#DCEEE9"/>
+<text x="202.000" y="55.100" font-family="DejaVu Sans, sans-serif" font-size="8.3" fill="#006B62" font-weight="700" text-anchor="middle">Read</text>
+<rect x="179.000" y="72.000" width="46.000" height="22.000" fill="#E8EFF2"/>
+<text x="202.000" y="86.100" font-family="DejaVu Sans, sans-serif" font-size="8.3" fill="#26598A" font-weight="700" text-anchor="middle">Reuse</text>
+<text x="262.000" y="33.000" font-family="DejaVu Sans, sans-serif" font-size="8.5" fill="#496171" font-weight="700" text-anchor="middle">8</text>
+<rect x="239.000" y="41.000" width="46.000" height="22.000" fill="#DCEEE9"/>
+<text x="262.000" y="55.100" font-family="DejaVu Sans, sans-serif" font-size="8.3" fill="#006B62" font-weight="700" text-anchor="middle">Read</text>
+<rect x="239.000" y="72.000" width="46.000" height="22.000" fill="#E8EFF2"/>
+<text x="262.000" y="86.100" font-family="DejaVu Sans, sans-serif" font-size="8.3" fill="#26598A" font-weight="700" text-anchor="middle">Reuse</text>
+<text x="322.000" y="33.000" font-family="DejaVu Sans, sans-serif" font-size="8.5" fill="#496171" font-weight="700" text-anchor="middle">9</text>
+<rect x="299.000" y="41.000" width="46.000" height="22.000" fill="#DCEEE9"/>
+<text x="322.000" y="55.100" font-family="DejaVu Sans, sans-serif" font-size="8.3" fill="#006B62" font-weight="700" text-anchor="middle">Read</text>
+<rect x="299.000" y="72.000" width="46.000" height="22.000" fill="#E8EFF2"/>
+<text x="322.000" y="86.100" font-family="DejaVu Sans, sans-serif" font-size="8.3" fill="#26598A" font-weight="700" text-anchor="middle">Reuse</text>
+<text x="382.000" y="33.000" font-family="DejaVu Sans, sans-serif" font-size="8.5" fill="#496171" font-weight="700" text-anchor="middle">10</text>
+<rect x="359.000" y="41.000" width="46.000" height="22.000" fill="#DCEEE9"/>
+<text x="382.000" y="55.100" font-family="DejaVu Sans, sans-serif" font-size="8.3" fill="#006B62" font-weight="700" text-anchor="middle">Read</text>
+<rect x="359.000" y="72.000" width="46.000" height="22.000" fill="#E8EFF2"/>
+<text x="382.000" y="86.100" font-family="DejaVu Sans, sans-serif" font-size="8.3" fill="#26598A" font-weight="700" text-anchor="middle">Reuse</text>
+<text x="442.000" y="33.000" font-family="DejaVu Sans, sans-serif" font-size="8.5" fill="#496171" font-weight="700" text-anchor="middle">11</text>
+<rect x="419.000" y="41.000" width="46.000" height="22.000" fill="#DCEEE9"/>
+<text x="442.000" y="55.100" font-family="DejaVu Sans, sans-serif" font-size="8.3" fill="#006B62" font-weight="700" text-anchor="middle">Read</text>
+<rect x="419.000" y="72.000" width="46.000" height="22.000" fill="#F9E6DD"/>
+<text x="442.000" y="86.100" font-family="DejaVu Sans, sans-serif" font-size="8.3" fill="#B4381C" font-weight="700" text-anchor="middle">Read</text>
+<path d="M119.000 109.000 L405.000 109.000" fill="none" stroke="#26598A" stroke-width="0.8"/>
+<path d="M119.000 104.000 L119.000 109.000" fill="none" stroke="#26598A" stroke-width="0.8"/>
+<path d="M405.000 104.000 L405.000 109.000" fill="none" stroke="#26598A" stroke-width="0.8"/>
+<text x="262.000" y="122.000" font-family="DejaVu Sans, sans-serif" font-size="8.4" fill="#26598A" font-weight="700" text-anchor="middle">Five readings cover both jobs</text>
+<text x="442.000" y="114.000" font-family="DejaVu Sans, sans-serif" font-size="8.4" fill="#B4381C" font-weight="700" text-anchor="middle">Two</text>
+<text x="442.000" y="124.000" font-family="DejaVu Sans, sans-serif" font-size="8.4" fill="#B4381C" font-weight="700" text-anchor="middle">readings</text>
+<text x="0.000" y="145.000" font-family="DejaVu Sans, sans-serif" font-size="8.3" fill="#496171" font-weight="400" text-anchor="start">Seven simulated contrasts    /    21 reset trajectories    /    2 mΩ allowed between replicas</text>
+</svg>

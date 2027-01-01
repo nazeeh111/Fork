@@ -13,6 +13,12 @@ python3 -B -m unittest discover -s tests -t . -v
 
 A quick check of one result is `python3 -B -S -m fork qualify-check examples/accelerator results/accelerator/decision.json`. The examples suite also checks the saved transient bounds, calibration prices, counterexamples, response tables, recorded simulations and workload studies. Some numerical search tests skip without NumPy and SciPy. Install with `python3 -m pip install .` in a new virtual environment for fresh searches. Generated files use exclusive creation. Use a new folder if changing any input.
 
+## Reuse of measurements
+
+The [companion note](../paper/Transfer.pdf) uses additional calculations under [extensions](../extensions/README.md). Run `make evidence` to build the extended portable CLI and check the constructed pair. This executable keeps the core command set. It adds the panel and single-job checks. The original package version and core zipapp are unchanged. Recheck all extension tests with `python3 -B -S -m unittest discover -s extensions -t . -v`. The [single-job](../extensions/order_margin/README.md) and [portfolio](../extensions/order_prices/README.md) guides list the numerical and Lean checks and the separate acquisition contracts.
+
+Regenerate the note with `python3 -B -m paper.transfer --out work/Transfer.pdf` using the main report’s font and ReportLab dependencies. Add `--svg` only to regenerate the four corresponding tracked figures. The code uses the archived simulation tables and linked source terms. No hardware operation or archive download is necessary.
+
 ## Restore the archived studies
 
 ```sh

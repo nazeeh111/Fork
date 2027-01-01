@@ -192,6 +192,7 @@ def source(app, wheel):
         data.update(files(folder, {".py", ".md", ".c", ".h"}))
     for folder, exts in [
         ("assets", {".svg"}),
+        ("extensions", {".py", ".md", ".json", ".lean"}),
         ("paper", {".py", ".md", ".pdf"}),
         ("research", {".md", ".json", ".txt"}),
         ("proofs", {".md", ".lean"}),

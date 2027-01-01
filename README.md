@@ -4,7 +4,26 @@
 
 An engineering agent proposes a load. Fork looks for another physical system that fits the same measurements and breaks the proposed limit. It can export the competing models, find a less demanding schedule, and prove which permitted test would settle a specified decision. When the evidence cannot support a release, Fork keeps it open.
 
-[Research report](paper/Fork.pdf) · [Bring a waveform](docs/waveforms.md) · [Test a hidden mechanism](docs/carryover.md) · [Engineering API](docs/engineering.md) · [Reproduce](docs/reproduce.md)
+[Research report](paper/Fork.pdf) · [Sharing evidence](paper/Transfer.pdf) · [Bring a waveform](docs/waveforms.md) · [Test a hidden mechanism](docs/carryover.md) · [Engineering API](docs/engineering.md) · [Reproduce](docs/reproduce.md)
+
+## When does one device need its own test?
+
+Two replicas have the same current history. One possible device drops 16.951 mV at slot 11. Another reaches 17.016 mV, above its 17 mV limit. Both explanations fit the earlier observations and the same 35 proposed reports. A separate read on the second replica distinguishes them. The result is conditional on the measurement contract.
+
+![The two models straddle 17 mV. A direct contrast gives either 0 to 6 or 26 to 32 microvolts.](assets/replica.svg)
+
+Check the constructed pair from the repository root. Python 3.11 or later suffices. The default examples run locally on a CPU with the standard library.
+
+```sh
+python3 -B -S -m extensions.order_prices.challenge
+python3 -B -S -m extensions.order_prices --slack-mohm 50 --spread-mohm 2 --budget 35
+```
+
+In this retrospective simulation of 29 workloads, 35 further contrasts suffice under exact sharing within each network. Allow a 2 mΩ difference between replicas and 36 are needed. With no transfer, 87 are needed. These prices assume at most 50 mΩ of additional resistance beyond the ordered component. Each contrast uses three separately reset runs. Earlier purchases are excluded.
+
+**[Try your own jobs](extensions/README.md)** · [Read the eight-page proof and study](paper/Transfer.pdf) · [Check the separate optimizer](extensions/order_prices/README.md)
+
+The portable evidence tool combines the core CLI, a single-device tolerance audit and the multi-device planner. Run `python3 -B -S -m extensions.build --out work/fork-evidence.pyz` to build it. The [worked example](extensions/README.md#replay-the-observation-that-changes-the-decision) checks an incomplete transcript, a passing return and a surviving counterexample against the same plan.
 
 ## A failure no first pulse can reveal
 

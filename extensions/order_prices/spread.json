@@ -1,0 +1,33 @@
+{
+  "format": "fork.portfolio-spread/1",
+  "status": "Post hoc. The endpoint counts and overlap were inspected before choosing this analysis. No trial, shared device, transfer permission, latency or savings in a lab have been established.",
+  "target": "Meet all frozen headroom caps of the same 29 archived workloads, coupling only their extra resistances within each simulated network. One unsigned additional simulation grant per previously unused matched history per workload. Costs are one contrast of three resets each.",
+  "residual": "Each workload j admits an ordered G_j and an extra h_j on active histories, 0 <= h_j <= d in ohms. Both vanish in the band. R_j=G_j+h_j.",
+  "transfer": "Within a simulated network, for the same history, every pair of R values differs by at most s ohms. Every compatible ordered-only table obeying this same spread limit is a reference. The goal is to serve them all for every measurement error. There is no sharing across different network labels.",
+  "plan": "Derive the threshold cover analytically, enumerate every eligible subset per normalized history and test the curve in both directions, including equality. Compare a range of response spreads and a fixed illustrative d=50 milliohms. Check the exact-sharing proposal unchanged at weaker transfer. If it no longer suffices construct two compatible responses, show the scalar bound failure and state the premises.",
+  "residuals_mohm": [
+    "0",
+    "1",
+    "2",
+    "5",
+    "10",
+    "20",
+    "50",
+    "100",
+    "unlimited"
+  ],
+  "spreads_mohm": [
+    "0",
+    "0.5",
+    "1",
+    "2",
+    "5",
+    "10",
+    "20",
+    "50",
+    "100",
+    "unlimited"
+  ],
+  "illustration_mohm": "50",
+  "scope_sha256": "ff988815e84ef23cf44f3c9dbca1624b5e8e057d13258ab72270fb3d3c9be23f"
+}

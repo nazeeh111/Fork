@@ -265,19 +265,47 @@ def layout(section, gs, num, debug):
     return title, head, start, font, items
 
 
-def draw(c, section, gs, num, count, debug=False):
+def draw(c, section, gs, num, count, debug=False, *, companion=False):
     title, head, start, font, items = layout(section, gs, num, debug)
     anchor = "page" + str(num + 1)
     c.bookmarkPage(anchor)
     c.addOutlineEntry(title, anchor, 0)
     rect(c, LEFT, 36, 14, 3, TEAL)
     label(c, "FORK    /    PHYSICAL DESIGN VERIFICATION", LEFT + 23, 40, 8, "LabelBold", TEAL)
-    label(c, "RESEARCH REPORT    01", W - LEFT, 40, 8, "Code", GREY, "end")
+    label(
+        c,
+        "RESEARCH NOTE    02" if companion else "RESEARCH REPORT    01",
+        W - LEFT,
+        40,
+        8,
+        "Code",
+        GREY,
+        "end",
+    )
     line(c, LEFT, 51, W - LEFT)
     if num == 0:
         label(c, "Fork", LEFT - 2, 114, 54, "LabelBold", INK)
-        label(c, "What is the least evidence a design needs?", LEFT, 151, 18.4, "Body", INK)
-        label(c, "v0.4    /    2026", W - LEFT, 111, 9, "Code", TEAL, "end")
+        label(
+            c,
+            "When can two designs share a measurement?"
+            if companion
+            else "What is the least evidence a design needs?",
+            LEFT,
+            151,
+            18.4,
+            "Body",
+            INK,
+        )
+        label(
+            c,
+            "EVIDENCE    /    2027" if companion else "v0.4    /    2026",
+            W - LEFT,
+            111,
+            9,
+            "Code",
+            TEAL,
+            "end",
+        )
     else:
         label(c, f"{num:02}", LEFT, 70, 9, "Code", TEAL)
         head.drawOn(c, LEFT, HEIGHT - 80 - head.height)
@@ -301,7 +329,9 @@ def draw(c, section, gs, num, count, debug=False):
     line(c, LEFT, 790, W - LEFT)
     label(
         c,
-        "Local CPU study   /   Simulation and published electrical measurements",
+        "Evidence transfer   /   Conditional proofs and simulated responses"
+        if companion
+        else "Local CPU study   /   Simulation and published electrical measurements",
         LEFT,
         806,
         8,
