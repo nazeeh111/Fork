@@ -34,6 +34,11 @@ def prepare(records):
     """Return product-order data and the minimum feasible reference spread."""
     require(records, "Supply at least one verified job")
     first = next(iter(records.values()))
+    if first.task.origin == "permissioned":
+        require(
+            len({r.task.identity for r in records.values()}) == len(records),
+            "A permissioned job cannot supply its quota under multiple labels",
+        )
     signature = (first.task.period, first.band, first.retention, first.task.origin)
     boxes = defaultdict(list)
     active = defaultdict(list)
@@ -298,6 +303,12 @@ def main():
         "--returns", type=Path, help="Cumulative panel observations in the proposed order"
     )
     parser.add_argument(
+        "--previous-sha256",
+        metavar="HEX",
+        help="Check one new attempt against the externally pinned previous assessment "
+        "(plan for the first attempt). Required for permissioned returns.",
+    )
+    parser.add_argument(
         "--template", type=Path, help="Write a blank return sheet for an affordable proposal"
     )
     models = parser.add_mutually_exclusive_group()
@@ -307,6 +318,10 @@ def main():
     models.add_argument("--check-models", type=Path, help="Rebuild and compare a saved model file")
     args = parser.parse_args()
     try:
+        require(
+            args.previous_sha256 is None or args.returns is not None,
+            "--previous-sha256 requires --using and --returns",
+        )
         records = {}
         costs = {}
         for name, job, step, cost in args.job:
@@ -342,6 +357,10 @@ def main():
         if args.using:
             require(args.template is None, "A return sheet belongs to the original quote")
             require(
+                quote["source"] != "permissioned" or args.previous_sha256 is not None,
+                "Permissioned returns require --previous-sha256",
+            )
+            require(
                 args.using.is_file()
                 and not args.using.is_symlink()
                 and encode(read(args.using)) == encode(quote),
@@ -352,7 +371,7 @@ def main():
                 "Use the externally supplied cumulative observations",
             )
             response = read(args.returns)
-            quote = evaluate(records, quote, response)
+            quote = evaluate(records, quote, response, previous_sha256=args.previous_sha256)
         if args.check:
             require(
                 args.check.is_file()

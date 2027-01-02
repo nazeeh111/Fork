@@ -24,6 +24,10 @@ Reopen a fixed cold release if past current can influence the next drop. The [ca
 
 A price can refer to the worst case over a stricter class of reference devices or to the least number of remaining purchases on a favorable branch. Never use a hypothetical return as evidence. Count an immediate verification as zero additional expense. Keep a refusal, an unavailable guarantee and a paid failure separate. If stress order is unjustified, use independent histories or leave the claim unresolved. A model pair gives examples of compatible behavior under a physical contract. It does not identify which one is installed.
 
+## When a calibration is shared
+
+The [calibration planner](../extensions/bridge/README.md) guarantees that the declared guarded population can pass. Actual passes must cover the full compatible population. Distinguish a monotone bound on drift per epoch from an abrupt jump. Verify the order of sites, independence of direct retests from the original bias, alignment of the stored standard with its epoch and every simultaneous error bound. Independently justify the maximum number of possible jumps. Do not use the affordable drift window as its own physical evidence. If any premise is unsubstantiated, withhold release. The [archive comparison](../paper/Calibration.md) shows how well-scoring decisions can conceal violations of the assumed links.
+
 ## Sharing evidence between replicas
 
 A [panel](../extensions/README.md) can reuse history measurements across jobs only within a separately justified class with the same clock, reset, stress definition and an explicit cross-replica bound. Record separate job identities and budgets before supplying profiles. Timings, instrument error and the membership of the group need external evidence. A quoted capacity is a sensitivity result. It cannot justify using the capacity itself as a physical tolerance.

@@ -13,7 +13,6 @@ from fork.ingest import attestation
 from fork.io import encode, fields, items, natural, plain, q, require, sha, words
 from fork.predict import key
 from fork.retention import difference, exposure, positive_point
-from fork.trace import scalar
 
 from .transfer import above, least, parse, plus
 
@@ -73,7 +72,13 @@ def collect(records, plan, returns):
         if k == "abort":
             reason = words(row[k])
         else:
-            y = scalar(row[k])
+            # Exact quoted reports can combine several meter denominators.
+            y = q(row[k])
+            require(
+                abs(y) <= 10**12
+                and max(y.numerator.bit_length(), y.denominator.bit_length()) <= 1024,
+                "Panel contrast outside supported range",
+            )
             u, e = q(a["read_ma"]), q(a["contrast_error_mv"])
             boxes[key(tuple(map(q, a["prefix_ma"])))].append((a["job"], (y - e) / u, (y + e) / u))
     return boxes, spent, len(rows), reason
@@ -246,9 +251,24 @@ def at_contacts(records, boxes, d, s):
     return details, forced
 
 
-def evaluate(records, plan, returns):
+def evaluate(records, plan, returns, *, previous_sha256=None):
     """Internal evaluator for a plan already checked against the same inputs."""
     boxes, spent, count, aborted = collect(records, plan, returns)
+    if previous_sha256 is not None:
+        # Replay every earlier decision, including stops inside an imported batch.
+        # An assessment binds the full cumulative return and the original plan.
+        previous = plan
+        for end in range(1, count):
+            prefix = dict(returns, readings=returns["readings"][:end])
+            previous = evaluate(records, plan, prefix)
+            require(
+                previous["status"] == "incomplete",
+                f"Attempt {end} ended the panel with {previous['status']}",
+            )
+        require(
+            type(previous_sha256) is str and previous_sha256 == sha(previous),
+            "Expected the pinned SHA-256 immediately before this attempt",
+        )
     base = dict(
         format=REVIEW,
         parent=sha(plan),
@@ -296,10 +316,15 @@ def evaluate(records, plan, returns):
     )
 
 
-def update(records, earlier, returns, **query):
-    """Recompute the exact plan independently of the supplied receipt."""
+def update(records, earlier, returns, *, previous_sha256=None, **query):
+    """Rebuild the original quote and assess cumulative returns.
+
+    For one new attempt, supply the independently retained SHA-256 of the
+    previous assessment (the quote for the first attempt). Omitting the
+    digest performs a retrospective batch evaluation with no custody check.
+    """
     from .panel import assess
 
     plan = assess(records, **query)
     require(encode(plan) == encode(earlier), "The earlier quote or its inputs changed")
-    return evaluate(records, plan, returns)
+    return evaluate(records, plan, returns, previous_sha256=previous_sha256)

@@ -185,7 +185,10 @@ class PanelReturns(unittest.TestCase):
     def test_separate_real_attestations_required_for_each_attempt(self):
         # A type-level fixture tests the reader contract. No real acquisition.
         jobs = {
-            k: replace(r, task=replace(r.task, origin="permissioned")) for k, r in self.jobs.items()
+            k: replace(
+                r, task=replace(r.task, origin="permissioned", identity=sha([r.task.identity, k]))
+            )
+            for k, r in self.jobs.items()
         }
         quote = assess(jobs, **self.kw)
         reply = dict(deepcopy(self.reply), parent=sha(quote), source="permissioned")

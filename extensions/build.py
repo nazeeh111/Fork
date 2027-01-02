@@ -107,6 +107,10 @@ def application():
         ),
     }.items():
         names.extend(f"extensions/{folder}/{name}.py" for name in files)
+    names.extend(
+        f"extensions/bridge/{module}.py"
+        for module in ("__init__", "__main__", "engine", "check", "fixture", "window", "jumps")
+    )
     for name in names:
         file = ROOT / name
         require(

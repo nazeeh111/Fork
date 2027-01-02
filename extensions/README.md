@@ -83,6 +83,14 @@ The lower end is rounded down and the upper end is rounded up. These intervals r
 5. To submit a cumulative return, copy the blank sheet and supply the completed prefix of rows in order. Keep the original plan digest, source, job and one-based slot. Give each row a reference and a signed decimal `contrast_mv` in **millivolts**. For example, 6 µV is `"0.006"`. For an aborted attempt replace `contrast_mv` with `abort` and a reason. End the record at that attempt. All reported attempts cost their listed price.
 6. For permissioned jobs every new attempt requires the `approval` object with `local_permission`, `calibration`, `quality_checked: true` and a distinct `raw_sha256` referencing the local record. Pin originals and validate the grant externally. The checker inspects fields and binding. It has no access to the private acquisition or external approvals. The check rejects a digest that appears in any supplied original job or in another new attempt. Different digests alone cannot prove two files came from different acquisitions. Never publish captures.
 
+### Keep the preceding decision
+
+For each new attempt, keep the previous decision digest under separate custody. With `--using` and `--returns`, add `--previous-sha256 HEX`. On the first attempt use the digest of the original quote. Later use the digest of the immediately preceding assessment, while `--using` still points to the original quote. The digest is SHA-256 of Fork's canonical JSON including the final newline. Keep the returned decision and advance the saved digest even on a valid gate refusal. Only `incomplete` permits another observation.
+
+A pinned update rechecks all preceding prefixes, requires exactly one new attempt and rejects changed history or observations after a terminal decision. Permissioned command-line updates require this pin. Repeated permissioned task identities are refused so aliases cannot create more quota. The Python API supports `returns.update(..., previous_sha256=pin, **query)`. Omitting the pin there or in a synthetic CLI replay gives a retrospective batch assessment. It cannot enforce continuity between submissions. A custodian must retain the latest digest independently and prevent rollback or two purchases from the same parent.
+
+If measured sites share a drifting additive correction, consider the [calibration workflow](bridge/README.md) instead. Its graph and observations define a different physical contract.
+
 ### What the meter has to measure
 
 The contrast is the final-slot mean of the combined prefix and read, minus the corresponding means of the prefix-only and read-only runs. Each starts from the same resting state. The reported error must cover **the complete difference**, including timing, drift, integration and offsets. See [the acquisition contract](../docs/carryover.md#bring-another-job). A failed reset or unbudgeted drift invalidates the interpretation.

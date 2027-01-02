@@ -14,6 +14,7 @@ from .order_margin.__main__ import decimal
 from .order_prices.calculate import saved
 
 USAGE = """Fork evidence tools
+  bridge             Compare reference calibration with individual tests
   pair               Reconstruct the two replica models and their proposed test
   transfer           Price measurement reuse on 29 archived workloads
   panel              Compare your verified jobs, prices and count limits
@@ -149,6 +150,10 @@ def main():
         action = sys.argv[1]
         if action in ("--help", "-h"):
             print(USAGE)
+        if action == "bridge":
+            from .bridge.__main__ import main as bridge
+
+            return bridge(sys.argv[2:])
         if action == "jobs":
             return samples(sys.argv[2:])
         if action == "margin":

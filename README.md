@@ -6,6 +6,28 @@ An engineering agent proposes a load. Fork looks for another physical system tha
 
 [Research report](paper/Fork.pdf) · [Sharing evidence](paper/Transfer.pdf) · [Bring a waveform](docs/waveforms.md) · [Test a hidden mechanism](docs/carryover.md) · [Engineering API](docs/engineering.md) · [Reproduce](docs/reproduce.md)
 
+## Can one calibration clear 25 readings?
+
+In this simulation a meter drifts while measuring 25 sites. Fork can propose a check of one stored standard, ask for independent retests, or show exactly how a cheaper plan can miss a bad part.
+
+| Unknown jumps allowed in the meter correction | Least cost in the simulation |
+|---|---|
+| 0 | 1 midpoint standard |
+| 1 | 3 device retests |
+| 2 | 25 local checks |
+
+All prices assume one credit per observation. The guarantee serves a specified class of good devices and protects against the stated number of breaks. The input is an ordered CSV and a meter contract. Run the example from the repository root with Python 3.11 or later.
+
+```sh
+python3 -B -S -m extensions.bridge --demo work/cal
+python3 -B -S -m extensions.bridge --csv work/cal/sites.csv --meter work/cal/meter.json \
+  --jumps 1 --challenge zero.J13 --out work/cal/counterexample.json
+```
+
+The counterexample preserves the midpoint report and breaks the drift bound just before the second site. The first site can then exceed 5 mΩ. [Use a different CSV](extensions/bridge/README.md) · [Why adaptive policies cannot pay less](paper/Calibration.md) · [Lean proof](extensions/bridge/Bridge.lean)
+
+The prices above come from a constructed example. On a different test with 71 archived impedance sweeps, evenly spaced queries tied the planner. In 12 sweeps, the data violated at least one transfer bound learned from development devices. [Results and limitations](paper/Calibration.md#3-where-the-method-failed-to-improve-on-a-simple-control)
+
 ## When does one device need its own test?
 
 Two replicas have the same current history. One possible device drops 16.951 mV at slot 11. Another reaches 17.016 mV, above its 17 mV limit. Both explanations fit the earlier observations and the same 35 proposed reports. A separate read on the second replica distinguishes them. The result is conditional on the measurement contract.
@@ -22,6 +44,8 @@ python3 -B -S -m extensions.order_prices --slack-mohm 50 --spread-mohm 2 --budge
 In this retrospective simulation of 29 workloads, 35 further contrasts suffice under exact sharing within each network. Allow a 2 mΩ difference between replicas and 36 are needed. With no transfer, 87 are needed. These prices assume at most 50 mΩ of additional resistance beyond the ordered component. Each contrast uses three separately reset runs. Earlier purchases are excluded.
 
 **[Try your own jobs](extensions/README.md)** · [Read the eight-page proof and study](paper/Transfer.pdf) · [Check the separate optimizer](extensions/order_prices/README.md)
+
+In a [simulated robot gripper](extensions/controls/README.md), two designs match the same first two readings. After a second grip, their displacements differ by more than 15 µm. Check why one unloaded reading is sufficient and why every cheaper test can fail.
 
 The portable evidence tool combines the core CLI, a single-device tolerance audit and the multi-device planner. Run `python3 -B -S -m extensions.build --out work/fork-evidence.pyz` to build it. The [worked example](extensions/README.md#replay-the-observation-that-changes-the-decision) checks an incomplete transcript, a passing return and a surviving counterexample against the same plan.
 
